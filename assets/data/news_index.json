@@ -4,6 +4,39 @@
   "layout": "news",
   "items": [
     {
+      "kicker": "Crowdfunding",
+      "date": "December 1, 2026",
+      "title": "Scoundrels",
+      "imageSrc": "/assets/news/scoundrels.jpg",
+      "text": "Proud to be the 2,464th backer on Gamefound for Scoundrels.",
+      "detail": "Backed the cooperative, stealth-driven dungeon crawler from Awaken Realms, set in the fantasy world of Evershade. Lead a crew of misfits through daring heists with tactical movement, asymmetrical characters, and push-your-luck tension.",
+      "statLabel": "Backer",
+      "statValue": "2,464",
+      "tags": [
+        {
+          "label": "Gamefound",
+          "iconSrc": "/assets/news/gamefound-icon.png",
+          "href": "https://gamefound.com/",
+          "external": true
+        },
+        {
+          "label": "Awaken Realms",
+          "iconSrc": "/assets/news/awaken-realms-icon.png",
+          "href": "https://awakenrealms.com/",
+          "external": true
+        },
+        {
+          "label": "Scoundrels",
+          "iconSrc": "/assets/news/boardgamegeek-icon.png",
+          "href": "https://boardgamegeek.com/boardgame/465820/scoundrels",
+          "external": true
+        }
+      ],
+      "href": "https://gamefound.com/en/projects/awaken-realms/scoundrels",
+      "linkLabel": "View Campaign",
+      "external": true
+    },
+    {
       "kicker": "Expansion Preview",
       "date": "November 19, 2026",
       "title": "Power of the Dreamlands — Arkham Horror Deckbuilding Expansion",
