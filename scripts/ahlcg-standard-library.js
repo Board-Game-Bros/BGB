@@ -1,6 +1,8 @@
 (function () {
   window.AHLCG_STANDARD_NAME_LIBRARY = {
     cardImageFiles: [
+      "inspector_flint_with_pride_and_care.png",
+      "paradimensional_understanding.png",
       "18_derringer.png",
       "18_derringer_2.png",
       "21_or_bust.png",
@@ -1876,6 +1878,8 @@
       "zoeys_cross_symbol_of_righteousness_1.png"
     ],
     standardCardNames: [
+      "Inspector Flint: With Pride and Care",
+      "Paradimensional Understanding",
       "\"As you wish\"",
       "\"Ashcan\" Pete: The Drifter",
       "\"Catch!\"",
