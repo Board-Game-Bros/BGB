@@ -4,6 +4,110 @@
   "layout": "news",
   "items": [
     {
+      "kicker": "Announcement",
+      "date": "December 7, 2026",
+      "title": "Arkham Horror: The Card Game — 2027 Expansion Roadmap",
+      "imageSrc": "/assets/news/arkham-horror-chapter-two-core-set.webp",
+      "text": "Fantasy Flight Games revealed three upcoming expansions at PAX Unplugged: a new campaign, a standalone scenario pack, and an investigator expansion.",
+      "detail": "The Menagerie of Terror Campaign Expansion is planned for June 2027, The Haunting of Winchester Mystery House Scenario Pack for August, and the Wayfarers of Kingsport Investigator Expansion for October. Further gameplay and card details are still to come.",
+      "statLabel": "Expansions",
+      "statValue": "3",
+      "tags": [
+        {
+          "label": "Fantasy Flight Games",
+          "iconSrc": "/assets/news/fantasy-flight-games-icon.webp",
+          "href": "https://www.fantasyflightgames.com/",
+          "external": true
+        },
+        {
+          "label": "2027 Roadmap",
+          "href": "https://www.fantasyflightgames.com/2026-in-flight-report-recap/",
+          "external": true
+        }
+      ],
+      "href": "https://www.fantasyflightgames.com/2026-in-flight-report-recap/",
+      "linkLabel": "Read Announcement",
+      "external": true
+    },
+    {
+      "kicker": "Announcement",
+      "date": "December 4, 2026",
+      "title": "Arkham Horror: The Card Game — Digital Edition",
+      "imageSrc": "/assets/news/arkham-horror-digital-edition.jpg",
+      "text": "The official digital adaptation is coming to PC and Mac in 2027, with solo play and online co-op for up to four investigators.",
+      "detail": "Developed by Tree Fort Games and published by Secret Plan, the game launches with the Revised Core Set and The Dunwich Legacy, including 15 investigators. Steam wishlists are open, and the store page lists both Simplified and Traditional Chinese support.",
+      "statLabel": "Planned",
+      "statValue": "2027",
+      "tags": [
+        {
+          "label": "Fantasy Flight Games",
+          "iconSrc": "/assets/news/fantasy-flight-games-icon.webp",
+          "href": "https://www.fantasyflightgames.com/2026-in-flight-report-recap/",
+          "external": true
+        },
+        {
+          "label": "Steam",
+          "href": "https://store.steampowered.com/app/5285870/",
+          "external": true
+        }
+      ],
+      "href": "https://store.steampowered.com/app/5285870/",
+      "linkLabel": "View on Steam",
+      "external": true
+    },
+    {
+      "kicker": "Print on Demand",
+      "date": "December 4, 2026",
+      "title": "Arkham Horror: The Card Game — Classic Expansions Return on Demand",
+      "imageSrc": "/assets/news/arkham-horror-print-on-demand.webp",
+      "text": "Fantasy Flight Games and Forgefire launched a print-on-demand pilot, making more than 30 Chapter One expansions available again.",
+      "detail": "The English-only range includes selected campaign and investigator expansions, scenario packs, investigator decks, and Revised Core Set content. Orders contain cards without tokens or punchboard components; printing may differ from original editions in color, material, or size.",
+      "statLabel": "Expansions",
+      "statValue": "30+",
+      "tags": [
+        {
+          "label": "Fantasy Flight Games",
+          "iconSrc": "/assets/news/fantasy-flight-games-icon.webp",
+          "href": "https://www.fantasyflightgames.com/",
+          "external": true
+        },
+        {
+          "label": "Forgefire",
+          "href": "https://connect.forgefire.games/pages/product-collection-arkham-horror-the-card-game",
+          "external": true
+        }
+      ],
+      "href": "https://www.fantasyflightgames.com/horror-on-demand/",
+      "linkLabel": "Read Announcement",
+      "external": true
+    },
+    {
+      "kicker": "Announcement",
+      "date": "November 19, 2026",
+      "title": "Power of the Dreamlands — Arkham Horror Deckbuilding Expansion",
+      "imageSrc": "/assets/news/arkham-horror-power-of-the-dreamlands.webp",
+      "text": "Arkham Horror: The Card Game's first Deckbuilding Expansion is planned for February 2027, adding player cards inspired by the Dreamlands across all five classes.",
+      "detail": "The new dreaming keyword trades waiting time for resource savings: cards begin facedown with dream counters and manifest when the last counter is removed. This expansion contains player cards for existing investigators, with no new investigators or scenarios.",
+      "statLabel": "Planned",
+      "statValue": "2027",
+      "tags": [
+        {
+          "label": "Fantasy Flight Games",
+          "iconSrc": "/assets/news/fantasy-flight-games-icon.webp",
+          "href": "https://www.fantasyflightgames.com/",
+          "external": true
+        },
+        {
+          "label": "Power of the Dreamlands",
+          "href": "https://www.fantasyflightgames.com/power-of-the-dreamlands/",
+          "external": true
+        }
+      ],
+      "href": "https://www.fantasyflightgames.com/power-of-the-dreamlands/",
+      "linkLabel": "Read Preview",
+      "external": true
+    },
+    {
       "kicker": "Crowdfunding",
       "date": "October 28, 2026",
       "title": "Too Little Time",
