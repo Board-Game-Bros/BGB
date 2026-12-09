@@ -14,6 +14,12 @@
       "statValue": "2027",
       "tags": [
         {
+          "label": "Steam",
+          "iconSrc": "/assets/news/steam-icon.png",
+          "href": "https://store.steampowered.com/app/5285870/Arkham_Horror_The_Card_Game/",
+          "external": true
+        },
+        {
           "label": "Fantasy Flight Games",
           "iconSrc": "/assets/news/fantasy-flight-games-icon.webp",
           "href": "https://www.fantasyflightgames.com/",
