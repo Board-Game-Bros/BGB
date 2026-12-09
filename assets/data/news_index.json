@@ -4,6 +4,33 @@
   "layout": "news",
   "items": [
     {
+      "kicker": "Digital Edition Announcement",
+      "date": "December 4, 2026",
+      "title": "Arkham Horror: The Card Game — Digital Edition",
+      "imageSrc": "/assets/news/arkham-horror-card-game-digital-edition.webp",
+      "text": "Arkham Horror: The Card Game is coming to Steam for PC and Mac in 2027, with support for up to four players in cooperative play.",
+      "detail": "Developed by Tree Fort Games in partnership with Fantasy Flight Games, the digital adaptation features an automated rules engine and multi-seat play. Announced content includes the original Core Set, five Investigator Starter Decks, and The Dunwich Legacy expansions.",
+      "statLabel": "Coming",
+      "statValue": "2027",
+      "tags": [
+        {
+          "label": "Fantasy Flight Games",
+          "iconSrc": "/assets/news/fantasy-flight-games-icon.webp",
+          "href": "https://www.fantasyflightgames.com/",
+          "external": true
+        },
+        {
+          "label": "Arkham Horror: The Card Game",
+          "iconSrc": "/assets/news/boardgamegeek-icon.png",
+          "href": "https://boardgamegeek.com/boardgame/205637/arkham-horror-the-card-game",
+          "external": true
+        }
+      ],
+      "href": "https://www.arkhamhorror.com/news/announcing-arkham-horror-the-card-game-digital-edition/",
+      "linkLabel": "Official Announcement",
+      "external": true
+    },
+    {
       "kicker": "Crowdfunding",
       "date": "December 1, 2026",
       "title": "Scoundrels",
