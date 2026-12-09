@@ -1,6 +1,8 @@
 (function () {
   window.AHLCG_STANDARD_NAME_LIBRARY = {
     cardImageFiles: [
+      "inspector_flint_with_pride_and_care.png",
+      "paradimensional_understanding.png",
       "18_derringer.png",
       "18_derringer_2.png",
       "21_or_bust.png",
@@ -161,6 +163,7 @@
       "baseball_bat.png",
       "baseball_bat_1.png",
       "baseball_bat_2.png",
+      "bauta.png",
       "beat_cop.png",
       "beat_cop_1.png",
       "beat_cop_2.png",
@@ -1056,6 +1059,7 @@
       "medical_texts.png",
       "medical_texts_1.png",
       "medical_texts_2.png",
+      "medico_della_peste.png",
       "meditative_trance.png",
       "memories_of_another_life_5.png",
       "mesmeric_influence_1.png",
@@ -1204,6 +1208,7 @@
       "painkillers.png",
       "paint_the_town_red.png",
       "panic.png",
+      "pantalone.png",
       "paradoxical_covenant_2.png",
       "parallel_fates.png",
       "parallel_fates_2.png",
@@ -1873,6 +1878,8 @@
       "zoeys_cross_symbol_of_righteousness_1.png"
     ],
     standardCardNames: [
+      "Inspector Flint: With Pride and Care",
+      "Paradimensional Understanding",
       "\"As you wish\"",
       "\"Ashcan\" Pete: The Drifter",
       "\"Catch!\"",
@@ -2063,6 +2070,7 @@
       "Barricade (3)",
       "Baseball Bat",
       "Baseball Bat (2)",
+      "Bauta",
       "Beat Cop",
       "Beat Cop (2)",
       "Becky: Custom Marlin Model 1894",
@@ -2882,6 +2890,7 @@
       "Medical Student",
       "Medical Texts",
       "Medical Texts (2)",
+      "Medico Della Peste",
       "Meditative Trance",
       "Memories of Another Life (5)",
       "Mesmeric Influence (1)",
@@ -3023,6 +3032,7 @@
       "Painkillers",
       "Paint the Town Red",
       "Panic",
+      "Pantalone",
       "Paradoxical Covenant (2)",
       "Parallel Fates",
       "Parallel Fates (2)",

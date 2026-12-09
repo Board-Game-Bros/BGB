@@ -27,8 +27,8 @@
   "overview": {
     "title": "Journey Notes",
     "statusChips": [
-      "Current: Venice",
-      "Time Passed: 3",
+      "Current location: Havana",
+      "Time Passed: 27",
       "Difficulty: Standard",
       "Players: 3"
     ]
@@ -79,6 +79,14 @@
                 "Time: +1 before the scenario and +1 after its resolution; total 2.",
                 "Chaos bag: remove 1 elder thing token; add 1 tablet token."
               ]
+            },
+            {
+              "title": "Recovered key",
+              "keyCard": {
+                "name": "The Eye of Ravens",
+                "bearer": "William Yorick",
+                "imageSrc": "/assets/boardgames/ahlcg_world_map/eye_of_ravens.jpg"
+              }
             }
           ]
         },
@@ -126,6 +134,545 @@
       "variant": "travel",
       "title": "London → Venice",
       "text": "Travel · time passed 2 → 3 (+1)."
+    },
+    {
+      "variant": "session-meta",
+      "metaItems": [
+        "Date: 11/22/2026",
+        "Session: 2 · Carnevale of Horrors → Dealings in the Dark → Alexandria"
+      ]
+    },
+    {
+      "variant": "visit",
+      "id": "visit-venice-1",
+      "eyebrow": "Visit 02 · Venice",
+      "title": "Venice, Italy",
+      "subtitle": "The Carnevale ends in devastation. Time passed: 3 → 6.",
+      "events": [
+        {
+          "title": "Carnevale of Horrors",
+          "eventType": "Side Story · Standalone Scenario Pack",
+          "statusChips": [
+            "Status: Completed",
+            "Resolution: None",
+            "Lead: William Yorick"
+          ],
+          "notes": [
+            {
+              "title": "Story",
+              "text": "A masked killer’s trail leads the investigators to Venice during the Carnevale. They wake battered and drenched aboard a gondola; wrecked boats fill the canals and blood stains the streets. Many were sacrificed to Cnidathqua during the Carnevale."
+            },
+            {
+              "title": "Consequences",
+              "items": [
+                "No resolution was reached. Victory display: 5; each investigator earned 5 XP.",
+                "William Yorick and Norman Withers each suffered 1 physical trauma. Akachi Onyele suffered 1 mental trauma.",
+                "After the required reveler transfer, one or two Innocent Revelers remained beneath the act deck; no further rewards were granted.",
+                "The side story cost 3 time instead of entry XP: time passed 3 → 6. The cell then embarked for Istanbul."
+              ]
+            },
+            {
+              "title": "Story awards",
+              "items": [
+                "William Yorick received Bauta; Norman Withers received Pantalone; Akachi Onyele received Medico Della Peste.",
+                "Each mask is a free story award and does not count toward its investigator’s deck size. The cards are recorded in the existing Carnevale upgrade window below."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "travel",
+      "title": "Venice → Istanbul",
+      "text": "Travel · time passed 6 → 7 (+1). Status Report Alpha is reached on arrival."
+    },
+    {
+      "variant": "visit",
+      "id": "visit-istanbul-1",
+      "eyebrow": "Visit 03 · Istanbul",
+      "title": "Istanbul, Turkey",
+      "subtitle": "A false promise, a sealed talisman, and a broken alliance. Time passed: 7 → 10.",
+      "events": [
+        {
+          "title": "Status Report Alpha (α)",
+          "eventType": "Status Report",
+          "statusChips": [
+            "Status: Resolved",
+            "Time Passed: 7"
+          ],
+          "notes": [
+            {
+              "title": "Report",
+              "text": "The Foundation receives more reports of disappearances as the cell’s journey continues."
+            },
+            {
+              "title": "Chaos bag",
+              "items": [
+                "Add 1 cultist token to the chaos bag."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Dealings in the Dark",
+          "eventType": "Campaign Scenario",
+          "statusChips": [
+            "Status: Completed",
+            "Resolution: 1 → 3 → 5",
+            "Lead: William Yorick"
+          ],
+          "notes": [
+            {
+              "title": "Story",
+              "text": "The cell meets museum curator Ece Şahin, reveals the Eye of Ravens, and learns of a talisman sought by a murderous cult. Ece helps them recover it, but the investigators never intend to honor their promise to entrust it to her. After escaping the city, they seal the talisman and end the unnatural eclipse. Their refusal to surrender it leaves Ece angry and distrustful."
+            },
+            {
+              "title": "Choices",
+              "items": [
+                "The cell promised to find the talisman and place it in Ece’s care, while secretly intending to keep it. Campaign note: The cell is deceiving Ece.",
+                "Chaos bag, before the scenario: remove 1 tablet token and add 1 elder thing token. No substitute XP was awarded.",
+                "Ece accompanied the cell during this scenario. She was not awarded as a permanent deck card."
+              ]
+            },
+            {
+              "title": "Consequences",
+              "items": [
+                "Resolution 1 continued through Resolution 3 to Resolution 5. All three investigators survived.",
+                "Victory display: 5; each investigator earned 5 XP. No additional trauma was recorded; the Carnevale trauma remains.",
+                "Norman Withers became the bearer of The Twisted Antiprism.",
+                "Campaign note: Ece does not trust the cell.",
+                "Mark 3 time: 7 → 10, triggering Status Report Epsilon."
+              ]
+            },
+            {
+              "title": "Recovered key",
+              "keyCard": {
+                "name": "The Twisted Antiprism",
+                "bearer": "Norman Withers",
+                "imageSrc": "/assets/boardgames/ahlcg_world_map/the_twisted_antiprism.png"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Status Report Epsilon (ε)",
+          "eventType": "Status Report",
+          "statusChips": [
+            "Status: Resolved",
+            "Time Passed: 10"
+          ],
+          "notes": [
+            {
+              "title": "Report",
+              "text": "The investigators realize they are being followed. For the rest of the campaign, scenario setup adds one random Red Coterie enemy matching a “haven’t seen the last of” campaign record. The current matching record names the Red-Gloved Man."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "session-meta",
+      "metaItems": [
+        "Date: 12/05/2026",
+        "Session: 3 · Dogs of War → Shades of Suffering → Havana"
+      ]
+    },
+    {
+      "variant": "travel",
+      "title": "Istanbul → Alexandria",
+      "text": "Travel · time passed 10 → 11 (+1)."
+    },
+    {
+      "variant": "visit",
+      "id": "visit-alexandria-1",
+      "eyebrow": "Visit 04 · Alexandria",
+      "title": "Alexandria, Egypt",
+      "subtitle": "An alliance with the Claret Knight. Time passed: 11 → 14.",
+      "events": [
+        {
+          "title": "Dogs of War",
+          "eventType": "Campaign Scenario",
+          "statusChips": [
+            "Status: Completed",
+            "Resolution: 1 → 8"
+          ],
+          "notes": [
+            {
+              "title": "Story",
+              "text": "The cell accepts the Claret Knight’s bargain and defends the Light of Pharos against the Beast in a Cowl of Crimson. The defense succeeds; the knight keeps the sealed key and describes the Coterie’s mission as protecting humanity from dangerous artifacts and outsiders."
+            },
+            {
+              "title": "Choices and consequences",
+              "items": [
+                "The cell made a deal with the Claret Knight. The cell aided the knight.",
+                "Before the scenario: remove 1 elder thing token and add 1 tablet token. No substitute XP was awarded.",
+                "Resolution 1 continued to Resolution 8. All three investigators survived.",
+                "Victory display: 3; each investigator earned 3 XP. No additional trauma.",
+                "You haven’t seen the last of the Beast in a Cowl of Crimson.",
+                "The Claret Knight is the bearer of The Light of Pharos. Mark 3 time: 11 → 14."
+              ]
+            },
+            {
+              "keyCard": {
+                "name": "The Light of Pharos",
+                "bearer": "The Claret Knight",
+                "imageSrc": "/assets/boardgames/ahlcg_world_map/the_light_of_pharos.png"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "travel",
+      "title": "Alexandria → Bombay",
+      "text": "Travel · time passed 14 → 15 (+1)."
+    },
+    {
+      "variant": "visit",
+      "id": "visit-bombay-1",
+      "eyebrow": "Visit 05 · Bombay",
+      "title": "Bombay, India",
+      "subtitle": "A familiar-looking façade and a warning from Taylor. Time passed: 15.",
+      "events": [
+        {
+          "title": "Status Report Beta (β)",
+          "eventType": "Status Report",
+          "statusChips": [
+            "Status: Resolved"
+          ],
+          "notes": [
+            {
+              "title": "Report",
+              "text": "Taylor’s coded message links the explosion near the Tunguska River to possible Coterie activity. Tunguska is revealed as 59–Z; traveling there will end the campaign."
+            },
+            {
+              "title": "Chaos bag",
+              "items": [
+                "Add 1 cultist token."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Strange Architecture",
+          "eventType": "Location Story",
+          "statusChips": [
+            "Status: Completed"
+          ],
+          "notes": [
+            {
+              "title": "Story",
+              "text": "While exploring Bombay, the cell notices an incongruous narrow building numbered 13, decorated with intricate stonework and mythological figures."
+            },
+            {
+              "title": "Campaign note",
+              "items": [
+                "The cell appreciated the architecture.",
+                "No additional time, XP, or trauma is recorded for this visit."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "travel",
+      "title": "Bombay → Kathmandu",
+      "text": "Travel · time passed 15 → 16 (+1)."
+    },
+    {
+      "variant": "visit",
+      "id": "visit-kathmandu-1",
+      "eyebrow": "Visit 06 · Kathmandu",
+      "title": "Kathmandu, Nepal",
+      "subtitle": "A bone whistle and a sound that will not cease. Time passed: 16.",
+      "events": [
+        {
+          "title": "Whistle On the Wind",
+          "eventType": "Location Story",
+          "statusChips": [
+            "Status: Completed"
+          ],
+          "notes": [
+            {
+              "title": "Story",
+              "text": "The cell accepts Aliki’s gift: a bone whistle carved like a white raven. She gestures toward an empty lot before vanishing. Its shrill sound continues to haunt the investigators."
+            },
+            {
+              "title": "Choices and consequences",
+              "items": [
+                "The cell possesses a mysterious whistle.",
+                "William Yorick, Norman Withers, and Akachi Onyele each chose 1 mental trauma.",
+                "Remove 1 elder thing token and add 1 tablet token. No substitute XP was awarded."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "travel",
+      "title": "Kathmandu → Shanghai",
+      "text": "Travel · time passed 16 → 17 (+1)."
+    },
+    {
+      "variant": "visit",
+      "id": "visit-shanghai-1",
+      "eyebrow": "Visit 07 · Shanghai",
+      "title": "Shanghai, China",
+      "subtitle": "The cell stays to help Flint investigate. Time passed: 17 → 20.",
+      "events": [
+        {
+          "title": "The Coiled Serpent",
+          "eventType": "Location Story",
+          "statusChips": [
+            "Status: Completed"
+          ],
+          "notes": [
+            {
+              "title": "Story",
+              "text": "Flint meets the cell in disguise at Jing’an Temple. Trusting their discretion after the meeting with Taylor, he offers them the chance to assist. They stay, cultivating contacts among mining and railway businessmen and learning about Tzu San Niang, the woman with the red parasol."
+            },
+            {
+              "title": "Choices and consequences",
+              "items": [
+                "“We’ll stick around and help.” The cell aided in Flint’s investigation.",
+                "Each investigator earned 1 XP. Hong Kong is revealed as 50–S.",
+                "Mark 3 time: 17 → 20."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Status Report Zeta (ζ)",
+          "eventType": "Status Report",
+          "statusChips": [
+            "Status: Resolved"
+          ],
+          "notes": [
+            {
+              "title": "Theft",
+              "text": "The cell returns to a ransacked hotel room and an emptied safe. The Eye of Ravens has been stolen from William Yorick; the thief is the Beast in a Cowl of Crimson."
+            },
+            {
+              "title": "New leads",
+              "items": [
+                "Kabul, Quito, San Juan, and Reykjavik are revealed as 14–C.",
+                "The stolen key remains with the Beast until recovered."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "travel",
+      "title": "Shanghai → Hong Kong",
+      "text": "Travel · time passed 20 → 21 (+1)."
+    },
+    {
+      "variant": "visit",
+      "id": "visit-hong-kong-1",
+      "eyebrow": "Visit 08 · Hong Kong",
+      "title": "Hong Kong, China",
+      "subtitle": "Flint follows the woman with the red parasol. Time passed: 21.",
+      "events": [
+        {
+          "title": "Blood, Sweat, and Tea",
+          "eventType": "Location Story",
+          "statusChips": [
+            "Status: Completed"
+          ],
+          "notes": [
+            {
+              "title": "Story",
+              "text": "Traveling with the cell, Flint follows Tzu San Niang’s dealings with business partners whose wealth rests on exploited workers."
+            },
+            {
+              "title": "Consequences",
+              "items": [
+                "Flint traveled to Kuala Lumpur.",
+                "Kuala Lumpur is revealed as 46–Q. No additional XP or time is recorded."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "travel",
+      "title": "Hong Kong → Kuala Lumpur",
+      "text": "Travel · time passed 21 → 22 (+1)."
+    },
+    {
+      "variant": "visit",
+      "id": "visit-kuala-lumpur-1",
+      "eyebrow": "Visit 09 · Kuala Lumpur",
+      "title": "Kuala Lumpur, Malaya",
+      "subtitle": "Flint returns, and the Shade Reaper exacts a price. Time passed: 22 → 23.",
+      "events": [
+        {
+          "title": "Shades of Suffering",
+          "eventType": "Campaign Scenario",
+          "statusChips": [
+            "Status: Completed",
+            "Resolution: 1"
+          ],
+          "notes": [
+            {
+              "title": "Story",
+              "text": "The cell reunites with Flint at the Royal Selangor Club and spots Tzu San Niang. Melati, a local bomoh, reveals the city’s spiritual suffering; the investigators sense that her memories have been suppressed by an outside influence. With Flint’s aid, they pursue the restless spirits and confront the Lady with the Red Parasol."
+            },
+            {
+              "title": "Flint rejoins",
+              "items": [
+                "Flint rejoined the cell. Akachi Onyele received Inspector Flint: With Pride and Care before the scenario.",
+                "Inspector Flint is a free story asset and does not count toward deck size."
+              ]
+            },
+            {
+              "title": "Consequences",
+              "items": [
+                "Resolution 1. All three investigators survived. The cell masters the Shade Reaper and orders Tzu San Niang to leave.",
+                "Victory display: 6, plus 1 bonus XP for mastering the key: each investigator earned 7 XP.",
+                "Each investigator suffered 1 physical trauma from the Shade Reaper.",
+                "Tzu San Niang is under your sway. William Yorick became the bearer of The Shade Reaper.",
+                "Mark 1 time: 22 → 23."
+              ]
+            },
+            {
+              "keyCard": {
+                "name": "The Shade Reaper",
+                "bearer": "William Yorick",
+                "imageSrc": "/assets/boardgames/ahlcg_world_map/the_shade_reaper.png"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "travel",
+      "title": "Kuala Lumpur → Quito",
+      "text": "Travel · time passed 23 → 25 (+2)."
+    },
+    {
+      "variant": "visit",
+      "id": "visit-quito-1",
+      "eyebrow": "Visit 10 · Quito",
+      "title": "Quito, Ecuador",
+      "subtitle": "A failed search and disturbing reports of altered returnees. Time passed: 25.",
+      "events": [
+        {
+          "title": "Status Report Gamma (γ)",
+          "eventType": "Status Report",
+          "statusChips": [
+            "Status: Resolved"
+          ],
+          "notes": [
+            {
+              "title": "Report",
+              "text": "Missing people are returning changed. Buildings and objects also reappear as imperfect replicas."
+            },
+            {
+              "title": "Consequences",
+              "items": [
+                "Add 1 cultist token.",
+                "Each investigator adds 1 Paradimensional Understanding story weakness to their deck. It does not count toward deck size and costs no XP. This is a required campaign weakness, not a random weakness draw."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Ruses and Reclamations",
+          "eventType": "Location Story",
+          "statusChips": [
+            "Status: Completed"
+          ],
+          "notes": [
+            {
+              "title": "Search result",
+              "text": "The cell searches known Coterie sanctums and safehouses, but the revealed card is a decoy. The thief is not found."
+            },
+            {
+              "title": "Campaign note",
+              "items": [
+                "Wrong leads: 1. The Eye of Ravens remains stolen."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "travel",
+      "title": "Quito → San Juan",
+      "text": "Travel · time passed 25 → 26 (+1)."
+    },
+    {
+      "variant": "visit",
+      "id": "visit-san-juan-1",
+      "eyebrow": "Visit 11 · San Juan",
+      "title": "San Juan, Puerto Rico",
+      "subtitle": "Another decoy; the search continues. Time passed: 26.",
+      "events": [
+        {
+          "title": "Ruses and Reclamations",
+          "eventType": "Location Story",
+          "statusChips": [
+            "Status: Completed"
+          ],
+          "notes": [
+            {
+              "title": "Search result",
+              "text": "The cell follows the next lead to San Juan. Another decoy ends the search without recovering the stolen key."
+            },
+            {
+              "title": "Campaign note",
+              "items": [
+                "Wrong leads increases to 2. The Beast in a Cowl of Crimson still bears The Eye of Ravens.",
+                "Next destination selected: Havana · Dancing Mad."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "travel",
+      "title": "San Juan → Havana",
+      "text": "Travel · time passed 26 → 27 (+1)."
+    },
+    {
+      "variant": "visit",
+      "id": "visit-havana-1",
+      "eyebrow": "Visit 12 · Havana",
+      "title": "Havana, Cuba",
+      "subtitle": "The opening has been read; the scenario will be played next session. Time passed: 27.",
+      "events": [
+        {
+          "title": "Dancing Mad · Opening",
+          "eventType": "Campaign Scenario",
+          "statusChips": [
+            "Status: Opening read · Scenario not played"
+          ],
+          "notes": [
+            {
+              "title": "Opening",
+              "text": "The cell arrives in Havana and is ambushed. The opening was read on December 5; play will begin next session."
+            },
+            {
+              "title": "Campaign note",
+              "items": [
+                "The cell has been ambushed!",
+                "No scenario resolution, XP award, or additional trauma has been recorded."
+              ]
+            }
+          ]
+        }
+      ]
     }
   ],
   "campaignLog": {
@@ -137,7 +684,21 @@
           {
             "items": [
               "You haven’t seen the last of the Red-Gloved Man.",
-              "The cell hid the truth from Taylor."
+              "The cell hid the truth from Taylor.",
+              "Many were sacrificed to Cnidathqua during the Carnevale.",
+              "The cell is deceiving Ece.",
+              "Ece does not trust the cell.",
+              "The cell made a deal with the Claret Knight.",
+              "The cell aided the knight.",
+              "You haven’t seen the last of the Beast in a Cowl of Crimson.",
+              "The cell appreciated the architecture.",
+              "The cell possesses a mysterious whistle.",
+              "The cell aided in Flint’s investigation.",
+              "Flint traveled to Kuala Lumpur.",
+              "Flint rejoined the cell.",
+              "Tzu San Niang is under your sway.",
+              "Wrong leads: 2.",
+              "The cell has been ambushed!"
             ]
           }
         ]
@@ -146,10 +707,12 @@
         "title": "Travel and Time",
         "notes": [
           {
+            "title": "Journey",
             "items": [
-              "Current location: Venice. Previous stop: London.",
-              "Time passed: 3 (prologue 2 + travel 1). Next printed threshold: 7 (α); no status report has been resolved.",
-              "Carnevale of Horrors: planned for the next session; story and scenario not started. Its 3-time entry cost is not included in the current total."
+              "London → Venice → Istanbul → Alexandria → Bombay → Kathmandu → Shanghai → Hong Kong → Kuala Lumpur → Quito → San Juan → Havana. Current time: 27.",
+              "December 5: Dogs of War +3 time; The Coiled Serpent +3; Shades of Suffering +1; travel from Istanbul through Havana +10. Previous completed time 10 → 27.",
+              "Status Report Beta was resolved on the journey to Bombay; Zeta after Shanghai; Gamma on the journey to Quito.",
+              "Dancing Mad: the Havana opening was read on December 5, and the cell was ambushed. The scenario itself will be played next session."
             ]
           }
         ]
@@ -160,10 +723,40 @@
           {
             "keyCard": {
               "name": "The Eye of Ravens",
-              "bearer": "William Yorick · Shengbo",
+              "bearer": "The Beast in a Cowl of Crimson",
               "imageSrc": "/assets/boardgames/ahlcg_world_map/eye_of_ravens.jpg"
             },
-            "text": "Recovered in Riddles and Rain. The Eye of Ravens is carried as a campaign key; it is not a purchased deck upgrade. Expand to view the stable side."
+            "text": "Recovered by William Yorick in Riddles and Rain, then stolen during Status Report Zeta. Searches in Quito and San Juan failed; the Beast still carries it."
+          },
+          {
+            "keyCard": {
+              "name": "The Twisted Antiprism",
+              "bearer": "Norman Withers",
+              "imageSrc": "/assets/boardgames/ahlcg_world_map/the_twisted_antiprism.png"
+            },
+            "text": "Recovered in Dealings in the Dark. A campaign key carried by Norman, not a purchased deck upgrade. Expand to view the stable side."
+          },
+          {
+            "keyCard": {
+              "name": "The Light of Pharos",
+              "bearer": "The Claret Knight",
+              "imageSrc": "/assets/boardgames/ahlcg_world_map/the_light_of_pharos.png"
+            }
+          },
+          {
+            "keyCard": {
+              "name": "The Shade Reaper",
+              "bearer": "William Yorick",
+              "imageSrc": "/assets/boardgames/ahlcg_world_map/the_shade_reaper.png"
+            }
+          },
+          {
+            "keyCard": {
+              "name": "The Sable Glass",
+              "bearer": "The Weeping Lady",
+              "imageSrc": "/assets/boardgames/ahlcg_world_map/the_sable_glass.png"
+            },
+            "text": "Bearer recorded in the current Campaign Log; not an investigator reward."
           }
         ]
       },
@@ -174,7 +767,55 @@
             "items": [
               "Riddles and Rain: −1 elder thing token, +1 tablet token.",
               "The Foundation: −1 tablet token, +1 elder thing token.",
-              "These two recorded swaps cancel out; there is no net change from these choices."
+              "The two London swaps canceled out; there was no net change before leaving London.",
+              "Status Report Alpha: +1 cultist token.",
+              "Dealings in the Dark, deceiving Ece: remove 1 tablet token and add 1 elder thing token, as recorded in the scenario results.",
+              "Dogs of War, accepting the knight’s bargain: remove 1 elder thing token; add 1 tablet token.",
+              "Status Report Beta: +1 cultist token.",
+              "Whistle On the Wind, accepting the whistle: remove 1 elder thing token; add 1 tablet token.",
+              "Status Report Gamma: +1 cultist token."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Story Assets and Investigator Status",
+        "notes": [
+          {
+            "title": "Carnevale rewards",
+            "items": [
+              "William Yorick: Bauta; 1 physical trauma, 0 mental trauma.",
+              "Norman Withers: Pantalone; 1 physical trauma, 0 mental trauma.",
+              "Akachi Onyele: Medico Della Peste; 0 physical trauma, 1 mental trauma.",
+              "The three masks cost no XP and do not count toward deck size. Each investigator earned 5 XP in Carnevale and 5 XP in Dealings in the Dark."
+            ]
+          },
+          {
+            "title": "December 5 awards and trauma",
+            "items": [
+              "Each investigator earned 3 XP in Dogs of War, 1 XP in The Coiled Serpent, and 7 XP in Shades of Suffering (11 XP total). Existing Dogs of War and Shanghai upgrade entries are retained.",
+              "Each investigator suffered 1 mental trauma in Kathmandu and 1 physical trauma in Kuala Lumpur.",
+              "Current trauma — William Yorick: Physical 2, Mental 1; Norman Withers: Physical 2, Mental 1; Akachi Onyele: Physical 1, Mental 2.",
+              "Akachi Onyele received Inspector Flint: With Pride and Care. Each investigator gained the required Paradimensional Understanding story weakness during Status Report Gamma. All four additions are free and exempt from deck size."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Ongoing Status Reports",
+        "notes": [
+          {
+            "title": "Status Report Epsilon",
+            "items": [
+              "At future scenario setup, add one random Red Coterie enemy whose name matches a “haven’t seen the last of” record: the Red-Gloved Man or the Beast in a Cowl of Crimson."
+            ]
+          },
+          {
+            "title": "Revealed destinations",
+            "items": [
+              "Tunguska: 59–Z (traveling there ends the campaign).",
+              "Hong Kong: 50–S; Kuala Lumpur: 46–Q.",
+              "Kabul, Quito, San Juan, and Reykjavik: 14–C (stolen-key leads)."
             ]
           }
         ]
@@ -192,13 +833,13 @@
           "imageAlt": "Akachi Onyele",
           "deckSource": "/assets/data/arkham_akachi_onyele_20261031.json",
           "startingXp": 0,
-          "currentXp": "Current XP: 0",
+          "currentXp": "Current XP: 2",
           "startingTrauma": {
             "physical": 0,
             "mental": 0
           },
-          "currentTraumaStatus": "Current Trauma Status: Physical 0, Mental 0.",
-          "upgradeHtml": "<p class=\"campaign-start-note\">Campaign Start (10/31/2026): Base deck recorded for the Scarlet Keys run.</p><div class=\"upgrade-entry\" data-entry-uid=\"e1\">\n        <p class=\"upgrade-entry-head\">After Riddles and Rain (+6 XP)</p>\n        <div class=\"upgrade-columns\" style=\"\">\n          <div class=\"upgrade-col\">\n            <h4>Removed</h4>\n            <ul class=\"card-list\" data-list=\"removed\"><li><span class=\"card-ref\">Sword Cane (x2)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/sword_cane.png\" alt=\"Sword Cane (x2)\"></span></li></ul>\n          </div>\n          <div class=\"upgrade-col\">\n            <h4>Added</h4>\n            <ul class=\"card-list\" data-list=\"added\"><li><span class=\"card-ref\">Winds of Power (1)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/winds_of_power_1.png\" alt=\"Winds of Power (1)\"></span></li><li><span class=\"card-ref\">Timeworn Brand (5)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/timeworn_brand_5.png\" alt=\"Timeworn Brand (5)\"></span></li></ul>\n          </div>\n        </div>\n        \n      </div><p class=\"scenario-trauma\" data-physical=\"0\" data-mental=\"0\" data-trauma-label=\"Trauma (Riddles and Rain):\" data-entry-uid-link=\"e1\">Trauma (Riddles and Rain): Physical <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"physical\">0</button>, Mental <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"mental\">0</button>.</p>"
+          "currentTraumaStatus": "Current Trauma Status: Physical 1, Mental 2.",
+          "upgradeHtml": "<p class=\"campaign-start-note\">Campaign Start (10/31/2026): Base deck recorded for the Scarlet Keys run.</p><div class=\"upgrade-entry\" data-entry-uid=\"e1\">\n        <p class=\"upgrade-entry-head\">After Riddles and Rain (+6 XP)</p>\n        <div class=\"upgrade-columns\" style=\"\">\n          <div class=\"upgrade-col\">\n            <h4>Removed</h4>\n            <ul class=\"card-list\" data-list=\"removed\" role=\"list\"><li><span class=\"card-ref\">Sword Cane (x2)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/sword_cane.png\" alt=\"Sword Cane (x2)\"></span></li></ul>\n          </div>\n          <div class=\"upgrade-col\">\n            <h4>Added</h4>\n            <ul class=\"card-list\" data-list=\"added\" role=\"list\"><li><span class=\"card-ref\">Winds of Power (1)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/winds_of_power_1.png\" alt=\"Winds of Power (1)\"></span></li><li><span class=\"card-ref\">Timeworn Brand (5)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/timeworn_brand_5.png\" alt=\"Timeworn Brand (5)\" style=\"\"></span></li></ul>\n          </div>\n        </div>\n        \n      </div><p class=\"scenario-trauma\" data-physical=\"0\" data-mental=\"0\" data-trauma-label=\"Trauma (Riddles and Rain):\" data-entry-uid-link=\"e1\">Trauma (Riddles and Rain): Physical <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"physical\">0</button>, Mental <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"mental\">0</button>.</p><div class=\"upgrade-entry\" data-entry-uid=\"e6\">\n        <p class=\"upgrade-entry-head\">After side story (Carnevale of Horrors) (+5 XP)</p>\n        <div class=\"upgrade-columns\">\n          <div class=\"upgrade-col\">\n            <h4>Removed</h4>\n            <ul class=\"card-list\" data-list=\"removed\" role=\"list\"><li><span class=\"card-ref\">Read the Signs<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/read_the_signs.png\" alt=\"Read the Signs\"></span></li></ul>\n          </div>\n          <div class=\"upgrade-col\">\n            <h4>Added</h4>\n            <ul class=\"card-list\" data-list=\"added\" role=\"list\"><li><span class=\"card-ref\">Timeworn Brand (5)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/timeworn_brand_5.png\" alt=\"Timeworn Brand (5)\" style=\"\"></span></li><li><span class=\"card-ref story-card-ref\">Medico Della Peste (Story)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/medico_della_peste.png\" alt=\"Medico Della Peste (Story)\" style=\"\"></span></li></ul>\n          </div>\n        </div>\n        \n      </div><p class=\"scenario-trauma\" data-physical=\"0\" data-mental=\"1\" data-trauma-label=\"Trauma (side story (Carnevale of Horrors)):\" data-entry-uid-link=\"e6\">Trauma (side story (Carnevale of Horrors)): Physical <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"physical\">0</button>, Mental <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"mental\">1</button>.</p><div class=\"upgrade-entry\" data-entry-uid=\"e7\"><p class=\"upgrade-entry-head\">After Dealings in the Dark (+5 XP)</p><div class=\"upgrade-columns\" style=\"\"><div class=\"upgrade-col\"><h4>Removed</h4><ul class=\"card-list\" data-list=\"removed\" role=\"list\"><li><span class=\"card-ref\">Familiar Spirit<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/familiar_spirit.png\" alt=\"Familiar Spirit\" style=\"\"></span></li></ul></div><div class=\"upgrade-col\"><h4>Added</h4><ul class=\"card-list\" data-list=\"added\" role=\"list\"><li><span class=\"card-ref\">The Red Clock: Broken but Reliable (2)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/the_red_clock_broken_but_reliable_2.png\" alt=\"The Red Clock: Broken but Reliable (2)\" style=\"\"></span></li></ul></div></div></div><p class=\"scenario-trauma\" data-physical=\"0\" data-mental=\"0\" data-trauma-label=\"Trauma (Dealings in the Dark):\" data-entry-uid-link=\"e7\">Trauma (Dealings in the Dark): Physical <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"physical\">0</button>, Mental <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"mental\">0</button>.</p><div class=\"upgrade-entry\" data-entry-uid=\"e10\">\n        <p class=\"upgrade-entry-head\">After Dogs of War (+3 XP)</p>\n        <div class=\"upgrade-columns\">\n          <div class=\"upgrade-col\">\n            <h4>Removed</h4>\n            <ul class=\"card-list\" data-list=\"removed\" role=\"list\"></ul>\n          </div>\n          <div class=\"upgrade-col\">\n            <h4>Added</h4>\n            <ul class=\"card-list\" data-list=\"added\" role=\"list\"></ul>\n          </div>\n        </div>\n        \n      </div><p class=\"scenario-trauma\" data-physical=\"0\" data-mental=\"0\" data-trauma-label=\"Trauma (Dogs of War):\" data-entry-uid-link=\"e10\">Trauma (Dogs of War): Physical <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"physical\">0</button>, Mental <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"mental\">0</button>.</p><div class=\"upgrade-entry\" data-entry-uid=\"dec5-kathmandu-0\"><p class=\"upgrade-entry-head\">After Whistle On the Wind (+0 XP)</p><div class=\"upgrade-columns\"><div class=\"upgrade-col\"><h4>Removed</h4><ul class=\"card-list\" data-list=\"removed\" role=\"list\"></ul></div><div class=\"upgrade-col\"><h4>Added</h4><ul class=\"card-list\" data-list=\"added\" role=\"list\"></ul></div></div></div><p class=\"scenario-trauma\" data-physical=\"0\" data-mental=\"1\" data-trauma-label=\"Trauma (Whistle On the Wind):\" data-entry-uid-link=\"dec5-kathmandu-0\">Trauma (Whistle On the Wind): Physical <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"physical\">0</button>, Mental <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"mental\">1</button>.</p><div class=\"upgrade-entry\" data-entry-uid=\"e13\">\n        <p class=\"upgrade-entry-head\">After The Coiled Serpent (+1 XP)</p>\n        <div class=\"upgrade-columns\" style=\"\">\n          <div class=\"upgrade-col\">\n            <h4>Removed</h4>\n            <ul class=\"card-list\" data-list=\"removed\" role=\"list\"></ul>\n          </div>\n          <div class=\"upgrade-col\">\n            <h4>Added</h4>\n            <ul class=\"card-list\" data-list=\"added\" role=\"list\"><li><span class=\"card-ref\">Relic Hunter (3)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/relic_hunter_3.png\" alt=\"Relic Hunter (3)\" style=\"\"></span></li></ul>\n          </div>\n        </div>\n        \n      </div><p class=\"scenario-trauma\" data-physical=\"0\" data-mental=\"0\" data-trauma-label=\"Trauma (The Coiled Serpent):\" data-entry-uid-link=\"e13\">Trauma (The Coiled Serpent): Physical <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"physical\">0</button>, Mental <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"mental\">0</button>.</p><div class=\"upgrade-entry\" data-entry-uid=\"dec5-shades-0\"><p class=\"upgrade-entry-head\">After Shades of Suffering (+7 XP)</p><div class=\"upgrade-columns\" style=\"\"><div class=\"upgrade-col\"><h4>Removed</h4><ul class=\"card-list\" data-list=\"removed\" role=\"list\"><li><span class=\"card-ref\">Familiar Spirit<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/familiar_spirit.png\" alt=\"Familiar Spirit\" style=\"\"></span></li><li><span class=\"card-ref\">Read the Signs<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/read_the_signs.png\" alt=\"Read the Signs\" style=\"\"></span></li></ul></div><div class=\"upgrade-col\"><h4>Added</h4><ul class=\"card-list\" data-list=\"added\" role=\"list\"><li><span class=\"card-ref story-card-ref\">Inspector Flint: With Pride and Care (Story)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/inspector_flint_with_pride_and_care.png\" alt=\"Inspector Flint: With Pride and Care (Story)\" style=\"\"></span></li><li><span class=\"card-ref\">Sign Magick (3)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/sign_magick_3.png\" alt=\"Sign Magick (3)\" style=\"\"></span></li><li><span class=\"card-ref\">Suggestion (4)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/suggestion_4.png\" alt=\"Suggestion (4)\" style=\"\"></span></li></ul></div></div></div><p class=\"scenario-trauma\" data-physical=\"1\" data-mental=\"0\" data-trauma-label=\"Trauma (Shades of Suffering):\" data-entry-uid-link=\"dec5-shades-0\">Trauma (Shades of Suffering): Physical <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"physical\">1</button>, Mental <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"mental\">0</button>.</p><div class=\"upgrade-entry\" data-entry-uid=\"dec5-gamma-0\"><p class=\"upgrade-entry-head\">After Status Report Gamma (+0 XP)</p><div class=\"upgrade-columns\"><div class=\"upgrade-col\"><h4>Removed</h4><ul class=\"card-list\" data-list=\"removed\" role=\"list\"></ul></div><div class=\"upgrade-col\"><h4>Added</h4><ul class=\"card-list\" data-list=\"added\" role=\"list\"><li><span class=\"card-ref story-card-ref\">Paradimensional Understanding (Story)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/paradimensional_understanding.png\" alt=\"Paradimensional Understanding (Story)\" style=\"\"></span></li></ul></div></div></div><p class=\"scenario-trauma\" data-physical=\"0\" data-mental=\"0\" data-trauma-label=\"Trauma (Status Report Gamma):\" data-entry-uid-link=\"dec5-gamma-0\">Trauma (Status Report Gamma): Physical <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"physical\">0</button>, Mental <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"mental\">0</button>.</p>"
         },
         {
           "name": "Norman Withers",
@@ -211,8 +852,8 @@
             "physical": 0,
             "mental": 0
           },
-          "currentTraumaStatus": "Current Trauma Status: Physical 0, Mental 0.",
-          "upgradeHtml": "<p class=\"campaign-start-note\">Campaign Start (10/31/2026): Base deck recorded for the Scarlet Keys run.</p><div class=\"upgrade-entry\" data-entry-uid=\"e2\">\n        <p class=\"upgrade-entry-head\">After Riddles and Rain (+6 XP)</p>\n        <div class=\"upgrade-columns\">\n          <div class=\"upgrade-col\">\n            <h4>Removed</h4>\n            <ul class=\"card-list\" data-list=\"removed\"><li><span class=\"card-ref\">Guts (x2)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/guts.png\" alt=\"Guts (x2)\"></span></li></ul>\n          </div>\n          <div class=\"upgrade-col\">\n            <h4>Added</h4>\n            <ul class=\"card-list\" data-list=\"added\"><li><span class=\"card-ref\">Astronomical Atlas (3) (x2)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/astronomical_atlas_3.png\" alt=\"Astronomical Atlas (3) (x2)\"></span></li></ul>\n          </div>\n        </div>\n        \n      </div><p class=\"scenario-trauma\" data-physical=\"0\" data-mental=\"0\" data-trauma-label=\"Trauma (Riddles and Rain):\" data-entry-uid-link=\"e2\">Trauma (Riddles and Rain): Physical <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"physical\">0</button>, Mental <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"mental\">0</button>.</p>"
+          "currentTraumaStatus": "Current Trauma Status: Physical 2, Mental 1.",
+          "upgradeHtml": "<p class=\"campaign-start-note\">Campaign Start (10/31/2026): Base deck recorded for the Scarlet Keys run.</p><div class=\"upgrade-entry\" data-entry-uid=\"e2\">\n        <p class=\"upgrade-entry-head\">After Riddles and Rain (+6 XP)</p>\n        <div class=\"upgrade-columns\">\n          <div class=\"upgrade-col\">\n            <h4>Removed</h4>\n            <ul class=\"card-list\" data-list=\"removed\" role=\"list\"><li><span class=\"card-ref\">Guts (x2)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/guts.png\" alt=\"Guts (x2)\"></span></li></ul>\n          </div>\n          <div class=\"upgrade-col\">\n            <h4>Added</h4>\n            <ul class=\"card-list\" data-list=\"added\" role=\"list\"><li><span class=\"card-ref\">Astronomical Atlas (3) (x2)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/astronomical_atlas_3.png\" alt=\"Astronomical Atlas (3) (x2)\"></span></li></ul>\n          </div>\n        </div>\n        \n      </div><p class=\"scenario-trauma\" data-physical=\"0\" data-mental=\"0\" data-trauma-label=\"Trauma (Riddles and Rain):\" data-entry-uid-link=\"e2\">Trauma (Riddles and Rain): Physical <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"physical\">0</button>, Mental <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"mental\">0</button>.</p><div class=\"upgrade-entry\" data-entry-uid=\"e4\">\n        <p class=\"upgrade-entry-head\">After side story (Carnevale of Horrors) (+5 XP)</p>\n        <div class=\"upgrade-columns\">\n          <div class=\"upgrade-col\">\n            <h4>Removed</h4>\n            <ul class=\"card-list\" data-list=\"removed\" role=\"list\"><li><span class=\"card-ref\">Astounding Revelation<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/astounding_revelation.png\" alt=\"Astounding Revelation\" style=\"\"></span></li><li><span class=\"card-ref\">Fine Clothes<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/fine_clothes.png\" alt=\"Fine Clothes\"></span></li></ul>\n          </div>\n          <div class=\"upgrade-col\">\n            <h4>Added</h4>\n            <ul class=\"card-list\" data-list=\"added\" role=\"list\"><li><span class=\"card-ref\">Divination (4)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/divination_4.png\" alt=\"Divination (4)\"></span></li><li><span class=\"card-ref\">Ghastly Possession (1)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/ghastly_possession_1.png\" alt=\"Ghastly Possession (1)\"></span></li><li><span class=\"card-ref story-card-ref\">Pantalone (Story)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/pantalone.png\" alt=\"Pantalone (Story)\"></span></li></ul>\n          </div>\n        </div>\n        \n      </div><p class=\"scenario-trauma\" data-physical=\"1\" data-mental=\"0\" data-trauma-label=\"Trauma (side story (Carnevale of Horrors)):\" data-entry-uid-link=\"e4\">Trauma (side story (Carnevale of Horrors)): Physical <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"physical\">1</button>, Mental <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"mental\">0</button>.</p><div class=\"upgrade-entry\" data-entry-uid=\"e8\"><p class=\"upgrade-entry-head\">After Dealings in the Dark (+5 XP)</p><div class=\"upgrade-columns\" style=\"\"><div class=\"upgrade-col\"><h4>Removed</h4><ul class=\"card-list\" data-list=\"removed\" role=\"list\"><li><span class=\"card-ref\">Perception<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/perception.png\" alt=\"Perception\"></span></li><li><span class=\"card-ref\">\"I've got a plan!\"<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/ive_got_a_plan.png\" alt=\"&quot;I've got a plan!&quot;\"></span></li></ul></div><div class=\"upgrade-col\"><h4>Added</h4><ul class=\"card-list\" data-list=\"added\" role=\"list\"><li><span class=\"card-ref\">Divination (4)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/divination_4.png\" alt=\"Divination (4)\"></span></li><li><span class=\"card-ref\">Ghastly Possession (1)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/ghastly_possession_1.png\" alt=\"Ghastly Possession (1)\"></span></li></ul></div></div></div><p class=\"scenario-trauma\" data-physical=\"0\" data-mental=\"0\" data-trauma-label=\"Trauma (Dealings in the Dark):\" data-entry-uid-link=\"e8\">Trauma (Dealings in the Dark): Physical <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"physical\">0</button>, Mental <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"mental\">0</button>.</p><div class=\"upgrade-entry\" data-entry-uid=\"e11\">\n        <p class=\"upgrade-entry-head\">After Dogs of War (+3 XP)</p>\n        <div class=\"upgrade-columns\">\n          <div class=\"upgrade-col\">\n            <h4>Removed</h4>\n            <ul class=\"card-list\" data-list=\"removed\" role=\"list\"></ul>\n          </div>\n          <div class=\"upgrade-col\">\n            <h4>Added</h4>\n            <ul class=\"card-list\" data-list=\"added\" role=\"list\"></ul>\n          </div>\n        </div>\n        \n      </div><p class=\"scenario-trauma\" data-physical=\"0\" data-mental=\"0\" data-trauma-label=\"Trauma (Dogs of War):\" data-entry-uid-link=\"e11\">Trauma (Dogs of War): Physical <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"physical\">0</button>, Mental <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"mental\">0</button>.</p><div class=\"upgrade-entry\" data-entry-uid=\"dec5-kathmandu-1\"><p class=\"upgrade-entry-head\">After Whistle On the Wind (+0 XP)</p><div class=\"upgrade-columns\"><div class=\"upgrade-col\"><h4>Removed</h4><ul class=\"card-list\" data-list=\"removed\" role=\"list\"></ul></div><div class=\"upgrade-col\"><h4>Added</h4><ul class=\"card-list\" data-list=\"added\" role=\"list\"></ul></div></div></div><p class=\"scenario-trauma\" data-physical=\"0\" data-mental=\"1\" data-trauma-label=\"Trauma (Whistle On the Wind):\" data-entry-uid-link=\"dec5-kathmandu-1\">Trauma (Whistle On the Wind): Physical <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"physical\">0</button>, Mental <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"mental\">1</button>.</p><div class=\"upgrade-entry\" data-entry-uid=\"e14\">\n        <p class=\"upgrade-entry-head\">After The Coiled Serpent (+1 XP)</p>\n        <div class=\"upgrade-columns\" style=\"\">\n          <div class=\"upgrade-col\">\n            <h4>Removed</h4>\n            <ul class=\"card-list\" data-list=\"removed\" role=\"list\"><li><span class=\"card-ref\">Enraptured<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/enraptured.png\" alt=\"Enraptured\"></span></li><li><span class=\"card-ref\">Perception<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/perception.png\" alt=\"Perception\" style=\"\"></span></li></ul>\n          </div>\n          <div class=\"upgrade-col\">\n            <h4>Added</h4>\n            <ul class=\"card-list\" data-list=\"added\" role=\"list\"><li><span class=\"card-ref\">Enraptured (2)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/enraptured_2.png\" alt=\"Enraptured (2)\" style=\"\"></span></li><li><span class=\"card-ref\">Fearless (2)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/fearless_2.png\" alt=\"Fearless (2)\"></span></li></ul>\n          </div>\n        </div>\n        \n      </div><p class=\"scenario-trauma\" data-physical=\"0\" data-mental=\"0\" data-trauma-label=\"Trauma (The Coiled Serpent):\" data-entry-uid-link=\"e14\">Trauma (The Coiled Serpent): Physical <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"physical\">0</button>, Mental <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"mental\">0</button>.</p><div class=\"upgrade-entry\" data-entry-uid=\"dec5-shades-1\"><p class=\"upgrade-entry-head\">After Shades of Suffering (+7 XP)</p><div class=\"upgrade-columns\" style=\"\"><div class=\"upgrade-col\"><h4>Removed</h4><ul class=\"card-list\" data-list=\"removed\" role=\"list\"><li><span class=\"card-ref\">Astounding Revelation<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/astounding_revelation.png\" alt=\"Astounding Revelation\"></span></li><li><span class=\"card-ref\">Research Librarian<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/research_librarian.png\" alt=\"Research Librarian\"></span></li></ul></div><div class=\"upgrade-col\"><h4>Added</h4><ul class=\"card-list\" data-list=\"added\" role=\"list\"><li><span class=\"card-ref\">Earthly Serenity (4)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/earthly_serenity_4.png\" alt=\"Earthly Serenity (4)\"></span></li><li><span class=\"card-ref\">Bulletproof Vest (3)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/bulletproof_vest_3.png\" alt=\"Bulletproof Vest (3)\"></span></li></ul></div></div></div><p class=\"scenario-trauma\" data-physical=\"1\" data-mental=\"0\" data-trauma-label=\"Trauma (Shades of Suffering):\" data-entry-uid-link=\"dec5-shades-1\">Trauma (Shades of Suffering): Physical <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"physical\">1</button>, Mental <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"mental\">0</button>.</p><div class=\"upgrade-entry\" data-entry-uid=\"dec5-gamma-1\"><p class=\"upgrade-entry-head\">After Status Report Gamma (+0 XP)</p><div class=\"upgrade-columns\"><div class=\"upgrade-col\"><h4>Removed</h4><ul class=\"card-list\" data-list=\"removed\" role=\"list\"></ul></div><div class=\"upgrade-col\"><h4>Added</h4><ul class=\"card-list\" data-list=\"added\" role=\"list\"><li><span class=\"card-ref story-card-ref\">Paradimensional Understanding (Story)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/paradimensional_understanding.png\" alt=\"Paradimensional Understanding (Story)\" style=\"\"></span></li></ul></div></div></div><p class=\"scenario-trauma\" data-physical=\"0\" data-mental=\"0\" data-trauma-label=\"Trauma (Status Report Gamma):\" data-entry-uid-link=\"dec5-gamma-1\">Trauma (Status Report Gamma): Physical <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"physical\">0</button>, Mental <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"mental\">0</button>.</p>"
         },
         {
           "name": "William Yorick",
@@ -220,13 +861,13 @@
           "imageAlt": "William Yorick",
           "deckSource": "/assets/data/arkham_william_yorick_20261031.json",
           "startingXp": 0,
-          "currentXp": "Current XP: 0",
+          "currentXp": "Current XP: 7",
           "startingTrauma": {
             "physical": 0,
             "mental": 0
           },
-          "currentTraumaStatus": "Current Trauma Status: Physical 0, Mental 0.",
-          "upgradeHtml": "<p class=\"campaign-start-note\">Campaign Start (10/31/2026): Base deck recorded for the Scarlet Keys run.</p><div class=\"upgrade-entry\" data-entry-uid=\"e3\">\n        <p class=\"upgrade-entry-head\">After Riddles and Rain (+6 XP)</p>\n        <div class=\"upgrade-columns\">\n          <div class=\"upgrade-col\">\n            <h4>Removed</h4>\n            <ul class=\"card-list\" data-list=\"removed\"><li><span class=\"card-ref\">Prepared for the Worst<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/prepared_for_the_worst.png\" alt=\"Prepared for the Worst\"></span></li><li><span class=\"card-ref\">Enchanted Blade (x2)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/enchanted_blade.png\" alt=\"Enchanted Blade (x2)\"></span></li></ul>\n          </div>\n          <div class=\"upgrade-col\">\n            <h4>Added</h4>\n            <ul class=\"card-list\" data-list=\"added\"><li><span class=\"card-ref\">Chainsaw (4)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/chainsaw_4.png\" alt=\"Chainsaw (4)\"></span></li><li><span class=\"card-ref\">Hatchet (1) (x2)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/hatchet_1.png\" alt=\"Hatchet (1) (x2)\"></span></li></ul>\n          </div>\n        </div>\n        \n      </div><p class=\"scenario-trauma\" data-physical=\"0\" data-mental=\"0\" data-trauma-label=\"Trauma (Riddles and Rain):\" data-entry-uid-link=\"e3\">Trauma (Riddles and Rain): Physical <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"physical\">0</button>, Mental <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"mental\">0</button>.</p>"
+          "currentTraumaStatus": "Current Trauma Status: Physical 2, Mental 1.",
+          "upgradeHtml": "<p class=\"campaign-start-note\">Campaign Start (10/31/2026): Base deck recorded for the Scarlet Keys run.</p><div class=\"upgrade-entry\" data-entry-uid=\"e3\">\n        <p class=\"upgrade-entry-head\">After Riddles and Rain (+6 XP)</p>\n        <div class=\"upgrade-columns\">\n          <div class=\"upgrade-col\">\n            <h4>Removed</h4>\n            <ul class=\"card-list\" data-list=\"removed\" role=\"list\"><li><span class=\"card-ref\">Prepared for the Worst<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/prepared_for_the_worst.png\" alt=\"Prepared for the Worst\"></span></li><li><span class=\"card-ref\">Enchanted Blade (x2)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/enchanted_blade.png\" alt=\"Enchanted Blade (x2)\"></span></li></ul>\n          </div>\n          <div class=\"upgrade-col\">\n            <h4>Added</h4>\n            <ul class=\"card-list\" data-list=\"added\" role=\"list\"><li><span class=\"card-ref\">Chainsaw (4)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/chainsaw_4.png\" alt=\"Chainsaw (4)\"></span></li><li><span class=\"card-ref\">Hatchet (1) (x2)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/hatchet_1.png\" alt=\"Hatchet (1) (x2)\"></span></li></ul>\n          </div>\n        </div>\n        \n      <div class=\"customized-section\"><h4>Customized</h4><ul class=\"card-list customized-list\" data-list=\"customized\" role=\"list\"><li class=\"customized-card-item\" data-customizable-card-key=\"runic axe\" data-customizable-inherited-ids=\"\" data-customizable-effective-ids=\"\"><span class=\"draft-card-inline customized-card-inline\"><span class=\"card-ref\" tabindex=\"0\">Runic Axe<div class=\"card-preview customizable-preview\"><img class=\"customizable-preview-image\" src=\"/assets/boardgames/ahlcg_cards/runic_axe.png\" alt=\"Runic Axe\"><div class=\"customizable-preview-panel\"><h4>Customization Sheet</h4><p class=\"customizable-preview-legend\"><span class=\"legend-chip is-inherited\">Existing</span><span class=\"legend-chip is-upgrade\">This Upgrade</span></p><div class=\"customizable-group\"><div class=\"customizable-group-head\"><span class=\"customizable-group-label\">Heirloom</span><div class=\"customizable-group-boxes\"><span class=\"customizable-box\">1</span></div></div><p class=\"customizable-group-text\">This asset gets -1 cost and gains the <strong><em>Relic</em></strong> trait.</p></div><div class=\"customizable-group\"><div class=\"customizable-group-head\"><span class=\"customizable-group-label\">Inscription of Glory</span><div class=\"customizable-group-boxes\"><span class=\"customizable-box\">1</span></div></div><p class=\"customizable-group-text\">Add this inscription: \"- <em>Glory</em> - If this attack defeats an enemy, choose one: draw 1 card, heal 1 damage, or heal 1 horror.\"</p></div><div class=\"customizable-group\"><div class=\"customizable-group-head\"><span class=\"customizable-group-label\">Inscription of the Elders</span><div class=\"customizable-group-boxes\"><span class=\"customizable-box\">1</span></div></div><p class=\"customizable-group-text\">Add this inscription: \"- <em>Elders</em> - If this attack succeeds by an amount equal to or greater than your location's shroud, discover 1 clue at your location.\"</p></div><div class=\"customizable-group\"><div class=\"customizable-group-head\"><span class=\"customizable-group-label\">Inscription of the Hunt</span><div class=\"customizable-group-boxes\"><span class=\"customizable-box\">1</span></div></div><p class=\"customizable-group-text\">Add this inscription: \"- <em>Hunt</em> - Immediately move to a connecting location or engage an enemy at your location.\"</p></div><div class=\"customizable-group\"><div class=\"customizable-group-head\"><span class=\"customizable-group-label\">Inscription of Fury</span><div class=\"customizable-group-boxes\"><span class=\"customizable-box\">1</span></div></div><p class=\"customizable-group-text\">Add this inscription: \"- <em>Fury</em> - If this attack is successful, in addition to its standard damage, deal 1 damage to each other enemy engaged with you.\"</p></div><div class=\"customizable-group\"><div class=\"customizable-group-head\"><span class=\"customizable-group-label\">Ancient Power</span><div class=\"customizable-group-boxes\"><span class=\"customizable-box\">1</span><span class=\"customizable-box\">2</span><span class=\"customizable-box\">3</span></div></div><p class=\"customizable-group-text\">You may imbue the same inscription up to three times.</p></div><div class=\"customizable-group\"><div class=\"customizable-group-head\"><span class=\"customizable-group-label\">Saga</span><div class=\"customizable-group-boxes\"><span class=\"customizable-box\">1</span><span class=\"customizable-box\">2</span><span class=\"customizable-box\">3</span></div></div><p class=\"customizable-group-text\">Replenish 2 of Runic Axe's charges at the start of each round, instead of only 1.</p></div><div class=\"customizable-group\"><div class=\"customizable-group-head\"><span class=\"customizable-group-label\">Scriptweaver</span><div class=\"customizable-group-boxes\"><span class=\"customizable-box\">1</span><span class=\"customizable-box\">2</span><span class=\"customizable-box\">3</span><span class=\"customizable-box\">4</span></div></div><p class=\"customizable-group-text\">For every charge spent, you may imbue the axe with up to two different inscriptions.</p></div></div></div></span></span><div class=\"customizable-row-summary\">No checkboxes selected yet.</div></li></ul></div></div><p class=\"scenario-trauma\" data-physical=\"0\" data-mental=\"0\" data-trauma-label=\"Trauma (Riddles and Rain):\" data-entry-uid-link=\"e3\">Trauma (Riddles and Rain): Physical <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"physical\">0</button>, Mental <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"mental\">0</button>.</p><div class=\"upgrade-entry\" data-entry-uid=\"e5\">\n        <p class=\"upgrade-entry-head\">After side story (Carnevale of Horrors) (+5 XP)</p>\n        <div class=\"upgrade-columns\">\n          <div class=\"upgrade-col\">\n            <h4>Removed</h4>\n            <ul class=\"card-list\" data-list=\"removed\" role=\"list\"><li><span class=\"card-ref\">Guard Dog (x2)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/guard_dog.png\" alt=\"Guard Dog (x2)\"></span></li><li><span class=\"card-ref\">Prepared for the Worst<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/prepared_for_the_worst.png\" alt=\"Prepared for the Worst\"></span></li></ul>\n          </div>\n          <div class=\"upgrade-col\">\n            <h4>Added</h4>\n            <ul class=\"card-list\" data-list=\"added\" role=\"list\"><li><span class=\"card-ref\">Guard Dog (2) (x2)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/guard_dog_2.png\" alt=\"Guard Dog (2) (x2)\"></span></li><li><span class=\"card-ref\">Miss Doyle: Cat General of Ulthar (1)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/miss_doyle_cat_general_of_ulthar_1.png\" alt=\"Miss Doyle: Cat General of Ulthar (1)\"></span></li><li><span class=\"card-ref story-card-ref\">Bauta (Story)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/bauta.png\" alt=\"Bauta (Story)\"></span></li></ul>\n          </div>\n        </div>\n        \n      <div class=\"customized-section\"><h4>Customized</h4><ul class=\"card-list customized-list\" data-list=\"customized\" role=\"list\"><li class=\"customized-card-item\" data-customizable-card-key=\"runic axe\" data-customizable-inherited-ids=\"\" data-customizable-effective-ids=\"\"><span class=\"draft-card-inline customized-card-inline\"><span class=\"card-ref\" tabindex=\"0\">Runic Axe<div class=\"card-preview customizable-preview\"><img class=\"customizable-preview-image\" src=\"/assets/boardgames/ahlcg_cards/runic_axe.png\" alt=\"Runic Axe\"><div class=\"customizable-preview-panel\"><h4>Customization Sheet</h4><p class=\"customizable-preview-legend\"><span class=\"legend-chip is-inherited\">Existing</span><span class=\"legend-chip is-upgrade\">This Upgrade</span></p><div class=\"customizable-group\"><div class=\"customizable-group-head\"><span class=\"customizable-group-label\">Heirloom</span><div class=\"customizable-group-boxes\"><span class=\"customizable-box\">1</span></div></div><p class=\"customizable-group-text\">This asset gets -1 cost and gains the <strong><em>Relic</em></strong> trait.</p></div><div class=\"customizable-group\"><div class=\"customizable-group-head\"><span class=\"customizable-group-label\">Inscription of Glory</span><div class=\"customizable-group-boxes\"><span class=\"customizable-box\">1</span></div></div><p class=\"customizable-group-text\">Add this inscription: \"- <em>Glory</em> - If this attack defeats an enemy, choose one: draw 1 card, heal 1 damage, or heal 1 horror.\"</p></div><div class=\"customizable-group\"><div class=\"customizable-group-head\"><span class=\"customizable-group-label\">Inscription of the Elders</span><div class=\"customizable-group-boxes\"><span class=\"customizable-box\">1</span></div></div><p class=\"customizable-group-text\">Add this inscription: \"- <em>Elders</em> - If this attack succeeds by an amount equal to or greater than your location's shroud, discover 1 clue at your location.\"</p></div><div class=\"customizable-group\"><div class=\"customizable-group-head\"><span class=\"customizable-group-label\">Inscription of the Hunt</span><div class=\"customizable-group-boxes\"><span class=\"customizable-box\">1</span></div></div><p class=\"customizable-group-text\">Add this inscription: \"- <em>Hunt</em> - Immediately move to a connecting location or engage an enemy at your location.\"</p></div><div class=\"customizable-group\"><div class=\"customizable-group-head\"><span class=\"customizable-group-label\">Inscription of Fury</span><div class=\"customizable-group-boxes\"><span class=\"customizable-box\">1</span></div></div><p class=\"customizable-group-text\">Add this inscription: \"- <em>Fury</em> - If this attack is successful, in addition to its standard damage, deal 1 damage to each other enemy engaged with you.\"</p></div><div class=\"customizable-group\"><div class=\"customizable-group-head\"><span class=\"customizable-group-label\">Ancient Power</span><div class=\"customizable-group-boxes\"><span class=\"customizable-box\">1</span><span class=\"customizable-box\">2</span><span class=\"customizable-box\">3</span></div></div><p class=\"customizable-group-text\">You may imbue the same inscription up to three times.</p></div><div class=\"customizable-group\"><div class=\"customizable-group-head\"><span class=\"customizable-group-label\">Saga</span><div class=\"customizable-group-boxes\"><span class=\"customizable-box\">1</span><span class=\"customizable-box\">2</span><span class=\"customizable-box\">3</span></div></div><p class=\"customizable-group-text\">Replenish 2 of Runic Axe's charges at the start of each round, instead of only 1.</p></div><div class=\"customizable-group\"><div class=\"customizable-group-head\"><span class=\"customizable-group-label\">Scriptweaver</span><div class=\"customizable-group-boxes\"><span class=\"customizable-box\">1</span><span class=\"customizable-box\">2</span><span class=\"customizable-box\">3</span><span class=\"customizable-box\">4</span></div></div><p class=\"customizable-group-text\">For every charge spent, you may imbue the axe with up to two different inscriptions.</p></div></div></div></span></span><div class=\"customizable-row-summary\">No checkboxes selected yet.</div></li></ul></div></div><p class=\"scenario-trauma\" data-physical=\"1\" data-mental=\"0\" data-trauma-label=\"Trauma (side story (Carnevale of Horrors)):\" data-entry-uid-link=\"e5\">Trauma (side story (Carnevale of Horrors)): Physical <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"physical\">1</button>, Mental <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"mental\">0</button>.</p><div class=\"upgrade-entry\" data-entry-uid=\"e9\"><p class=\"upgrade-entry-head\">After Dealings in the Dark (+5 XP)</p><div class=\"upgrade-columns\" style=\"\"><div class=\"upgrade-col\"><h4>Removed</h4><ul class=\"card-list\" data-list=\"removed\" role=\"list\"><li><span class=\"card-ref\">Cherished Keepsake<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/cherished_keepsake.png\" alt=\"Cherished Keepsake\"></span></li></ul></div><div class=\"upgrade-col\"><h4>Added</h4><ul class=\"card-list\" data-list=\"added\" role=\"list\"><li><span class=\"card-ref\">Precious Memento: From a Former Life (4)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/precious_memento_from_a_former_life_4.png\" alt=\"Precious Memento: From a Former Life (4)\"></span></li></ul></div></div><div class=\"customized-section\" style=\"\"><h4>Customized</h4><ul class=\"card-list customized-list\" data-list=\"customized\" role=\"list\"><li class=\"customized-card-item\" data-customizable-upgrade-ids=\"inscription_of_the_elders.1\" data-customizable-snapshot-ids=\"inscription_of_the_elders.1\" data-customizable-card-key=\"runic axe\" data-customizable-inherited-ids=\"\" data-customizable-effective-ids=\"inscription_of_the_elders.1\"><span class=\"draft-card-inline customized-card-inline\"><span class=\"card-ref\" tabindex=\"0\">Runic Axe<div class=\"card-preview customizable-preview\"><img class=\"customizable-preview-image\" src=\"/assets/boardgames/ahlcg_cards/runic_axe.png\" alt=\"Runic Axe\"><div class=\"customizable-preview-panel\"><h4>Customization Sheet</h4><p class=\"customizable-preview-legend\"><span class=\"legend-chip is-inherited\">Existing</span><span class=\"legend-chip is-upgrade\">This Upgrade</span></p><div class=\"customizable-group\"><div class=\"customizable-group-head\"><span class=\"customizable-group-label\">Heirloom</span><div class=\"customizable-group-boxes\"><span class=\"customizable-box\">1</span></div></div><p class=\"customizable-group-text\">This asset gets -1 cost and gains the <strong><em>Relic</em></strong> trait.</p></div><div class=\"customizable-group\"><div class=\"customizable-group-head\"><span class=\"customizable-group-label\">Inscription of Glory</span><div class=\"customizable-group-boxes\"><span class=\"customizable-box\">1</span></div></div><p class=\"customizable-group-text\">Add this inscription: \"- <em>Glory</em> - If this attack defeats an enemy, choose one: draw 1 card, heal 1 damage, or heal 1 horror.\"</p></div><div class=\"customizable-group\"><div class=\"customizable-group-head\"><span class=\"customizable-group-label\">Inscription of the Elders</span><div class=\"customizable-group-boxes\"><span class=\"customizable-box is-upgrade\">1</span></div></div><p class=\"customizable-group-text\">Add this inscription: \"- <em>Elders</em> - If this attack succeeds by an amount equal to or greater than your location's shroud, discover 1 clue at your location.\"</p></div><div class=\"customizable-group\"><div class=\"customizable-group-head\"><span class=\"customizable-group-label\">Inscription of the Hunt</span><div class=\"customizable-group-boxes\"><span class=\"customizable-box\">1</span></div></div><p class=\"customizable-group-text\">Add this inscription: \"- <em>Hunt</em> - Immediately move to a connecting location or engage an enemy at your location.\"</p></div><div class=\"customizable-group\"><div class=\"customizable-group-head\"><span class=\"customizable-group-label\">Inscription of Fury</span><div class=\"customizable-group-boxes\"><span class=\"customizable-box\">1</span></div></div><p class=\"customizable-group-text\">Add this inscription: \"- <em>Fury</em> - If this attack is successful, in addition to its standard damage, deal 1 damage to each other enemy engaged with you.\"</p></div><div class=\"customizable-group\"><div class=\"customizable-group-head\"><span class=\"customizable-group-label\">Ancient Power</span><div class=\"customizable-group-boxes\"><span class=\"customizable-box\">1</span><span class=\"customizable-box\">2</span><span class=\"customizable-box\">3</span></div></div><p class=\"customizable-group-text\">You may imbue the same inscription up to three times.</p></div><div class=\"customizable-group\"><div class=\"customizable-group-head\"><span class=\"customizable-group-label\">Saga</span><div class=\"customizable-group-boxes\"><span class=\"customizable-box\">1</span><span class=\"customizable-box\">2</span><span class=\"customizable-box\">3</span></div></div><p class=\"customizable-group-text\">Replenish 2 of Runic Axe's charges at the start of each round, instead of only 1.</p></div><div class=\"customizable-group\"><div class=\"customizable-group-head\"><span class=\"customizable-group-label\">Scriptweaver</span><div class=\"customizable-group-boxes\"><span class=\"customizable-box\">1</span><span class=\"customizable-box\">2</span><span class=\"customizable-box\">3</span><span class=\"customizable-box\">4</span></div></div><p class=\"customizable-group-text\">For every charge spent, you may imbue the axe with up to two different inscriptions.</p></div></div></div></span></span><div class=\"customizable-row-summary\">Inscription of the Elders 1/1 (+1)</div></li></ul></div></div><p class=\"scenario-trauma\" data-physical=\"0\" data-mental=\"0\" data-trauma-label=\"Trauma (Dealings in the Dark):\" data-entry-uid-link=\"e9\">Trauma (Dealings in the Dark): Physical <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"physical\">0</button>, Mental <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"mental\">0</button>.</p><div class=\"upgrade-entry\" data-entry-uid=\"e12\">\n        <p class=\"upgrade-entry-head\">After Dogs of War (+3 XP)</p>\n        <div class=\"upgrade-columns\" style=\"\">\n          <div class=\"upgrade-col\">\n            <h4>Removed</h4>\n            <ul class=\"card-list\" data-list=\"removed\" role=\"list\"></ul>\n          </div>\n          <div class=\"upgrade-col\">\n            <h4>Added</h4>\n            <ul class=\"card-list\" data-list=\"added\" role=\"list\"></ul>\n          </div>\n        </div>\n        <div class=\"customized-section\" style=\"\"><h4>Customized</h4><ul class=\"card-list customized-list\" data-list=\"customized\" role=\"list\"><li class=\"customized-card-item\" data-customizable-snapshot-ids=\"inscription_of_the_elders.1\" data-customizable-card-key=\"runic axe\" data-customizable-inherited-ids=\"inscription_of_the_elders.1\" data-customizable-effective-ids=\"inscription_of_the_elders.1\"><span class=\"draft-card-inline customized-card-inline\"><span class=\"card-ref\" tabindex=\"0\">Runic Axe<div class=\"card-preview customizable-preview\"><img class=\"customizable-preview-image\" src=\"/assets/boardgames/ahlcg_cards/runic_axe.png\" alt=\"Runic Axe\"><div class=\"customizable-preview-panel\"><h4>Customization Sheet</h4><p class=\"customizable-preview-legend\"><span class=\"legend-chip is-inherited\">Existing</span><span class=\"legend-chip is-upgrade\">This Upgrade</span></p><div class=\"customizable-group\"><div class=\"customizable-group-head\"><span class=\"customizable-group-label\">Heirloom</span><div class=\"customizable-group-boxes\"><span class=\"customizable-box\">1</span></div></div><p class=\"customizable-group-text\">This asset gets -1 cost and gains the <strong><em>Relic</em></strong> trait.</p></div><div class=\"customizable-group\"><div class=\"customizable-group-head\"><span class=\"customizable-group-label\">Inscription of Glory</span><div class=\"customizable-group-boxes\"><span class=\"customizable-box\">1</span></div></div><p class=\"customizable-group-text\">Add this inscription: \"- <em>Glory</em> - If this attack defeats an enemy, choose one: draw 1 card, heal 1 damage, or heal 1 horror.\"</p></div><div class=\"customizable-group\"><div class=\"customizable-group-head\"><span class=\"customizable-group-label\">Inscription of the Elders</span><div class=\"customizable-group-boxes\"><span class=\"customizable-box is-inherited\">1</span></div></div><p class=\"customizable-group-text\">Add this inscription: \"- <em>Elders</em> - If this attack succeeds by an amount equal to or greater than your location's shroud, discover 1 clue at your location.\"</p></div><div class=\"customizable-group\"><div class=\"customizable-group-head\"><span class=\"customizable-group-label\">Inscription of the Hunt</span><div class=\"customizable-group-boxes\"><span class=\"customizable-box\">1</span></div></div><p class=\"customizable-group-text\">Add this inscription: \"- <em>Hunt</em> - Immediately move to a connecting location or engage an enemy at your location.\"</p></div><div class=\"customizable-group\"><div class=\"customizable-group-head\"><span class=\"customizable-group-label\">Inscription of Fury</span><div class=\"customizable-group-boxes\"><span class=\"customizable-box\">1</span></div></div><p class=\"customizable-group-text\">Add this inscription: \"- <em>Fury</em> - If this attack is successful, in addition to its standard damage, deal 1 damage to each other enemy engaged with you.\"</p></div><div class=\"customizable-group\"><div class=\"customizable-group-head\"><span class=\"customizable-group-label\">Ancient Power</span><div class=\"customizable-group-boxes\"><span class=\"customizable-box\">1</span><span class=\"customizable-box\">2</span><span class=\"customizable-box\">3</span></div></div><p class=\"customizable-group-text\">You may imbue the same inscription up to three times.</p></div><div class=\"customizable-group\"><div class=\"customizable-group-head\"><span class=\"customizable-group-label\">Saga</span><div class=\"customizable-group-boxes\"><span class=\"customizable-box\">1</span><span class=\"customizable-box\">2</span><span class=\"customizable-box\">3</span></div></div><p class=\"customizable-group-text\">Replenish 2 of Runic Axe's charges at the start of each round, instead of only 1.</p></div><div class=\"customizable-group\"><div class=\"customizable-group-head\"><span class=\"customizable-group-label\">Scriptweaver</span><div class=\"customizable-group-boxes\"><span class=\"customizable-box\">1</span><span class=\"customizable-box\">2</span><span class=\"customizable-box\">3</span><span class=\"customizable-box\">4</span></div></div><p class=\"customizable-group-text\">For every charge spent, you may imbue the axe with up to two different inscriptions.</p></div></div></div></span></span><div class=\"customizable-row-summary\">Inscription of the Elders 1/1</div></li></ul></div>\n      </div><p class=\"scenario-trauma\" data-physical=\"0\" data-mental=\"0\" data-trauma-label=\"Trauma (Dogs of War):\" data-entry-uid-link=\"e12\">Trauma (Dogs of War): Physical <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"physical\">0</button>, Mental <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"mental\">0</button>.</p><div class=\"upgrade-entry\" data-entry-uid=\"dec5-kathmandu-2\"><p class=\"upgrade-entry-head\">After Whistle On the Wind (+0 XP)</p><div class=\"upgrade-columns\"><div class=\"upgrade-col\"><h4>Removed</h4><ul class=\"card-list\" data-list=\"removed\" role=\"list\"></ul></div><div class=\"upgrade-col\"><h4>Added</h4><ul class=\"card-list\" data-list=\"added\" role=\"list\"></ul></div></div><div class=\"customized-section\"><h4>Customized</h4><ul class=\"card-list customized-list\" data-list=\"customized\"><li class=\"customized-card-item\" data-customizable-snapshot-ids=\"inscription_of_the_elders.1\" data-customizable-card-key=\"runic axe\" data-customizable-inherited-ids=\"inscription_of_the_elders.1\" data-customizable-effective-ids=\"inscription_of_the_elders.1\"><span class=\"draft-card-inline customized-card-inline\"><span class=\"card-ref\" tabindex=\"0\">Runic Axe<div class=\"card-preview customizable-preview\"><img class=\"customizable-preview-image\" src=\"/assets/boardgames/ahlcg_cards/runic_axe.png\" alt=\"Runic Axe\"><div class=\"customizable-preview-panel\"><h4>Customization Sheet</h4><p class=\"customizable-preview-legend\"><span class=\"legend-chip is-inherited\">Existing</span><span class=\"legend-chip is-upgrade\">This Upgrade</span></p><div class=\"customizable-group\"><div class=\"customizable-group-head\"><span class=\"customizable-group-label\">Heirloom</span><div class=\"customizable-group-boxes\"><span class=\"customizable-box\">1</span></div></div><p class=\"customizable-group-text\">This asset gets -1 cost and gains the <strong><em>Relic</em></strong> trait.</p></div><div class=\"customizable-group\"><div class=\"customizable-group-head\"><span class=\"customizable-group-label\">Inscription of Glory</span><div class=\"customizable-group-boxes\"><span class=\"customizable-box\">1</span></div></div><p class=\"customizable-group-text\">Add this inscription: \"- <em>Glory</em> - If this attack defeats an enemy, choose one: draw 1 card, heal 1 damage, or heal 1 horror.\"</p></div><div class=\"customizable-group\"><div class=\"customizable-group-head\"><span class=\"customizable-group-label\">Inscription of the Elders</span><div class=\"customizable-group-boxes\"><span class=\"customizable-box is-inherited\">1</span></div></div><p class=\"customizable-group-text\">Add this inscription: \"- <em>Elders</em> - If this attack succeeds by an amount equal to or greater than your location's shroud, discover 1 clue at your location.\"</p></div><div class=\"customizable-group\"><div class=\"customizable-group-head\"><span class=\"customizable-group-label\">Inscription of the Hunt</span><div class=\"customizable-group-boxes\"><span class=\"customizable-box\">1</span></div></div><p class=\"customizable-group-text\">Add this inscription: \"- <em>Hunt</em> - Immediately move to a connecting location or engage an enemy at your location.\"</p></div><div class=\"customizable-group\"><div class=\"customizable-group-head\"><span class=\"customizable-group-label\">Inscription of Fury</span><div class=\"customizable-group-boxes\"><span class=\"customizable-box\">1</span></div></div><p class=\"customizable-group-text\">Add this inscription: \"- <em>Fury</em> - If this attack is successful, in addition to its standard damage, deal 1 damage to each other enemy engaged with you.\"</p></div><div class=\"customizable-group\"><div class=\"customizable-group-head\"><span class=\"customizable-group-label\">Ancient Power</span><div class=\"customizable-group-boxes\"><span class=\"customizable-box\">1</span><span class=\"customizable-box\">2</span><span class=\"customizable-box\">3</span></div></div><p class=\"customizable-group-text\">You may imbue the same inscription up to three times.</p></div><div class=\"customizable-group\"><div class=\"customizable-group-head\"><span class=\"customizable-group-label\">Saga</span><div class=\"customizable-group-boxes\"><span class=\"customizable-box\">1</span><span class=\"customizable-box\">2</span><span class=\"customizable-box\">3</span></div></div><p class=\"customizable-group-text\">Replenish 2 of Runic Axe's charges at the start of each round, instead of only 1.</p></div><div class=\"customizable-group\"><div class=\"customizable-group-head\"><span class=\"customizable-group-label\">Scriptweaver</span><div class=\"customizable-group-boxes\"><span class=\"customizable-box\">1</span><span class=\"customizable-box\">2</span><span class=\"customizable-box\">3</span><span class=\"customizable-box\">4</span></div></div><p class=\"customizable-group-text\">For every charge spent, you may imbue the axe with up to two different inscriptions.</p></div></div></div></span></span><div class=\"customizable-row-summary\">Inscription of the Elders 1/1</div></li></ul></div></div><p class=\"scenario-trauma\" data-physical=\"0\" data-mental=\"1\" data-trauma-label=\"Trauma (Whistle On the Wind):\" data-entry-uid-link=\"dec5-kathmandu-2\">Trauma (Whistle On the Wind): Physical <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"physical\">0</button>, Mental <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"mental\">1</button>.</p><div class=\"upgrade-entry\" data-entry-uid=\"e15\">\n        <p class=\"upgrade-entry-head\">After The Coiled Serpent (+1 XP)</p>\n        <div class=\"upgrade-columns\" style=\"\">\n          <div class=\"upgrade-col\">\n            <h4>Removed</h4>\n            <ul class=\"card-list\" data-list=\"removed\" role=\"list\"><li><span class=\"card-ref\">Live and Learn<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/live_and_learn.png\" alt=\"Live and Learn\" style=\"\"></span></li><li><span class=\"card-ref\">Cherished Keepsake<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/cherished_keepsake.png\" alt=\"Cherished Keepsake\"></span></li></ul>\n          </div>\n          <div class=\"upgrade-col\">\n            <h4>Added</h4>\n            <ul class=\"card-list\" data-list=\"added\" role=\"list\"><li><span class=\"card-ref\">Sweeping Kick (1)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/sweeping_kick_1.png\" alt=\"Sweeping Kick (1)\" style=\"\"></span></li><li><span class=\"card-ref\">Plucky (3)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/plucky_3.png\" alt=\"Plucky (3)\"></span></li></ul>\n          </div>\n        </div>\n        <div class=\"customized-section\" style=\"\"><h4>Customized</h4><ul class=\"card-list customized-list\" data-list=\"customized\" role=\"list\"><li class=\"customized-card-item\" data-customizable-snapshot-ids=\"inscription_of_the_elders.1\" data-customizable-card-key=\"runic axe\" data-customizable-inherited-ids=\"inscription_of_the_elders.1\" data-customizable-effective-ids=\"inscription_of_the_elders.1\"><span class=\"draft-card-inline customized-card-inline\"><span class=\"card-ref\" tabindex=\"0\">Runic Axe<div class=\"card-preview customizable-preview\"><img class=\"customizable-preview-image\" src=\"/assets/boardgames/ahlcg_cards/runic_axe.png\" alt=\"Runic Axe\"><div class=\"customizable-preview-panel\"><h4>Customization Sheet</h4><p class=\"customizable-preview-legend\"><span class=\"legend-chip is-inherited\">Existing</span><span class=\"legend-chip is-upgrade\">This Upgrade</span></p><div class=\"customizable-group\"><div class=\"customizable-group-head\"><span class=\"customizable-group-label\">Heirloom</span><div class=\"customizable-group-boxes\"><span class=\"customizable-box\">1</span></div></div><p class=\"customizable-group-text\">This asset gets -1 cost and gains the <strong><em>Relic</em></strong> trait.</p></div><div class=\"customizable-group\"><div class=\"customizable-group-head\"><span class=\"customizable-group-label\">Inscription of Glory</span><div class=\"customizable-group-boxes\"><span class=\"customizable-box\">1</span></div></div><p class=\"customizable-group-text\">Add this inscription: \"- <em>Glory</em> - If this attack defeats an enemy, choose one: draw 1 card, heal 1 damage, or heal 1 horror.\"</p></div><div class=\"customizable-group\"><div class=\"customizable-group-head\"><span class=\"customizable-group-label\">Inscription of the Elders</span><div class=\"customizable-group-boxes\"><span class=\"customizable-box is-inherited\">1</span></div></div><p class=\"customizable-group-text\">Add this inscription: \"- <em>Elders</em> - If this attack succeeds by an amount equal to or greater than your location's shroud, discover 1 clue at your location.\"</p></div><div class=\"customizable-group\"><div class=\"customizable-group-head\"><span class=\"customizable-group-label\">Inscription of the Hunt</span><div class=\"customizable-group-boxes\"><span class=\"customizable-box\">1</span></div></div><p class=\"customizable-group-text\">Add this inscription: \"- <em>Hunt</em> - Immediately move to a connecting location or engage an enemy at your location.\"</p></div><div class=\"customizable-group\"><div class=\"customizable-group-head\"><span class=\"customizable-group-label\">Inscription of Fury</span><div class=\"customizable-group-boxes\"><span class=\"customizable-box\">1</span></div></div><p class=\"customizable-group-text\">Add this inscription: \"- <em>Fury</em> - If this attack is successful, in addition to its standard damage, deal 1 damage to each other enemy engaged with you.\"</p></div><div class=\"customizable-group\"><div class=\"customizable-group-head\"><span class=\"customizable-group-label\">Ancient Power</span><div class=\"customizable-group-boxes\"><span class=\"customizable-box\">1</span><span class=\"customizable-box\">2</span><span class=\"customizable-box\">3</span></div></div><p class=\"customizable-group-text\">You may imbue the same inscription up to three times.</p></div><div class=\"customizable-group\"><div class=\"customizable-group-head\"><span class=\"customizable-group-label\">Saga</span><div class=\"customizable-group-boxes\"><span class=\"customizable-box\">1</span><span class=\"customizable-box\">2</span><span class=\"customizable-box\">3</span></div></div><p class=\"customizable-group-text\">Replenish 2 of Runic Axe's charges at the start of each round, instead of only 1.</p></div><div class=\"customizable-group\"><div class=\"customizable-group-head\"><span class=\"customizable-group-label\">Scriptweaver</span><div class=\"customizable-group-boxes\"><span class=\"customizable-box\">1</span><span class=\"customizable-box\">2</span><span class=\"customizable-box\">3</span><span class=\"customizable-box\">4</span></div></div><p class=\"customizable-group-text\">For every charge spent, you may imbue the axe with up to two different inscriptions.</p></div></div></div></span></span><div class=\"customizable-row-summary\">Inscription of the Elders 1/1</div></li></ul></div>\n      </div><p class=\"scenario-trauma\" data-physical=\"0\" data-mental=\"0\" data-trauma-label=\"Trauma (The Coiled Serpent):\" data-entry-uid-link=\"e15\">Trauma (The Coiled Serpent): Physical <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"physical\">0</button>, Mental <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"mental\">0</button>.</p><div class=\"upgrade-entry\" data-entry-uid=\"dec5-shades-2\"><p class=\"upgrade-entry-head\">After Shades of Suffering (+7 XP)</p><div class=\"upgrade-columns\"><div class=\"upgrade-col\"><h4>Removed</h4><ul class=\"card-list\" data-list=\"removed\" role=\"list\"></ul></div><div class=\"upgrade-col\"><h4>Added</h4><ul class=\"card-list\" data-list=\"added\" role=\"list\"></ul></div></div><div class=\"customized-section\"><h4>Customized</h4><ul class=\"card-list customized-list\" data-list=\"customized\"><li class=\"customized-card-item\" data-customizable-snapshot-ids=\"inscription_of_the_elders.1\" data-customizable-card-key=\"runic axe\" data-customizable-inherited-ids=\"inscription_of_the_elders.1\" data-customizable-effective-ids=\"inscription_of_the_elders.1\"><span class=\"draft-card-inline customized-card-inline\"><span class=\"card-ref\" tabindex=\"0\">Runic Axe<div class=\"card-preview customizable-preview\"><img class=\"customizable-preview-image\" src=\"/assets/boardgames/ahlcg_cards/runic_axe.png\" alt=\"Runic Axe\"><div class=\"customizable-preview-panel\"><h4>Customization Sheet</h4><p class=\"customizable-preview-legend\"><span class=\"legend-chip is-inherited\">Existing</span><span class=\"legend-chip is-upgrade\">This Upgrade</span></p><div class=\"customizable-group\"><div class=\"customizable-group-head\"><span class=\"customizable-group-label\">Heirloom</span><div class=\"customizable-group-boxes\"><span class=\"customizable-box\">1</span></div></div><p class=\"customizable-group-text\">This asset gets -1 cost and gains the <strong><em>Relic</em></strong> trait.</p></div><div class=\"customizable-group\"><div class=\"customizable-group-head\"><span class=\"customizable-group-label\">Inscription of Glory</span><div class=\"customizable-group-boxes\"><span class=\"customizable-box\">1</span></div></div><p class=\"customizable-group-text\">Add this inscription: \"- <em>Glory</em> - If this attack defeats an enemy, choose one: draw 1 card, heal 1 damage, or heal 1 horror.\"</p></div><div class=\"customizable-group\"><div class=\"customizable-group-head\"><span class=\"customizable-group-label\">Inscription of the Elders</span><div class=\"customizable-group-boxes\"><span class=\"customizable-box is-inherited\">1</span></div></div><p class=\"customizable-group-text\">Add this inscription: \"- <em>Elders</em> - If this attack succeeds by an amount equal to or greater than your location's shroud, discover 1 clue at your location.\"</p></div><div class=\"customizable-group\"><div class=\"customizable-group-head\"><span class=\"customizable-group-label\">Inscription of the Hunt</span><div class=\"customizable-group-boxes\"><span class=\"customizable-box\">1</span></div></div><p class=\"customizable-group-text\">Add this inscription: \"- <em>Hunt</em> - Immediately move to a connecting location or engage an enemy at your location.\"</p></div><div class=\"customizable-group\"><div class=\"customizable-group-head\"><span class=\"customizable-group-label\">Inscription of Fury</span><div class=\"customizable-group-boxes\"><span class=\"customizable-box\">1</span></div></div><p class=\"customizable-group-text\">Add this inscription: \"- <em>Fury</em> - If this attack is successful, in addition to its standard damage, deal 1 damage to each other enemy engaged with you.\"</p></div><div class=\"customizable-group\"><div class=\"customizable-group-head\"><span class=\"customizable-group-label\">Ancient Power</span><div class=\"customizable-group-boxes\"><span class=\"customizable-box\">1</span><span class=\"customizable-box\">2</span><span class=\"customizable-box\">3</span></div></div><p class=\"customizable-group-text\">You may imbue the same inscription up to three times.</p></div><div class=\"customizable-group\"><div class=\"customizable-group-head\"><span class=\"customizable-group-label\">Saga</span><div class=\"customizable-group-boxes\"><span class=\"customizable-box\">1</span><span class=\"customizable-box\">2</span><span class=\"customizable-box\">3</span></div></div><p class=\"customizable-group-text\">Replenish 2 of Runic Axe's charges at the start of each round, instead of only 1.</p></div><div class=\"customizable-group\"><div class=\"customizable-group-head\"><span class=\"customizable-group-label\">Scriptweaver</span><div class=\"customizable-group-boxes\"><span class=\"customizable-box\">1</span><span class=\"customizable-box\">2</span><span class=\"customizable-box\">3</span><span class=\"customizable-box\">4</span></div></div><p class=\"customizable-group-text\">For every charge spent, you may imbue the axe with up to two different inscriptions.</p></div></div></div></span></span><div class=\"customizable-row-summary\">Inscription of the Elders 1/1</div></li></ul></div></div><p class=\"scenario-trauma\" data-physical=\"1\" data-mental=\"0\" data-trauma-label=\"Trauma (Shades of Suffering):\" data-entry-uid-link=\"dec5-shades-2\">Trauma (Shades of Suffering): Physical <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"physical\">1</button>, Mental <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"mental\">0</button>.</p><div class=\"upgrade-entry\" data-entry-uid=\"dec5-gamma-2\"><p class=\"upgrade-entry-head\">After Status Report Gamma (+0 XP)</p><div class=\"upgrade-columns\"><div class=\"upgrade-col\"><h4>Removed</h4><ul class=\"card-list\" data-list=\"removed\" role=\"list\"></ul></div><div class=\"upgrade-col\"><h4>Added</h4><ul class=\"card-list\" data-list=\"added\" role=\"list\"><li><span class=\"card-ref story-card-ref\">Paradimensional Understanding (Story)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/paradimensional_understanding.png\" alt=\"Paradimensional Understanding (Story)\" style=\"\"></span></li></ul></div></div><div class=\"customized-section\"><h4>Customized</h4><ul class=\"card-list customized-list\" data-list=\"customized\"><li class=\"customized-card-item\" data-customizable-snapshot-ids=\"inscription_of_the_elders.1\" data-customizable-card-key=\"runic axe\" data-customizable-inherited-ids=\"inscription_of_the_elders.1\" data-customizable-effective-ids=\"inscription_of_the_elders.1\"><span class=\"draft-card-inline customized-card-inline\"><span class=\"card-ref\" tabindex=\"0\">Runic Axe<div class=\"card-preview customizable-preview\"><img class=\"customizable-preview-image\" src=\"/assets/boardgames/ahlcg_cards/runic_axe.png\" alt=\"Runic Axe\"><div class=\"customizable-preview-panel\"><h4>Customization Sheet</h4><p class=\"customizable-preview-legend\"><span class=\"legend-chip is-inherited\">Existing</span><span class=\"legend-chip is-upgrade\">This Upgrade</span></p><div class=\"customizable-group\"><div class=\"customizable-group-head\"><span class=\"customizable-group-label\">Heirloom</span><div class=\"customizable-group-boxes\"><span class=\"customizable-box\">1</span></div></div><p class=\"customizable-group-text\">This asset gets -1 cost and gains the <strong><em>Relic</em></strong> trait.</p></div><div class=\"customizable-group\"><div class=\"customizable-group-head\"><span class=\"customizable-group-label\">Inscription of Glory</span><div class=\"customizable-group-boxes\"><span class=\"customizable-box\">1</span></div></div><p class=\"customizable-group-text\">Add this inscription: \"- <em>Glory</em> - If this attack defeats an enemy, choose one: draw 1 card, heal 1 damage, or heal 1 horror.\"</p></div><div class=\"customizable-group\"><div class=\"customizable-group-head\"><span class=\"customizable-group-label\">Inscription of the Elders</span><div class=\"customizable-group-boxes\"><span class=\"customizable-box is-inherited\">1</span></div></div><p class=\"customizable-group-text\">Add this inscription: \"- <em>Elders</em> - If this attack succeeds by an amount equal to or greater than your location's shroud, discover 1 clue at your location.\"</p></div><div class=\"customizable-group\"><div class=\"customizable-group-head\"><span class=\"customizable-group-label\">Inscription of the Hunt</span><div class=\"customizable-group-boxes\"><span class=\"customizable-box\">1</span></div></div><p class=\"customizable-group-text\">Add this inscription: \"- <em>Hunt</em> - Immediately move to a connecting location or engage an enemy at your location.\"</p></div><div class=\"customizable-group\"><div class=\"customizable-group-head\"><span class=\"customizable-group-label\">Inscription of Fury</span><div class=\"customizable-group-boxes\"><span class=\"customizable-box\">1</span></div></div><p class=\"customizable-group-text\">Add this inscription: \"- <em>Fury</em> - If this attack is successful, in addition to its standard damage, deal 1 damage to each other enemy engaged with you.\"</p></div><div class=\"customizable-group\"><div class=\"customizable-group-head\"><span class=\"customizable-group-label\">Ancient Power</span><div class=\"customizable-group-boxes\"><span class=\"customizable-box\">1</span><span class=\"customizable-box\">2</span><span class=\"customizable-box\">3</span></div></div><p class=\"customizable-group-text\">You may imbue the same inscription up to three times.</p></div><div class=\"customizable-group\"><div class=\"customizable-group-head\"><span class=\"customizable-group-label\">Saga</span><div class=\"customizable-group-boxes\"><span class=\"customizable-box\">1</span><span class=\"customizable-box\">2</span><span class=\"customizable-box\">3</span></div></div><p class=\"customizable-group-text\">Replenish 2 of Runic Axe's charges at the start of each round, instead of only 1.</p></div><div class=\"customizable-group\"><div class=\"customizable-group-head\"><span class=\"customizable-group-label\">Scriptweaver</span><div class=\"customizable-group-boxes\"><span class=\"customizable-box\">1</span><span class=\"customizable-box\">2</span><span class=\"customizable-box\">3</span><span class=\"customizable-box\">4</span></div></div><p class=\"customizable-group-text\">For every charge spent, you may imbue the axe with up to two different inscriptions.</p></div></div></div></span></span><div class=\"customizable-row-summary\">Inscription of the Elders 1/1</div></li></ul></div></div><p class=\"scenario-trauma\" data-physical=\"0\" data-mental=\"0\" data-trauma-label=\"Trauma (Status Report Gamma):\" data-entry-uid-link=\"dec5-gamma-2\">Trauma (Status Report Gamma): Physical <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"physical\">0</button>, Mental <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"mental\">0</button>.</p>"
         }
       ]
     }
@@ -253,16 +894,37 @@
   },
   "worldMap": {
     "source": "/assets/data/arkham_tsk_world_map.json",
-    "currentLocation": "venice_it",
-    "currentLocationName": "Venice",
-    "timePassed": 3,
-    "sessionDate": "10/31/2026",
+    "currentLocation": "havana",
+    "currentLocationName": "Havana",
+    "timePassed": 27,
+    "sessionDate": "12/05/2026",
     "visitedLocations": [
-      "london"
+      "london",
+      "venice_it",
+      "istanbul",
+      "alexandria",
+      "bombay",
+      "kathmandu",
+      "shanghai",
+      "hong_kong",
+      "kuala_lampur",
+      "quito",
+      "san_juan",
+      "havana"
     ],
     "route": [
       "london",
-      "venice_it"
+      "venice_it",
+      "istanbul",
+      "alexandria",
+      "bombay",
+      "kathmandu",
+      "shanghai",
+      "hong_kong",
+      "kuala_lampur",
+      "quito",
+      "san_juan",
+      "havana"
     ],
     "locationNotes": {
       "london": {
@@ -271,13 +933,15 @@
       },
       "venice_it": {
         "anchor": "visit-venice-1",
-        "text": "Current stop. Carnevale of Horrors is planned for the next session. Its story and scenario have not started; the 3-time entry cost has not yet been recorded."
+        "text": "Carnevale of Horrors completed on November 22. No resolution; three masks awarded. Time passed 3 → 6."
       },
       "shanghai": {
-        "text": "Foundation lead: a woman with a red parasol is linked to a secret cabal."
+        "anchor": "visit-shanghai-1",
+        "text": "Helped Flint; each investigator earned 1 XP. The Eye of Ravens was stolen. Completed December 5. Time passed: 20."
       },
       "alexandria": {
-        "text": "Foundation lead: a series of beastly killings."
+        "anchor": "visit-alexandria-1",
+        "text": "Dogs of War completed; the Claret Knight retains the Light of Pharos. Completed December 5. Time passed: 14."
       },
       "buenos_aires": {
         "text": "Foundation lead: high-profile burglaries may be connected to a key."
@@ -289,16 +953,48 @@
         "text": "Foundation lead: a prospector’s journal mentions a possible key."
       },
       "istanbul": {
-        "text": "Foundation lead: a possible defector."
+        "anchor": "visit-istanbul-1",
+        "text": "Dealings in the Dark completed on November 22. Norman bears The Twisted Antiprism; Ece does not trust the cell. Time passed 7 → 10."
       },
       "kathmandu": {
-        "text": "Foundation lead: a spirit matching the description of a Coterie operative."
+        "anchor": "visit-kathmandu-1",
+        "text": "Accepted the mysterious whistle; each investigator suffered 1 mental trauma. Completed December 5. Time passed: 16."
       },
       "marrakesh": {
         "text": "Foundation lead: a dangerous operative, robbed tombs, and unusual overgrowth."
       },
       "havana": {
-        "text": "Foundation lead: a smuggling operation."
+        "anchor": "visit-havana-1",
+        "text": "Dancing Mad opening read on December 5: the cell was ambushed. The scenario will be played next session. Time passed: 27."
+      },
+      "bombay": {
+        "anchor": "visit-bombay-1",
+        "text": "Strange Architecture completed. Tunguska revealed by Status Report Beta. Completed December 5. Time passed: 15."
+      },
+      "hong_kong": {
+        "anchor": "visit-hong-kong-1",
+        "text": "Flint traveled to Kuala Lumpur; destination 46–Q revealed. Completed December 5. Time passed: 21."
+      },
+      "kuala_lampur": {
+        "anchor": "visit-kuala-lumpur-1",
+        "text": "Shades of Suffering completed. Yorick bears the Shade Reaper; Flint joined Akachi. Completed December 5. Time passed: 23."
+      },
+      "quito": {
+        "anchor": "visit-quito-1",
+        "text": "A decoy. Wrong leads: 1. Status Report Gamma resolved. Completed December 5. Time passed: 25."
+      },
+      "san_juan": {
+        "anchor": "visit-san-juan-1",
+        "text": "A second decoy. Wrong leads: 2; the Eye of Ravens remains stolen. Completed December 5. Time passed: 26."
+      },
+      "tunguska": {
+        "text": "Revealed as 59–Z by Status Report Beta. Traveling here ends the campaign."
+      },
+      "kabul": {
+        "text": "Revealed as 14–C: a lead to the stolen Eye of Ravens."
+      },
+      "reykjavik": {
+        "text": "Revealed as 14–C: a lead to the stolen Eye of Ravens."
       }
     }
   },
@@ -307,25 +1003,21 @@
     "entries": [
       {
         "variant": "visit",
-        "id": "visit-venice-1",
-        "eyebrow": "Next Session · Planned Side Story",
-        "title": "Venice, Italy",
-        "subtitle": "Carnevale of Horrors is planned for a future session; the story and scenario have not started.",
+        "id": "visit-havana-next",
+        "eyebrow": "Next Session · Campaign Scenario",
+        "title": "Havana, Cuba",
+        "subtitle": "Dancing Mad · Continue after the opening.",
         "events": [
           {
-            "title": "Carnevale of Horrors",
-            "eventType": "Side Story · Standalone Scenario Pack",
+            "title": "Dancing Mad",
+            "eventType": "Campaign Scenario",
             "statusChips": [
-              "Status: Planned · Not started"
+              "Status: Planned · Opening already read"
             ],
             "notes": [
               {
                 "title": "Next session",
-                "text": "The cell chose Venice and Carnevale of Horrors for the next session. The side-story narrative and scenario have not started."
-              },
-              {
-                "title": "Time and entry",
-                "text": "Time passed: 3 — 2 from the prologue and 1 for the journey from London to Venice. The additional 3-time side-story entry cost will be recorded when the group actually begins Carnevale of Horrors. No entry XP is spent."
+                "text": "Begin playing Dancing Mad after the opening recorded above. No resolution or reward has been earned yet."
               }
             ]
           }
