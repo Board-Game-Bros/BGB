@@ -113,7 +113,7 @@ const INLINE_CHAOS_TOKENS = [
 ];
 
 const inlineChaosTokenPattern = new RegExp(
-  `(?<![\\w+−-])(["“]?(?:${INLINE_CHAOS_TOKENS.map((token) => token.pattern.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|")})["”]?)(?=\\s+tokens?\\b)`,
+  `(?<![\\w+−-])(["“]?(?:${INLINE_CHAOS_TOKENS.map((token) => token.pattern.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|")})["”]?(?=\\s+tokens?\\b)|(?:\\+1|0|[-−][1-8])(?=\\s*×\\s*\\d+))`,
   "gi"
 );
 

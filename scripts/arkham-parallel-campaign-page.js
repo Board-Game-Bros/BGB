@@ -41,7 +41,7 @@
     })),
   ];
   const inlineArkhamTokenPattern = new RegExp(
-    `(?<![\\w+−-])(["“]?(?:${INLINE_ARKHAM_TOKENS.map((token) => token.pattern.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|")})["”]?)(?=\\s+tokens?\\b)`,
+    `(?<![\\w+−-])(["“]?(?:${INLINE_ARKHAM_TOKENS.map((token) => token.pattern.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|")})["”]?(?=\\s+tokens?\\b)|(?:\\+1|0|[-−][1-8])(?=\\s*×\\s*\\d+))`,
     "gi"
   );
 
