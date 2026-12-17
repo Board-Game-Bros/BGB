@@ -28,7 +28,7 @@
         "/scripts/shared-edit-sync-gate.js?v=20260228a",
         "/scripts/shared-local-state-envelope.js?v=20260306a",
         "/scripts/ahlcg-upgrade-manager.js?v=20261124editreload",
-        "/scripts/arkham-parallel-campaign-page.js?v=20261217tokens",
+        "/scripts/arkham-parallel-campaign-page.js?v=20261217numeric",
       ],
     },
   };
@@ -60,7 +60,7 @@
   (async () => {
     try {
       await loadScript("/scripts/shell-layout.js");
-      await loadScript("/scripts/main.js?v=20261217tokens");
+      await loadScript("/scripts/main.js?v=20261217numeric");
       if (document.body.dataset.journey === "true") {
         const journeyStyle = document.createElement("link");
         journeyStyle.rel = "stylesheet";

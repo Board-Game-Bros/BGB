@@ -17,6 +17,16 @@
   }
 
   const INLINE_ARKHAM_TOKENS = [
+    { pattern: "+1", src: "/assets/icon/plus_1_token.svg", alt: "+1" },
+    { pattern: "0", src: "/assets/icon/0_token.svg", alt: "0" },
+    { pattern: "-1", src: "/assets/icon/minus_1_token.svg", alt: "-1" },
+    { pattern: "-2", src: "/assets/icon/minus_2_token.svg", alt: "-2" },
+    { pattern: "-3", src: "/assets/icon/minus_3_token.svg", alt: "-3" },
+    { pattern: "-4", src: "/assets/icon/minus_4_token.svg", alt: "-4" },
+    { pattern: "-5", src: "/assets/icon/minus_5_token.svg", alt: "-5" },
+    { pattern: "-6", src: "/assets/icon/minus_6_token.svg", alt: "-6" },
+    { pattern: "-7", src: "/assets/icon/minus_7_token.svg", alt: "-7" },
+    { pattern: "-8", src: "/assets/icon/minus_8_token.svg", alt: "-8" },
     { pattern: "auto-fail", src: "/assets/icon/auto_fail_token.svg", alt: "auto-fail" },
     { pattern: "elder sign", src: "/assets/icon/elder_sign_token.svg", alt: "elder sign" },
     { pattern: "elder thing", src: "/assets/icon/elder_thing_token.svg", alt: "elder thing" },
@@ -31,17 +41,20 @@
     })),
   ];
   const inlineArkhamTokenPattern = new RegExp(
-    `(${INLINE_ARKHAM_TOKENS.map((token) => token.pattern.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|")})(?=\\s+tokens?\\b)`,
+    `(?<![\\w+−-])(["“]?(?:${INLINE_ARKHAM_TOKENS.map((token) => token.pattern.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|")})["”]?)(?=\\s+tokens?\\b)`,
     "gi"
   );
 
   function appendInlineArkhamText(node, text) {
-    const source = String(text || "");
+    let source = String(text || "");
+    if (/\btokens:\s/i.test(source)) {
+      source = source.replace(/([+−-][1-8]|\b0)(?=\s+\(\d+\))/g, "$1 token");
+    }
     if (!source) return;
     const parts = source.split(inlineArkhamTokenPattern);
     parts.forEach((part) => {
       if (!part) return;
-      const token = INLINE_ARKHAM_TOKENS.find((entry) => new RegExp(`^${entry.pattern}$`, "i").test(part));
+      const token = INLINE_ARKHAM_TOKENS.find((entry) => entry.pattern.toLowerCase() === part.replace(/["“”]/g, "").replace(/−/g, "-").toLowerCase());
       if (token) {
         const img = document.createElement("img");
         img.className = "inline-chaos-token";
