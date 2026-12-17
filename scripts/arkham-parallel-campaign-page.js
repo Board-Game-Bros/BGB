@@ -17,11 +17,13 @@
   }
 
   const INLINE_ARKHAM_TOKENS = [
-    { pattern: "elder thing", src: "/assets/icon/elder_thing_token.png", alt: "elder thing" },
-    { pattern: "cultist", src: "/assets/icon/cultist_token.png", alt: "cultist" },
-    { pattern: "frost", src: "/assets/icon/frost_token.png", alt: "frost" },
-    { pattern: "skull", src: "/assets/icon/skull_token.png", alt: "skull" },
-    { pattern: "tablet", src: "/assets/icon/tablet_token.png", alt: "tablet" },
+    { pattern: "auto-fail", src: "/assets/icon/auto_fail_token.svg", alt: "auto-fail" },
+    { pattern: "elder sign", src: "/assets/icon/elder_sign_token.svg", alt: "elder sign" },
+    { pattern: "elder thing", src: "/assets/icon/elder_thing_token.svg", alt: "elder thing" },
+    { pattern: "cultist", src: "/assets/icon/cultist_token.svg", alt: "cultist" },
+    { pattern: "frost", src: "/assets/icon/frost_token.svg", alt: "frost" },
+    { pattern: "skull", src: "/assets/icon/skull_token.svg", alt: "skull" },
+    { pattern: "tablet", src: "/assets/icon/tablet_token.svg", alt: "tablet" },
     ...["A", "B", "C", "D", "E"].map((letter) => ({
       pattern: `seal ${letter}`,
       src: `/assets/icon/seal_${letter.toLowerCase()}.svg`,
