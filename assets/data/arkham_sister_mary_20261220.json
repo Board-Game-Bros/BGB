@@ -1,0 +1,239 @@
+{
+  "pageTitle": "Sister Mary - Deck Build (12/20/2026)",
+  "title": "Sister Mary Deck - 12/20/2026",
+  "overview": {
+    "imageSrc": "/assets/boardgames/ahlcg_investigators/sister_mary_the_nun.png",
+    "imageAlt": "Sister Mary",
+    "heading": "Sister Mary",
+    "details": [
+      "30 cards (33 total)",
+      "0 experience required",
+      "11 packs required",
+      "Class: Guardian",
+      "Built by Shengbo on 12/20/2026",
+      "The 16 side deck cards are separate from the starting deck."
+    ]
+  },
+  "deckColumns": [
+    {
+      "sections": [
+        {
+          "title": "Asset (12)",
+          "label": "Hand",
+          "cards": [
+            {
+              "qty": 2,
+              "name": "Blessed Blade",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/blessed_blade.png",
+              "imageAlt": "Blessed Blade"
+            }
+          ]
+        },
+        {
+          "label": "Arcane",
+          "cards": [
+            {
+              "qty": 2,
+              "name": "Rite of Sanctification",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/rite_of_sanctification.png",
+              "imageAlt": "Rite of Sanctification"
+            }
+          ]
+        },
+        {
+          "label": "Accessory",
+          "cards": [
+            {
+              "qty": 1,
+              "name": "Hallowed Mirror",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/hallowed_mirror.png",
+              "imageAlt": "Hallowed Mirror"
+            }
+          ]
+        },
+        {
+          "label": "Ally",
+          "cards": [
+            {
+              "qty": 2,
+              "name": "Guard Dog",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/guard_dog.png",
+              "imageAlt": "Guard Dog"
+            }
+          ]
+        },
+        {
+          "label": "Other",
+          "cards": [
+            {
+              "qty": 2,
+              "name": "Enchanted Blade",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/enchanted_blade.png",
+              "imageAlt": "Enchanted Blade"
+            },
+            {
+              "qty": 1,
+              "name": "Guardian Angel \u2605",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/guardian_angel.png",
+              "imageAlt": "Guardian Angel"
+            },
+            {
+              "qty": 2,
+              "name": "Wolf Mask",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/wolf_mask_the_moons_sire.png",
+              "imageAlt": "Wolf Mask"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sections": [
+        {
+          "title": "Event (13)",
+          "cards": [
+            {
+              "qty": 2,
+              "name": "Emergency Cache",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/emergency_cache.png",
+              "imageAlt": "Emergency Cache"
+            },
+            {
+              "qty": 2,
+              "name": "Hand of Fate",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/hand_of_fate.png",
+              "imageAlt": "Hand of Fate"
+            },
+            {
+              "qty": 2,
+              "name": "Spectral Razor",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/spectral_razor.png",
+              "imageAlt": "Spectral Razor"
+            },
+            {
+              "qty": 2,
+              "name": "Tides of Fate",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/tides_of_fate.png",
+              "imageAlt": "Tides of Fate"
+            },
+            {
+              "qty": 2,
+              "name": "Toe to Toe",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/toe_to_toe.png",
+              "imageAlt": "Toe to Toe"
+            },
+            {
+              "qty": 1,
+              "name": "Voice of Ra",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/voice_of_ra.png",
+              "imageAlt": "Voice of Ra"
+            },
+            {
+              "qty": 2,
+              "name": "Ward of Protection",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/ward_of_protection.png",
+              "imageAlt": "Ward of Protection"
+            }
+          ]
+        },
+        {
+          "title": "Skill (6)",
+          "cards": [
+            {
+              "qty": 2,
+              "name": "Daring",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/daring.png",
+              "imageAlt": "Daring"
+            },
+            {
+              "qty": 2,
+              "name": "Guts",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/guts.png",
+              "imageAlt": "Guts"
+            },
+            {
+              "qty": 2,
+              "name": "Vicious Blow",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/vicious_blow.png",
+              "imageAlt": "Vicious Blow"
+            }
+          ]
+        },
+        {
+          "title": "Treachery (2)",
+          "cards": [
+            {
+              "qty": 1,
+              "name": "Crisis of Faith \u2605",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/crisis_of_faith.png",
+              "imageAlt": "Crisis of Faith"
+            },
+            {
+              "qty": 1,
+              "name": "Random Basic Weakness \u2605",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/random_basic_weakness.png",
+              "imageAlt": "Random Basic Weakness"
+            }
+          ]
+        },
+        {
+          "title": "Side Deck (16)",
+          "cards": [
+            {
+              "qty": 2,
+              "name": "Blessed Blade (4)",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/blessed_blade_4.png",
+              "imageAlt": "Blessed Blade (4)"
+            },
+            {
+              "qty": 2,
+              "name": "Enchant Weapon (3)",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/enchant_weapon_3.png",
+              "imageAlt": "Enchant Weapon (3)"
+            },
+            {
+              "qty": 2,
+              "name": "Hallow (3)",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/hallow_3.png",
+              "imageAlt": "Hallow (3)"
+            },
+            {
+              "qty": 2,
+              "name": "Holy Spear (5)",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/holy_spear_5.png",
+              "imageAlt": "Holy Spear (5)"
+            },
+            {
+              "qty": 2,
+              "name": "Miracle Wish (5)",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/miracle_wish_5.png",
+              "imageAlt": "Miracle Wish (5)"
+            },
+            {
+              "qty": 2,
+              "name": "Nephthys (4)",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/nephthys_huntress_of_bast_4.png",
+              "imageAlt": "Nephthys (4)"
+            },
+            {
+              "qty": 2,
+              "name": "Radiant Smite (1)",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/radiant_smite_1.png",
+              "imageAlt": "Radiant Smite (1)"
+            },
+            {
+              "qty": 2,
+              "name": "Spectral Razor (2)",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/spectral_razor_2.png",
+              "imageAlt": "Spectral Razor (2)"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pdf": {
+    "href": "/assets/Arkham_Horror_Decks/Sister-Mary-DeckBuild-20261220-Shengbo.pdf",
+    "label": "Open Sister Mary Deck PDF"
+  }
+}

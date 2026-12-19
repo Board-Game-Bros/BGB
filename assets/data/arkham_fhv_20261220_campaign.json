@@ -1,0 +1,110 @@
+{
+  "pageTitle": "The Feast of Hemlock Vale Campaign - 12/20/2026",
+  "headerTitle": "The Feast of Hemlock Vale - 12/20/2026 Campaign",
+  "subnav": [
+    {
+      "href": "#story-notes",
+      "label": "Overview"
+    },
+    {
+      "href": "#campaign-log",
+      "label": "Campaign Log"
+    },
+    {
+      "href": "#upgrade-history",
+      "label": "Upgrade History"
+    },
+    {
+      "href": "/games/ahlcg/fhv_norman_withers_20261220/",
+      "label": "Yan's Deck"
+    },
+    {
+      "href": "/games/ahlcg/fhv_sister_mary_20261220/",
+      "label": "Shengbo's Deck"
+    }
+  ],
+  "linearStoryLayout": true,
+  "overview": {
+    "title": "Campaign Overview",
+    "statusChips": [
+      "Start: 12/20/2026",
+      "Players: 3",
+      "Starting decks: 2 of 3"
+    ],
+    "metaItems": [
+      "Yan \u00b7 Norman Withers",
+      "Shengbo \u00b7 Sister Mary",
+      "LL \u00b7 Deck pending"
+    ]
+  },
+  "storyNotes": [],
+  "campaignLog": {
+    "title": "Campaign Log",
+    "sections": [
+      {
+        "title": "Day 1",
+        "notes": [
+          {
+            "text": "No scenario results recorded yet."
+          }
+        ]
+      }
+    ]
+  },
+  "upgradeHistoryTitle": "Deck Upgrade History",
+  "upgradeTracks": [
+    {
+      "title": "The Feast of Hemlock Vale",
+      "cards": [
+        {
+          "name": "Norman Withers",
+          "imageSrc": "/assets/boardgames/ahlcg_investigators/norman_withers_the_astronomer_1.png",
+          "imageAlt": "Norman Withers",
+          "deckSource": "/assets/data/arkham_norman_withers_20261220.json",
+          "startingXp": 0,
+          "currentXp": "Current XP: 0",
+          "startingTrauma": {
+            "physical": 0,
+            "mental": 0
+          },
+          "currentTraumaStatus": "Current Trauma Status: Physical 0, Mental 0.",
+          "upgradeHtml": ""
+        },
+        {
+          "name": "Sister Mary",
+          "imageSrc": "/assets/boardgames/ahlcg_investigators/sister_mary_the_nun.png",
+          "imageAlt": "Sister Mary",
+          "deckSource": "/assets/data/arkham_sister_mary_20261220.json",
+          "startingXp": 0,
+          "currentXp": "Current XP: 0",
+          "startingTrauma": {
+            "physical": 0,
+            "mental": 0
+          },
+          "currentTraumaStatus": "Current Trauma Status: Physical 0, Mental 0.",
+          "upgradeHtml": ""
+        }
+      ]
+    }
+  ],
+  "backHref": "/games/ahlcg/",
+  "backLabel": "Back to Arkham Horror LCG",
+  "upgradeManager": {
+    "editPassword": "bgbzhangyan2026",
+    "inactivityMs": 120000,
+    "remoteSync": {
+      "provider": "github",
+      "owner": "Board-Game-Bros",
+      "repo": "BGB",
+      "branch": "main",
+      "filePath": "assets/data/arkham_fhv_20261220_campaign.json"
+    },
+    "remoteSyncTokenStorageKey": "bgb_github_sync_token_v1",
+    "remoteSyncDebounceMs": 2800,
+    "storageKey": "ahlcg_fhv_20261220_upgrade_state_v1",
+    "campaignStartNote": {
+      "date": "12/20/2026",
+      "runName": "Feast of Hemlock Vale"
+    }
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "pageTitle": "Norman Withers - Deck Build (12/20/2026)",
+  "title": "Norman Withers Deck - 12/20/2026",
+  "overview": {
+    "imageSrc": "/assets/boardgames/ahlcg_investigators/norman_withers_the_astronomer_1.png",
+    "imageAlt": "Norman Withers",
+    "heading": "Norman Withers",
+    "details": [
+      "30 cards (33 total)",
+      "0 experience required",
+      "15 packs required",
+      "Class: Seeker",
+      "Built by Yan on 12/20/2026"
+    ]
+  },
+  "deckColumns": [
+    {
+      "sections": [
+        {
+          "title": "Asset (8)",
+          "label": "Hand",
+          "cards": [
+            {
+              "qty": 2,
+              "name": "Grim Memoir",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/grim_memoir.png",
+              "imageAlt": "Grim Memoir"
+            },
+            {
+              "qty": 1,
+              "name": "Livre d'Eibon \u2605",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/livre_deibon_hyperborean_grimoire.png",
+              "imageAlt": "Livre d'Eibon"
+            },
+            {
+              "qty": 1,
+              "name": "Magnifying Glass",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/magnifying_glass.png",
+              "imageAlt": "Magnifying Glass"
+            },
+            {
+              "qty": 1,
+              "name": "Occult Lexicon",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/occult_lexicon.png",
+              "imageAlt": "Occult Lexicon"
+            }
+          ]
+        },
+        {
+          "label": "Ally",
+          "cards": [
+            {
+              "qty": 1,
+              "name": "Dr. Milan Christopher",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/dr_milan_christopher_professor_of_entomology.png",
+              "imageAlt": "Dr. Milan Christopher"
+            },
+            {
+              "qty": 2,
+              "name": "Research Librarian",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/research_librarian.png",
+              "imageAlt": "Research Librarian"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sections": [
+        {
+          "title": "Event (15)",
+          "cards": [
+            {
+              "qty": 2,
+              "name": "Astounding Revelation",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/astounding_revelation.png",
+              "imageAlt": "Astounding Revelation"
+            },
+            {
+              "qty": 2,
+              "name": "Crack the Case",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/crack_the_case.png",
+              "imageAlt": "Crack the Case"
+            },
+            {
+              "qty": 2,
+              "name": "Deny Existence",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/deny_existence.png",
+              "imageAlt": "Deny Existence"
+            },
+            {
+              "qty": 1,
+              "name": "Logical Reasoning",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/logical_reasoning.png",
+              "imageAlt": "Logical Reasoning"
+            },
+            {
+              "qty": 2,
+              "name": "Practice Makes Perfect",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/practice_makes_perfect.png",
+              "imageAlt": "Practice Makes Perfect"
+            },
+            {
+              "qty": 2,
+              "name": "Shortcut",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/shortcut.png",
+              "imageAlt": "Shortcut"
+            },
+            {
+              "qty": 1,
+              "name": "Transmogrify",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/transmogrify.png",
+              "imageAlt": "Transmogrify"
+            },
+            {
+              "qty": 1,
+              "name": "Ward of Protection",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/ward_of_protection.png",
+              "imageAlt": "Ward of Protection"
+            },
+            {
+              "qty": 1,
+              "name": "Working a Hunch",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/working_a_hunch.png",
+              "imageAlt": "Working a Hunch"
+            },
+            {
+              "qty": 1,
+              "name": "Written in the Stars",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/written_in_the_stars.png",
+              "imageAlt": "Written in the Stars"
+            }
+          ]
+        },
+        {
+          "title": "Skill (8)",
+          "cards": [
+            {
+              "qty": 2,
+              "name": "Deduction",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/deduction.png",
+              "imageAlt": "Deduction"
+            },
+            {
+              "qty": 1,
+              "name": "Enraptured",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/enraptured.png",
+              "imageAlt": "Enraptured"
+            },
+            {
+              "qty": 2,
+              "name": "Eureka!",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/eureka.png",
+              "imageAlt": "Eureka!"
+            },
+            {
+              "qty": 2,
+              "name": "Perception",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/perception.png",
+              "imageAlt": "Perception"
+            },
+            {
+              "qty": 1,
+              "name": "Promise of Power",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/promise_of_power.png",
+              "imageAlt": "Promise of Power"
+            }
+          ]
+        },
+        {
+          "title": "Treachery (2)",
+          "cards": [
+            {
+              "qty": 1,
+              "name": "Random Basic Weakness \u2605",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/random_basic_weakness.png",
+              "imageAlt": "Random Basic Weakness"
+            },
+            {
+              "qty": 1,
+              "name": "The Harbinger \u2605",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/the_harbinger.png",
+              "imageAlt": "The Harbinger"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pdf": {
+    "href": "/assets/Arkham_Horror_Decks/Norman-Withers-DeckBuild-20261220-Yan.pdf",
+    "label": "Open Norman Withers Deck PDF"
+  }
+}

@@ -208,6 +208,34 @@
           ]
         }
       ]
+    },
+    {
+      "title": "The Feast of Hemlock Vale Campaign",
+      "href": "https://www.fantasyflightgames.com/product/the-feast-of-hemlock-vale-campaign-expansion/",
+      "hoverPreviewSrc": "/assets/boardgames/the_feast_of_hemlock_vale.webp",
+      "hoverPreviewAlt": "The Feast of Hemlock Vale Campaign",
+      "sessions": [
+        {
+          "href": "/games/ahlcg/fhv_20261220/",
+          "label": "12/20/2026 Campaign",
+          "investigators": [
+            {
+              "href": "/games/ahlcg/fhv_norman_withers_20261220/",
+              "imageSrc": "/assets/boardgames/ahlcg_investigators/norman_withers_the_astronomer_1.png",
+              "imageAlt": "Norman Withers",
+              "builderName": "Built by Yan",
+              "buildDate": "Built: 12/20/2026 \u00b7 XP: 0"
+            },
+            {
+              "href": "/games/ahlcg/fhv_sister_mary_20261220/",
+              "imageSrc": "/assets/boardgames/ahlcg_investigators/sister_mary_the_nun.png",
+              "imageAlt": "Sister Mary",
+              "builderName": "Built by Shengbo",
+              "buildDate": "Built: 12/20/2026 \u00b7 XP: 0"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
