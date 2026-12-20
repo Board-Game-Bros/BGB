@@ -21,6 +21,10 @@
     {
       "href": "/games/ahlcg/fhv_sister_mary_20261220/",
       "label": "Shengbo's Deck"
+    },
+    {
+      "href": "/games/ahlcg/fhv_alessandra_zorzi_20261220/",
+      "label": "LL's Deck"
     }
   ],
   "linearStoryLayout": true,
@@ -29,12 +33,12 @@
     "statusChips": [
       "Start: 12/20/2026",
       "Players: 3",
-      "Starting decks: 2 of 3"
+      "Starting decks: 3 of 3"
     ],
     "metaItems": [
       "Yan \u00b7 Norman Withers",
       "Shengbo \u00b7 Sister Mary",
-      "LL \u00b7 Deck pending"
+      "LL \u00b7 Alessandra Zorzi"
     ]
   },
   "storyNotes": [],
@@ -75,6 +79,20 @@
           "imageSrc": "/assets/boardgames/ahlcg_investigators/sister_mary_the_nun.png",
           "imageAlt": "Sister Mary",
           "deckSource": "/assets/data/arkham_sister_mary_20261220.json",
+          "startingXp": 0,
+          "currentXp": "Current XP: 0",
+          "startingTrauma": {
+            "physical": 0,
+            "mental": 0
+          },
+          "currentTraumaStatus": "Current Trauma Status: Physical 0, Mental 0.",
+          "upgradeHtml": ""
+        },
+        {
+          "name": "Alessandra Zorzi",
+          "imageSrc": "/assets/boardgames/ahlcg_investigators/alessandra_zorzi_the_countess.png",
+          "imageAlt": "Alessandra Zorzi",
+          "deckSource": "/assets/data/arkham_alessandra_zorzi_20261220.json",
           "startingXp": 0,
           "currentXp": "Current XP: 0",
           "startingTrauma": {

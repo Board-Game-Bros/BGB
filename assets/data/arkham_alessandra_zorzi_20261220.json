@@ -1,0 +1,412 @@
+{
+  "pageTitle": "Alessandra Zorzi - Deck Build (12/20/2026)",
+  "title": "Alessandra Zorzi Deck - 12/20/2026",
+  "overview": {
+    "imageSrc": "/assets/boardgames/ahlcg_investigators/alessandra_zorzi_the_countess.png",
+    "imageAlt": "Alessandra Zorzi",
+    "heading": "Alessandra Zorzi",
+    "details": [
+      "30 cards (35 total)",
+      "0 experience required",
+      "12 packs required",
+      "Class: Rogue",
+      "Built by LL on 12/20/2026",
+      "The 59 side deck cards are separate from the starting deck."
+    ]
+  },
+  "deckColumns": [
+    {
+      "sections": [
+        {
+          "title": "Asset (15)",
+          "label": "Hand",
+          "cards": [
+            {
+              "qty": 2,
+              "name": "British Bull Dog",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/british_bull_dog.png",
+              "imageAlt": "British Bull Dog"
+            },
+            {
+              "qty": 2,
+              "name": "Thieves' Kit",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/thieves_kit.png",
+              "imageAlt": "Thieves' Kit"
+            }
+          ]
+        },
+        {
+          "label": "Accessory",
+          "cards": [
+            {
+              "qty": 2,
+              "name": "Lucky Cigarette Case",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/lucky_cigarette_case.png",
+              "imageAlt": "Lucky Cigarette Case"
+            }
+          ]
+        },
+        {
+          "label": "Body",
+          "cards": [
+            {
+              "qty": 2,
+              "name": "Fine Clothes",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/fine_clothes.png",
+              "imageAlt": "Fine Clothes"
+            }
+          ]
+        },
+        {
+          "label": "Ally",
+          "cards": [
+            {
+              "qty": 1,
+              "name": "Bianca \"Die Katz\": Singing Your Song",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/bianca_die_katz_singing_your_song.png",
+              "imageAlt": "Bianca \"Die Katz\": Singing Your Song"
+            }
+          ]
+        },
+        {
+          "label": "Other",
+          "cards": [
+            {
+              "qty": 2,
+              "name": "Investments",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/investments.png",
+              "imageAlt": "Investments"
+            },
+            {
+              "qty": 2,
+              "name": "Lone Wolf",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/lone_wolf.png",
+              "imageAlt": "Lone Wolf"
+            },
+            {
+              "qty": 2,
+              "name": "Streetwise",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/streetwise.png",
+              "imageAlt": "Streetwise"
+            }
+          ]
+        },
+        {
+          "title": "Event (14)",
+          "cards": [
+            {
+              "qty": 1,
+              "name": "\"Hit me!\"",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/hit_me.png",
+              "imageAlt": "\"Hit me!\""
+            },
+            {
+              "qty": 2,
+              "name": "Backstab",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/backstab.png",
+              "imageAlt": "Backstab"
+            },
+            {
+              "qty": 2,
+              "name": "Bank Job",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/bank_job.png",
+              "imageAlt": "Bank Job"
+            },
+            {
+              "qty": 3,
+              "name": "Beguile \u2605",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/beguile.png",
+              "imageAlt": "Beguile"
+            },
+            {
+              "qty": 1,
+              "name": "Elusive",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/elusive.png",
+              "imageAlt": "Elusive"
+            },
+            {
+              "qty": 2,
+              "name": "Intel Report",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/intel_report.png",
+              "imageAlt": "Intel Report"
+            },
+            {
+              "qty": 1,
+              "name": "Quick Getaway",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/quick_getaway.png",
+              "imageAlt": "Quick Getaway"
+            },
+            {
+              "qty": 2,
+              "name": "Stir the Pot",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/stir_the_pot.png",
+              "imageAlt": "Stir the Pot"
+            }
+          ]
+        },
+        {
+          "title": "Skill (4)",
+          "cards": [
+            {
+              "qty": 1,
+              "name": "\"Watch this!\"",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/watch_this.png",
+              "imageAlt": "\"Watch this!\""
+            },
+            {
+              "qty": 1,
+              "name": "Easy Street",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/easy_street.png",
+              "imageAlt": "Easy Street"
+            },
+            {
+              "qty": 1,
+              "name": "Guts",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/guts.png",
+              "imageAlt": "Guts"
+            },
+            {
+              "qty": 1,
+              "name": "Manual Dexterity",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/manual_dexterity.png",
+              "imageAlt": "Manual Dexterity"
+            }
+          ]
+        },
+        {
+          "title": "Treachery (1)",
+          "cards": [
+            {
+              "qty": 1,
+              "name": "Random Basic Weakness \u2605",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/random_basic_weakness.png",
+              "imageAlt": "Random Basic Weakness"
+            }
+          ]
+        },
+        {
+          "title": "Enemy (1)",
+          "cards": [
+            {
+              "qty": 1,
+              "name": "Zamacona \u2605",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/zamacona.png",
+              "imageAlt": "Zamacona"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sections": [
+        {
+          "title": "Side Deck (59)",
+          "cards": [
+            {
+              "qty": 2,
+              "name": "\"Watch this!\" (3)",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/watch_this_3.png",
+              "imageAlt": "\"Watch this!\" (3)"
+            },
+            {
+              "qty": 1,
+              "name": "Another Day, Another Dollar (3)",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/another_day_another_dollar_3.png",
+              "imageAlt": "Another Day, Another Dollar (3)"
+            },
+            {
+              "qty": 2,
+              "name": "Antiquary (3)",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/antiquary_3.png",
+              "imageAlt": "Antiquary (3)"
+            },
+            {
+              "qty": 1,
+              "name": "Bewitching (3)",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/bewitching_3.png",
+              "imageAlt": "Bewitching (3)"
+            },
+            {
+              "qty": 2,
+              "name": "British Bull Dog (2)",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/british_bull_dog_2.png",
+              "imageAlt": "British Bull Dog (2)"
+            },
+            {
+              "qty": 2,
+              "name": "Cat Burglar (1)",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/cat_burglar_1.png",
+              "imageAlt": "Cat Burglar (1)"
+            },
+            {
+              "qty": 1,
+              "name": "Charisma (3)",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/charisma_3.png",
+              "imageAlt": "Charisma (3)"
+            },
+            {
+              "qty": 2,
+              "name": "Cheat Death (5)",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/cheat_death_5.png",
+              "imageAlt": "Cheat Death (5)"
+            },
+            {
+              "qty": 2,
+              "name": "Counterespionage (1)",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/counterespionage_1.png",
+              "imageAlt": "Counterespionage (1)"
+            },
+            {
+              "qty": 2,
+              "name": "Dirty Fighting (2)",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/dirty_fighting_2.png",
+              "imageAlt": "Dirty Fighting (2)"
+            },
+            {
+              "qty": 2,
+              "name": "Disguise",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/disguise.png",
+              "imageAlt": "Disguise"
+            },
+            {
+              "qty": 2,
+              "name": "Existential Riddle (1)",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/existential_riddle_1.png",
+              "imageAlt": "Existential Riddle (1)"
+            },
+            {
+              "qty": 2,
+              "name": "Fake Credentials (4)",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/fake_credentials_4.png",
+              "imageAlt": "Fake Credentials (4)"
+            },
+            {
+              "qty": 2,
+              "name": "Gen\u00e9 Beauregard (3)",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/gene_beauregard_intrepid_explorer_3.png",
+              "imageAlt": "Gen\u00e9 Beauregard (3)"
+            },
+            {
+              "qty": 2,
+              "name": "Haste (2)",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/haste_2.png",
+              "imageAlt": "Haste (2)"
+            },
+            {
+              "qty": 2,
+              "name": "Hot Streak (4)",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/hot_streak_4.png",
+              "imageAlt": "Hot Streak (4)"
+            },
+            {
+              "qty": 2,
+              "name": "Hot Streak (2)",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/hot_streak_2.png",
+              "imageAlt": "Hot Streak (2)"
+            },
+            {
+              "qty": 2,
+              "name": "Leo De Luca (1)",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/leo_de_luca_the_louisiana_lion_1_1.png",
+              "imageAlt": "Leo De Luca (1)"
+            },
+            {
+              "qty": 2,
+              "name": "Lockpicks (1)",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/lockpicks_1.png",
+              "imageAlt": "Lockpicks (1)"
+            },
+            {
+              "qty": 2,
+              "name": "Lola Santiago (3)",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/lola_santiago_no_nonsense_archaeologist_3.png",
+              "imageAlt": "Lola Santiago (3)"
+            },
+            {
+              "qty": 2,
+              "name": "Ornate Bow (3)",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/ornate_bow_3.png",
+              "imageAlt": "Ornate Bow (3)"
+            },
+            {
+              "qty": 2,
+              "name": "Pickpocketing (2)",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/pickpocketing_2.png",
+              "imageAlt": "Pickpocketing (2)"
+            },
+            {
+              "qty": 2,
+              "name": "Snitch (2)",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/snitch_2.png",
+              "imageAlt": "Snitch (2)"
+            },
+            {
+              "qty": 2,
+              "name": "Stir the Pot (5)",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/stir_the_pot_5.png",
+              "imageAlt": "Stir the Pot (5)"
+            },
+            {
+              "qty": 1,
+              "name": "Streetwise (3)",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/streetwise_3.png",
+              "imageAlt": "Streetwise (3)"
+            },
+            {
+              "qty": 2,
+              "name": "The Black Cat (5)",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/the_black_cat_a_liar_or_a_prophet_or_both_5.png",
+              "imageAlt": "The Black Cat (5)"
+            },
+            {
+              "qty": 1,
+              "name": "The Black Fan (3)",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/the_black_fan_symbol_of_power_3.png",
+              "imageAlt": "The Black Fan (3)"
+            },
+            {
+              "qty": 2,
+              "name": "The Moon \u2022 XVIII (1)",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/the_moon_xviii_message_from_your_inner_self_1.png",
+              "imageAlt": "The Moon \u2022 XVIII (1)"
+            },
+            {
+              "qty": 1,
+              "name": "The Red Clock (2)",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/the_red_clock_broken_but_reliable_2.png",
+              "imageAlt": "The Red Clock (2)"
+            },
+            {
+              "qty": 1,
+              "name": "The Red Clock (5)",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/the_red_clock_broken_but_reliable_5.png",
+              "imageAlt": "The Red Clock (5)"
+            },
+            {
+              "qty": 2,
+              "name": "Thieves' Kit (3)",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/thieves_kit_3.png",
+              "imageAlt": "Thieves' Kit (3)"
+            },
+            {
+              "qty": 2,
+              "name": "Vamp (3)",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/vamp_3.png",
+              "imageAlt": "Vamp (3)"
+            },
+            {
+              "qty": 2,
+              "name": "Walter Fitzpatrick (2)",
+              "imageSrc": "/assets/boardgames/ahlcg_cards/walter_fitzpatrick_playing_both_sides_2.png",
+              "imageAlt": "Walter Fitzpatrick (2)"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pdf": {
+    "href": "/assets/Arkham_Horror_Decks/Alessandra-Zorzi-DeckBuild-20261220-LL.pdf",
+    "label": "Open Alessandra Zorzi Deck PDF"
+  }
+}
