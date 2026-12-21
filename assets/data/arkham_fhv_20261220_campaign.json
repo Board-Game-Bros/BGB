@@ -33,23 +33,223 @@
     "statusChips": [
       "Start: 12/20/2026",
       "Players: 3",
-      "Starting decks: 3 of 3"
+      "Difficulty: Standard",
+      "Completed: Welcome to Hemlock Vale! + Hemlock House",
+      "Next: The First Evening"
     ],
     "metaItems": [
-      "Yan \u00b7 Norman Withers",
-      "Shengbo \u00b7 Sister Mary",
-      "LL \u00b7 Alessandra Zorzi"
+      "Yan · Norman Withers",
+      "Shengbo · Sister Mary",
+      "LL · Alessandra Zorzi"
     ]
   },
-  "storyNotes": [],
+  "storyNotes": [
+    {
+      "variant": "session-meta",
+      "metaItems": [
+        "Date: 12/20/2026",
+        "Session: Welcome to Hemlock Vale! + Hemlock House"
+      ]
+    },
+    {
+      "title": "Prologue: Welcome to Hemlock Vale!",
+      "statusChips": [
+        "Day 1",
+        "Resolution 1",
+        "All Investigators Alive"
+      ],
+      "notes": [
+        {
+          "title": "Arrival on Hemlock Isle",
+          "items": [
+            "The investigators joined Dr. Rosa Marquez and her assistant Bertie Musgrave on a Miskatonic University survey of Hemlock Isle. A strange blossom had drawn their attention, while local warnings made camping on the island an unappealing prospect.",
+            "Theo Peters offered lodging in Hemlock Vale and drove the party to the village, where masked children, floral decorations, and an imposing Mother Rachel welcomed them ahead of the Feast.",
+            "Chosen response: “We’re here for the Feast.” Mother Rachel offered hospitality, but Marquez clarified that the party had come to conduct a survey. Rachel warned them to respect the villagers, stay in the village at night, and beware the wilderness.",
+            "Add 1 elder thing token to the chaos bag for the remainder of the campaign."
+          ]
+        },
+        {
+          "title": "The Crossroads and Theo Peters",
+          "items": [
+            "At the Crossroads, workers were constructing an effigy in a great tree, its carved faces expressing joy, grief, and terror.",
+            "Theo tended a worker who had collapsed after an episode he struggled to explain. The investigators spoke with him; Theo Peters’s Relationship Level increased to 1."
+          ]
+        },
+        {
+          "title": "Vale Schoolhouse, Tad’s General Store, and Judith Park",
+          "items": [
+            "The investigators helped a child outside the schoolhouse and visited its modest library, where William Hemlock was browsing.",
+            "Tad welcomed the newcomers to his shop and invited them to the community meal that evening.",
+            "Judith Park described protecting the Vale from animals that became strange at night. Marquez had hired her to accompany the survey to Eastwick Bog. Judith Park’s Relationship Level increased to 1."
+          ]
+        },
+        {
+          "title": "Boarding House and River Hawthorne",
+          "items": [
+            "Ms. Olmstead offered lodging and local information at the Boarding House. Bertie spoke with River Hawthorne, who claimed a place in the Hemlock inheritance and recommended the crystals at North Point Mines.",
+            "River Hawthorne’s Relationship Level increased to 1."
+          ]
+        },
+        {
+          "title": "The Old Mill and The Atwood House",
+          "items": [
+            "At the Old Mill, Marquez showed the investigators an apparently natural blossom combining several different flowers, an impossibility that made the survey all the more compelling. Leah Atwood was working nearby.",
+            "At the Atwood House, Brother David introduced the frail Sister Sylvia before taking her inside; Simeon was nearby."
+          ]
+        },
+        {
+          "title": "The Commons and Gideon Mizrah",
+          "items": [
+            "Martha Jean welcomed the investigators to the Commons, where children’s drawings depicted plants and birds with extra eyes, teeth, and limbs. She sent Gideon outside for smoking.",
+            "Gideon recalled a strange light beneath the Miskatonic River and warned of the island’s dangers. Gideon Mizrah’s Relationship Level increased to 1."
+          ]
+        },
+        {
+          "title": "Hemlock Chapel and Mother Rachel",
+          "items": [
+            "The investigators visited a chapel decorated with flowering wood and a quilt depicting a many-armed, many-eyed being.",
+            "Mother Rachel described the Children of the Stars and spoke of each person’s place and purpose before beginning storytime for the children."
+          ]
+        },
+        {
+          "title": "Leah, William, and Simeon",
+          "items": [
+            "Leah Atwood introduced herself as Mother Rachel’s sister and the organizer of the Feast. She planned to visit Pearl Ridge, where something had turned trees to glass. Her Relationship Level increased to 1.",
+            "William Hemlock asked the investigators to exterminate the peculiar infestation in his family’s old house. His Relationship Level increased to 1.",
+            "Simeon greeted the party with firecrackers and his dog Digby, then claimed the mines as the territory of his secret society. His Relationship Level increased to 1."
+          ]
+        },
+        {
+          "title": "Resolution 1 — Choosing the First Survey",
+          "items": [
+            "All three investigators finished the prelude alive. At the Crossroads, Marquez and Bertie compared leads with the group. Theo offered transport, while the survey party discussed covering the island before the Feast.",
+            "Add 1 auto-fail token to the chaos bag for the remainder of the campaign.",
+            "The investigators chose Hemlock House as their first survey destination."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hemlock House",
+      "statusChips": [
+        "Day 1",
+        "Resolution 1",
+        "10 Seals",
+        "Victory Display: 3 XP",
+        "Earned: 7 XP Each",
+        "Trauma: 0 Physical / 0 Mental"
+      ],
+      "notes": [
+        {
+          "title": "The Infestation",
+          "items": [
+            "Theo drove the investigators to the old manor and dismissed stories that it was haunted, suggesting that animals might have taken refuge within its walls.",
+            "The house proved to be infested by a colony of extraordinary organisms that had developed within the building itself."
+          ]
+        },
+        {
+          "title": "Codex 6: Gideon Mizrah — Helping Gideon",
+          "items": [
+            "Gideon told the investigators about the Delilah, a fishing vessel that had mapped the island, and asked for help finding a map in the parlor. The investigators agreed to help him.",
+            "This conversation allowed the next predation to be canceled and permitted an investigator to trigger this codex again."
+          ]
+        },
+        {
+          "title": "Codex 6: Gideon Mizrah — Returning the Map",
+          "items": [
+            "The investigators found an old map inside a book and returned it to Gideon.",
+            "Gideon Mizrah’s Relationship Level increased from 1 to 2. Each investigator earned 1 bonus XP."
+          ]
+        },
+        {
+          "title": "Codex 4: William Hemlock — Little Sylvie",
+          "items": [
+            "William asked the investigators to find an old doll cherished by his mother, hoping it might help restore her memories.",
+            "The investigators found Little Sylvie and returned to William. He thanked them and spoke of rebuilding his family’s legacy. An investigator took control of William for the scenario.",
+            "Remembered: the investigators found Little Sylvie. William Hemlock’s Relationship Level increased from 1 to 2. Each investigator earned 1 bonus XP."
+          ]
+        },
+        {
+          "title": "Resolution 1 and Survey Results",
+          "items": [
+            "The investigators escaped the horrors of Hemlock House and completed their survey of its extraordinary infestation. Sister Mary, Alessandra Zorzi, and Norman Withers all survived.",
+            "The scenario ended with 10 seals in play and 1 enemy-location in the victory display. The victory display awarded 3 XP; the 8-seal and 10-seal thresholds awarded 1 bonus XP each.",
+            "Each investigator earned 7 XP total: 3 victory XP + 1 for Gideon’s map + 1 for Little Sylvie + 2 for seals. Each recorded 0 physical and 0 mental trauma.",
+            "Sister Mary added Little Sylvie: A Cracked Memento to her deck as a story asset. It costs no XP and does not count toward her deck size.",
+            "Remove 1 elder thing token from the predation bag and return any remaining elder thing tokens there to the chaos bag. The campaign’s current chaos bag contains 1 elder thing token.",
+            "Hemlock Harbor was checked off under Areas Surveyed. The next chapter is Prelude: The First Evening; it has not started."
+          ]
+        }
+      ]
+    }
+  ],
   "campaignLog": {
     "title": "Campaign Log",
     "sections": [
       {
-        "title": "Day 1",
+        "title": "Campaign Notes",
         "notes": [
           {
-            "text": "No scenario results recorded yet."
+            "title": "Day / Time",
+            "items": [
+              "Night 1. Next: Prelude: The First Evening (not started)."
+            ]
+          },
+          {
+            "title": "Completed Surveys",
+            "items": [
+              "Hemlock Harbor — Hemlock House completed on Day 1, Resolution 1."
+            ]
+          },
+          {
+            "title": "Story Developments",
+            "items": [
+              "The investigators helped Gideon Mizrah find his map.",
+              "The investigators found Little Sylvie. Sister Mary carries Little Sylvie: A Cracked Memento; this story asset does not count toward her deck size.",
+              "Norman Withers, Sister Mary, and Alessandra Zorzi each earned 7 XP from Hemlock House, including the map and doll bonuses. All three have 0 physical and 0 mental trauma."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Residents — Relationship Levels",
+        "notes": [
+          {
+            "items": [
+              "Mother Rachel: 0.",
+              "Leah Atwood: 1.",
+              "Simeon Atwood: 1.",
+              "William Hemlock: 2.",
+              "River Hawthorne: 1.",
+              "Gideon Mizrah: 2.",
+              "Judith Park: 1.",
+              "Theo Peters: 1.",
+              "No residents are crossed out."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Chaos Bag Changes",
+        "notes": [
+          {
+            "items": [
+              "Campaign setup: Standard difficulty; the initial bag did not contain an auto-fail token.",
+              "Welcome to Hemlock Vale!: “We’re here for the Feast.” Add 1 elder thing token.",
+              "Welcome to Hemlock Vale!, Resolution 1: add 1 auto-fail token.",
+              "Hemlock House, resolution: remove 1 elder thing token from the predation bag; return any remaining elder thing tokens there to the chaos bag."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Current Bag · 16 Tokens",
+        "notes": [
+          {
+            "items": [
+              "+1 ×1; 0 ×2; -1 ×3; -2 ×2; -3 ×2; -4 ×1.",
+              "2 skull tokens; 1 elder thing token; 1 auto-fail token; 1 elder sign token."
+            ]
           }
         ]
       }
@@ -66,13 +266,13 @@
           "imageAlt": "Norman Withers",
           "deckSource": "/assets/data/arkham_norman_withers_20261220.json",
           "startingXp": 0,
-          "currentXp": "Current XP: 0",
+          "currentXp": "Current XP: 7",
           "startingTrauma": {
             "physical": 0,
             "mental": 0
           },
           "currentTraumaStatus": "Current Trauma Status: Physical 0, Mental 0.",
-          "upgradeHtml": ""
+          "upgradeHtml": "<p class=\"campaign-start-note\">Campaign Start (12/20/2026): Base deck recorded for The Feast of Hemlock Vale.</p><div class=\"upgrade-entry\" data-entry-uid=\"fhv-hemlock-house-0\"><p class=\"upgrade-entry-head\">After Hemlock House (+7 XP)</p><div class=\"upgrade-columns\"><div class=\"upgrade-col\"><h4>Removed</h4><ul class=\"card-list\" data-list=\"removed\"></ul></div><div class=\"upgrade-col\"><h4>Added</h4><ul class=\"card-list\" data-list=\"added\"></ul></div></div></div><p class=\"scenario-trauma\" data-physical=\"0\" data-mental=\"0\" data-trauma-label=\"Trauma (Hemlock House):\" data-entry-uid-link=\"fhv-hemlock-house-0\">Trauma (Hemlock House): Physical <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"physical\">0</button>, Mental <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"mental\">0</button>.</p>"
         },
         {
           "name": "Sister Mary",
@@ -80,13 +280,13 @@
           "imageAlt": "Sister Mary",
           "deckSource": "/assets/data/arkham_sister_mary_20261220.json",
           "startingXp": 0,
-          "currentXp": "Current XP: 0",
+          "currentXp": "Current XP: 7",
           "startingTrauma": {
             "physical": 0,
             "mental": 0
           },
           "currentTraumaStatus": "Current Trauma Status: Physical 0, Mental 0.",
-          "upgradeHtml": ""
+          "upgradeHtml": "<p class=\"campaign-start-note\">Campaign Start (12/20/2026): Base deck recorded for The Feast of Hemlock Vale.</p><div class=\"upgrade-entry\" data-entry-uid=\"fhv-hemlock-house-1\"><p class=\"upgrade-entry-head\">After Hemlock House (+7 XP)</p><div class=\"upgrade-columns\"><div class=\"upgrade-col\"><h4>Removed</h4><ul class=\"card-list\" data-list=\"removed\"></ul></div><div class=\"upgrade-col\"><h4>Added</h4><ul class=\"card-list\" data-list=\"added\"><li><span class=\"card-ref\">Little Sylvie: A Cracked Memento (Story)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/little_sylvie_a_cracked_memento.png\" alt=\"Little Sylvie: A Cracked Memento\"></span></li></ul></div></div></div><p class=\"scenario-trauma\" data-physical=\"0\" data-mental=\"0\" data-trauma-label=\"Trauma (Hemlock House):\" data-entry-uid-link=\"fhv-hemlock-house-1\">Trauma (Hemlock House): Physical <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"physical\">0</button>, Mental <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"mental\">0</button>.</p>"
         },
         {
           "name": "Alessandra Zorzi",
@@ -94,13 +294,13 @@
           "imageAlt": "Alessandra Zorzi",
           "deckSource": "/assets/data/arkham_alessandra_zorzi_20261220.json",
           "startingXp": 0,
-          "currentXp": "Current XP: 0",
+          "currentXp": "Current XP: 7",
           "startingTrauma": {
             "physical": 0,
             "mental": 0
           },
           "currentTraumaStatus": "Current Trauma Status: Physical 0, Mental 0.",
-          "upgradeHtml": ""
+          "upgradeHtml": "<p class=\"campaign-start-note\">Campaign Start (12/20/2026): Base deck recorded for The Feast of Hemlock Vale.</p><div class=\"upgrade-entry\" data-entry-uid=\"fhv-hemlock-house-2\"><p class=\"upgrade-entry-head\">After Hemlock House (+7 XP)</p><div class=\"upgrade-columns\"><div class=\"upgrade-col\"><h4>Removed</h4><ul class=\"card-list\" data-list=\"removed\"></ul></div><div class=\"upgrade-col\"><h4>Added</h4><ul class=\"card-list\" data-list=\"added\"></ul></div></div></div><p class=\"scenario-trauma\" data-physical=\"0\" data-mental=\"0\" data-trauma-label=\"Trauma (Hemlock House):\" data-entry-uid-link=\"fhv-hemlock-house-2\">Trauma (Hemlock House): Physical <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"physical\">0</button>, Mental <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"mental\">0</button>.</p>"
         }
       ]
     }

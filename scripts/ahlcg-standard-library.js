@@ -1,6 +1,7 @@
 (function () {
   window.AHLCG_STANDARD_NAME_LIBRARY = {
     cardImageFiles: [
+      "little_sylvie_a_cracked_memento.png",
       "inspector_flint_with_pride_and_care.png",
       "paradimensional_understanding.png",
       "18_derringer.png",
@@ -1878,6 +1879,7 @@
       "zoeys_cross_symbol_of_righteousness_1.png"
     ],
     standardCardNames: [
+      "Little Sylvie: A Cracked Memento",
       "Inspector Flint: With Pride and Care",
       "Paradimensional Understanding",
       "\"As you wish\"",
