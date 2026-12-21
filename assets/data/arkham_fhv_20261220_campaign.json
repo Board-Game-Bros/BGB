@@ -13,18 +13,6 @@
     {
       "href": "#upgrade-history",
       "label": "Upgrade History"
-    },
-    {
-      "href": "/games/ahlcg/fhv_norman_withers_20261220/",
-      "label": "Yan's Deck"
-    },
-    {
-      "href": "/games/ahlcg/fhv_sister_mary_20261220/",
-      "label": "Shengbo's Deck"
-    },
-    {
-      "href": "/games/ahlcg/fhv_alessandra_zorzi_20261220/",
-      "label": "LL's Deck"
     }
   ],
   "linearStoryLayout": true,
@@ -37,11 +25,7 @@
       "Completed: Welcome to Hemlock Vale! + Hemlock House",
       "Next: The First Evening"
     ],
-    "metaItems": [
-      "Yan · Norman Withers",
-      "Shengbo · Sister Mary",
-      "LL · Alessandra Zorzi"
-    ]
+    "metaItems": []
   },
   "storyNotes": [
     {
