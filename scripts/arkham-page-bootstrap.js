@@ -41,7 +41,7 @@
 
   const stylesheet = document.createElement("link");
   stylesheet.rel = "stylesheet";
-  stylesheet.href = "/styles/pages/arkham_horror_lcg.css?v=20261123custompreview";
+  stylesheet.href = "/styles/pages/arkham_horror_lcg.css?v=20261225autocompletefont";
   document.head.appendChild(stylesheet);
 
   const root = document.createElement("div");

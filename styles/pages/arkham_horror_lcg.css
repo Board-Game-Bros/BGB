@@ -1813,6 +1813,8 @@ body.deck-panel-mode .deck-list-grid .card-ref:hover .card-preview {
 }
 
 .card-autocomplete {
+  /* This panel lives outside body, so it cannot inherit the page typography. */
+  font: 400 16px/1.4 "IM Fell English SC", Georgia, serif;
   position: fixed;
   border: 0;
   border-radius: 8px;
@@ -2040,7 +2042,7 @@ body.torch-mode .story-weakness-total {
   color: #2a1f12;
   text-align: left;
   font: inherit;
-  padding: 7px 10px;
+  padding: 10px 14px;
   cursor: var(--cursor-sword-hover);
 }
 
