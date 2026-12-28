@@ -22,8 +22,8 @@
       "Start: 12/20/2026",
       "Players: 3",
       "Difficulty: Standard",
-      "Completed: The Twisted Hollow",
-      "Next: Dawn of the Second Day"
+      "Completed: The Longest Night",
+      "Next: Dawn of the Final Day"
     ],
     "metaItems": []
   },
@@ -273,6 +273,199 @@
           ]
         }
       ]
+    },
+    {
+      "variant": "session-meta",
+      "metaItems": [
+        "Date: 12/26/2026",
+        "Session: Dawn of the Second Day + The Silent Heath + The Second Evening + The Longest Night"
+      ]
+    },
+    {
+      "title": "Prelude: Dawn of the Second Day",
+      "statusChips": [
+        "Day 2",
+        "Resolution 1",
+        "Bonus XP: 6 Each"
+      ],
+      "notes": [
+        {
+          "title": "The Cost of the First Night",
+          "items": [
+            "Exhausted after the search for Bertie, the investigators awoke to rain and preparations for the Feast. Both randomly drawn numeric tokens were 0: replace both 0 tokens with -1 tokens for the remainder of the campaign.",
+            "Norman Withers, who finished his meal, added The Hemlock Curse: Endless Hunger to his deck as a weakness. It does not count toward his deck size. Sister Mary and Alessandra Zorzi instead suffered 1 physical trauma each from Gnawing Hunger."
+          ]
+        },
+        {
+          "title": "The Boarding House and Leah’s Errand",
+          "items": [
+            "Ms. Olmstead invited the investigators to the evening dance and pointed them toward Leah, Simeon, and Gideon. At the Crossroads, Leah handed over farming tools to deliver to Tad’s General Store.",
+            "The tools were delivered to Tad. Leah Atwood’s Relationship Level increased from 1 to 2; each investigator earned 1 bonus XP."
+          ]
+        },
+        {
+          "title": "Codex 7: Judith Park",
+          "items": [
+            "Judith warned that the bear was still alive, knew their scent, and would be hunting again. The investigators chose “Thanks for saving us.” Judith treated the rescue as a paid job.",
+            "Judith Park’s Relationship Level decreased from 2 to 1. Each investigator earned 1 bonus XP."
+          ]
+        },
+        {
+          "title": "Theo, Gideon, and the Old Mill",
+          "items": [
+            "At Vale Schoolhouse, Theo clutched his borrowed copy of 20,000 Leagues Under the Sea and dreamed of the ocean floor.",
+            "Gideon described a moving heap of weeds and shellfish on the northern beach before digressing into barnacles and abalone stew. His Relationship Level increased from 2 to 3; each investigator earned 1 bonus XP.",
+            "The Old Mill stood unnaturally quiet. A misshapen black-winged grasshopper appeared in the rain."
+          ]
+        },
+        {
+          "title": "Simeon’s Plan and Little Sylvie",
+          "items": [
+            "Simeon outlined his fireworks scheme and asked the investigators to hide fireworks around the village the following morning. Record that The plan is underway.",
+            "At the Commons, the investigators chose Little Sylvie as a gift for Simeon. Permanently remove Little Sylvie: A Cracked Memento from Sister Mary’s deck. Simeon Atwood’s Relationship Level increased from 2 to 3; each investigator earned 1 bonus XP."
+          ]
+        },
+        {
+          "title": "Mother Rachel and the Hemlock Legacy",
+          "items": [
+            "At Hemlock Chapel, the investigators overheard Mother Rachel demanding obedience. She later promised that the Feast would bring understanding, while Rebecca watched from the procession. Mother Rachel’s Relationship Level increased from 1 to 2; each investigator earned 1 bonus XP.",
+            "At the Atwood House, the investigators chose “William has a point” in his dispute with River. Record that William took heart. William’s Relationship Level increased from 2 to 3, River’s decreased from 1 to 0, and each investigator earned 1 bonus XP."
+          ]
+        },
+        {
+          "title": "Resolution 1 — Toward Pearl Ridge",
+          "items": [
+            "Bertie recalled losing himself in a feeling of euphoria before becoming stranded in the woods. Marquez planned to survey Pearl Ridge in the cooling rain.",
+            "The investigators chose The Silent Heath. Each earned 6 bonus XP during the prelude, held until the next scenario’s conclusion and included in its 11 XP award."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The Silent Heath",
+      "statusChips": [
+        "Day 2",
+        "Resolution 1",
+        "Pearl Family Laid to Rest",
+        "Victory Display: 5 XP",
+        "Upgrade Award: 11 XP Each"
+      ],
+      "notes": [
+        {
+          "title": "The Ruined Pearl Estate",
+          "items": [
+            "Theo drove the party to the rain-soaked heath, where ash blanketed the ground and a glimmering orchard stood above the slope. Marquez joined the survey at Crystal Grove. A chasm and shattered rooftop marked the old Pearl Estate.",
+            "Marquez found that the orchard had not simply petrified: the wood itself had transformed, combining the rings and histories of different trees into crystallized cross-sections."
+          ]
+        },
+        {
+          "title": "Into the Insect Colony",
+          "items": [
+            "A later conversation with Marquez revealed insect anatomy combining termite, wasp, and other features. The investigators explored Crystal Nursery, Larval Tunnel, and Salt Chamber, discovering the brood’s cavern, its young, and a chamber of salt-preserved remains.",
+            "The Brood Queen emerged from a dark tunnel and summoned her glowing brood."
+          ]
+        },
+        {
+          "title": "Resolution 1 — A Proper Burial",
+          "items": [
+            "The investigators recovered all three desiccated bodies of the Pearl family. They documented the crystal growths and buried the remains with a shovel from Theo’s truck. Record that the investigators laid the Pearl Family to rest.",
+            "Susan Pearl’s diary chronicled failing agriculture and mining ventures, sickness in the orchard workers and family, and strange warrens beneath the ridge. Record that Madame Pearl’s diary was recovered."
+          ]
+        },
+        {
+          "title": "Survey Results and Rewards",
+          "items": [
+            "All three investigators survived. The victory display awarded 5 XP. Together with the 6 XP held from Dawn of the Second Day, each investigator received 11 XP in this upgrade window.",
+            "At this point Sister Mary and Alessandra Zorzi each had 1 physical and 0 mental trauma; Norman Withers had 0 physical and 0 mental trauma. These physical injuries came from the dawn prelude.",
+            "Check off Pearl Ridge under Areas Surveyed. Proceed to Prelude: The Second Evening."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Prelude: The Second Evening",
+      "statusChips": [
+        "Night 2",
+        "Gideon Shared a Dance",
+        "Simeon Crossed Out"
+      ],
+      "notes": [
+        {
+          "title": "A Missing Son",
+          "items": [
+            "Visitors from the mainland joined the residents at the Commons. Leah searched the crowd for Simeon, but he did not answer. Record Leah is searching for Simeon and cross out Simeon Atwood’s name."
+          ]
+        },
+        {
+          "title": "The Dance",
+          "items": [
+            "Sister Mary chose Gideon Mizrah. With his Relationship Level at 3, he agreed to dance and reminisced about his niece Gavriella. Record Gideon shared a dance.",
+            "Alessandra Zorzi approached Dr. Marquez, who asked to meet outside and advised everyone to gather supplies. Each investigator began the next scenario with 2 additional resources.",
+            "Norman Withers invited Mother Rachel, but she declined tearfully and spoke of the cost of sacrifice. Record Mother Rachel shared her doubts."
+          ]
+        },
+        {
+          "title": "The Pearl Diary — Alessandra Zorzi",
+          "items": [
+            "Marquez explained that Susan Pearl’s final entries described hallucinations, wasting disease, and rapid mutation. Alessandra added The Pearl Diary: A Grim Account to her deck as a story asset; it does not count toward her deck size.",
+            "Marquez suspected the island’s wonders and sickness shared a localized cause. Bertie was sent to rest. The investigators chose to follow Marquez to the boarded-up Atwood Farm and proceeded to The Longest Night. No bonus XP was awarded by the chosen evening conversations."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The Longest Night",
+      "statusChips": [
+        "Night 2",
+        "Resolution 1",
+        "Captives Saved",
+        "Victory Display: 2 XP",
+        "Earned: 5 XP Each",
+        "Mental Trauma: +1 Each"
+      ],
+      "notes": [
+        {
+          "title": "Confronting Mother Rachel",
+          "items": [
+            "The investigators entered the boarded-up Atwood farmhouse with Marquez and discovered the people awaiting sacrifice. They chose to confront Mother Rachel. Add 1 tablet token to the chaos bag for the remainder of the campaign.",
+            "Gideon was the only resident who had shared a dance, and he stepped forward to stand with the investigators. Add 1 cultist token and 1 elder thing token to the chaos bag. Marquez and Gideon joined the defense of the captives."
+          ]
+        },
+        {
+          "title": "Codex 6: Gideon Mizrah",
+          "items": [
+            "Gideon advised the group to find a strong door or lock to trap one of the creatures. Record Gideon stood by you. His help allowed the next Enemy deck draw to be discarded."
+          ]
+        },
+        {
+          "title": "Ajax and Dr. Rosa Marquez",
+          "items": [
+            "The investigators found Ajax, a palomino horse, in the barn and took control of him. Marquez hauled crates into a barricade and recalled Cantigny, her first and last battle in the Great War, and the death of her partner."
+          ]
+        },
+        {
+          "title": "Resolution 1 — The Captives Were Saved",
+          "items": [
+            "The group held out, but the captives rejected the rescue. Tad accused the investigators of stealing their chosen sacrifice, and another captive struck Marquez with a plank. Rebecca emerged from the debris as the group left.",
+            "The Captives had 4 damage, awarding each investigator 3 bonus XP. Record that the captives were saved.",
+            "The chosen agenda 1b consequence was 1 mental trauma for each undefeated investigator. All three survived and each suffered that trauma. Current totals: Norman Withers 0 physical / 1 mental; Sister Mary and Alessandra Zorzi 1 physical / 1 mental each."
+          ]
+        },
+        {
+          "title": "Rebecca’s Testimony and Story Rewards",
+          "items": [
+            "Rebecca revealed that Mother Rachel had told her to hide safely near the kerosene barrels, while using her presence to persuade reluctant followers to accept the sacrifice. Marquez planned to have Rebecca expose this hypocrisy at the Feast. Record Dr. Marquez has a plan.",
+            "Ajax remained under an investigator’s control at the end of the scenario. Alessandra Zorzi added Ajax: Faithful Steed and Dr. Rosa Marquez: Best in Her Field to her deck for the remainder of the campaign. Neither counts toward her deck size."
+          ]
+        },
+        {
+          "title": "Experience and Next Chapter",
+          "items": [
+            "Each investigator earned 5 XP: 2 victory XP + 3 for saving the captives with 4 damage. There was no additional XP carried from the chosen Second Evening conversations.",
+            "Check off Southern Fields under Areas Surveyed. The campaign advanced to Day 3. Prelude: Dawn of the Final Day is next and has not started."
+          ]
+        }
+      ]
     }
   ],
   "campaignLog": {
@@ -284,26 +477,35 @@
           {
             "title": "Day / Time",
             "items": [
-              "Day 2. Next: Prelude: Dawn of the Second Day (not started)."
+              "Day 3. Next: Prelude: Dawn of the Final Day (not started)."
             ]
           },
           {
             "title": "Completed Surveys",
             "items": [
               "Hemlock Harbor — Hemlock House completed on Day 1, Resolution 1.",
-              "Western Woods — The Twisted Hollow completed on Night 1, Resolution 1."
+              "Western Woods — The Twisted Hollow completed on Night 1, Resolution 1.",
+              "Pearl Ridge — The Silent Heath completed on Day 2, Resolution 1.",
+              "Southern Fields — The Longest Night completed on Night 2, Resolution 1."
             ]
           },
           {
             "title": "Story Developments",
             "items": [
               "The investigators helped Gideon Mizrah find his map.",
-              "The investigators found Little Sylvie. Sister Mary carries Little Sylvie: A Cracked Memento; this story asset does not count toward her deck size.",
-              "Norman Withers, Sister Mary, and Alessandra Zorzi each earned 7 XP from Hemlock House, including the map and doll bonuses. All three have 0 physical and 0 mental trauma.",
+              "The investigators found Little Sylvie. Sister Mary later gave Little Sylvie: A Cracked Memento to Simeon during Dawn of the Second Day and permanently removed it from her deck.",
+              "Norman Withers, Sister Mary, and Alessandra Zorzi each earned 7 XP from Hemlock House, including the map and doll bonuses. At that point, all three had 0 physical and 0 mental trauma.",
               "Norman Withers finished his meal.",
               "The investigators lost the path.",
               "Bertie was rescued.",
-              "Each investigator earned a further 6 XP across The First Evening and The Twisted Hollow (3 + 3), for 13 XP earned in the campaign so far. All three remain at 0 physical and 0 mental trauma."
+              "Each investigator earned a further 6 XP across The First Evening and The Twisted Hollow (3 + 3), bringing the total at that point to 13 XP each. All three then had 0 physical and 0 mental trauma.",
+              "The investigators laid the Pearl Family to rest.",
+              "Madame Pearl’s diary was recovered. Alessandra Zorzi carries The Pearl Diary: A Grim Account.",
+              "The captives were saved.",
+              "Dr. Marquez has a plan.",
+              "Norman Withers carries The Hemlock Curse: Endless Hunger. Alessandra Zorzi also carries Ajax: Faithful Steed and Dr. Rosa Marquez: Best in Her Field. These story cards do not count toward deck size.",
+              "Each investigator earned 16 XP on 12/26/2026: 11 after The Silent Heath (including 6 from the dawn prelude) and 5 after The Longest Night. Campaign total earned: 29 XP each.",
+              "Current trauma: Norman Withers — Physical 0, Mental 1; Sister Mary and Alessandra Zorzi — Physical 1, Mental 1 each."
             ]
           }
         ]
@@ -313,15 +515,15 @@
         "notes": [
           {
             "items": [
-              "Mother Rachel: 1.",
-              "Leah Atwood: 1.",
-              "Simeon Atwood: 2. Simeon hatched a plan.",
-              "William Hemlock: 2.",
-              "River Hawthorne: 1.",
-              "Gideon Mizrah: 2.",
-              "Judith Park: 2. Judith saved your ass.",
+              "Mother Rachel: 2. Mother Rachel shared her doubts.",
+              "Leah Atwood: 2. Leah is searching for Simeon.",
+              "Simeon Atwood: 3. Name crossed out during The Second Evening. Previously, Simeon hatched a plan and The plan is underway were recorded.",
+              "William Hemlock: 3. William took heart.",
+              "River Hawthorne: 0.",
+              "Gideon Mizrah: 3. Gideon shared a dance. Gideon stood by you.",
+              "Judith Park: 1. Judith saved your ass.",
               "Theo Peters: 1.",
-              "No residents are crossed out."
+              "Simeon is the only resident whose name is crossed out."
             ]
           }
         ]
@@ -335,18 +537,20 @@
               "Welcome to Hemlock Vale!: “We’re here for the Feast.” Add 1 elder thing token.",
               "Welcome to Hemlock Vale!, Resolution 1: add 1 auto-fail token.",
               "Hemlock House, resolution: remove 1 elder thing token from the predation bag; return any remaining elder thing tokens there to the chaos bag.",
-              "The Twisted Hollow, introduction: the investigators lied to Mother Rachel and lost the path. Add 1 elder thing token."
+              "The Twisted Hollow, introduction: the investigators lied to Mother Rachel and lost the path. Add 1 elder thing token.",
+              "Dawn of the Second Day: both drawn tokens were 0; replace both with -1 tokens permanently.",
+              "The Longest Night: confronting Mother Rachel adds 1 tablet token. With exactly one resident who shared a dance, add 1 cultist token and 1 elder thing token."
             ]
           }
         ]
       },
       {
-        "title": "Current Bag · 17 Tokens",
+        "title": "Current Bag · 20 Tokens",
         "notes": [
           {
             "items": [
-              "+1 ×1; 0 ×2; -1 ×3; -2 ×2; -3 ×2; -4 ×1.",
-              "2 skull tokens; 2 elder thing tokens; 1 auto-fail token; 1 elder sign token."
+              "+1 ×1; 0 ×0; -1 ×5; -2 ×2; -3 ×2; -4 ×1.",
+              "2 skull tokens; 1 cultist token; 1 tablet token; 3 elder thing tokens; 1 auto-fail token; 1 elder sign token."
             ]
           }
         ]
@@ -364,13 +568,13 @@
           "imageAlt": "Norman Withers",
           "deckSource": "/assets/data/arkham_norman_withers_20261220.json",
           "startingXp": 0,
-          "currentXp": "Current XP: 0",
+          "currentXp": "Current XP: 16",
           "startingTrauma": {
             "physical": 0,
             "mental": 0
           },
-          "currentTraumaStatus": "Current Trauma Status: Physical 0, Mental 0.",
-          "upgradeHtml": "<p class=\"campaign-start-note\">Campaign Start (12/20/2026): Base deck recorded for the Feast of Hemlock Vale run.</p><div class=\"upgrade-entry\" data-entry-uid=\"fhv-hemlock-house-0\"><p class=\"upgrade-entry-head\">After Hemlock House (+7 XP)</p><div class=\"upgrade-columns\" style=\"\"><div class=\"upgrade-col\"><h4>Removed</h4><ul class=\"card-list\" data-list=\"removed\" role=\"list\"><li><span class=\"card-ref\">Grim Memoir<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/grim_memoir.png\" alt=\"Grim Memoir\"></span></li><li><span class=\"card-ref\">Occult Lexicon<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/occult_lexicon.png\" alt=\"Occult Lexicon\"></span></li></ul></div><div class=\"upgrade-col\"><h4>Added</h4><ul class=\"card-list\" data-list=\"added\" role=\"list\"><li><span class=\"card-ref\">Divination (4)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/divination_4.png\" alt=\"Divination (4)\" style=\"\"></span></li><li><span class=\"card-ref\">Astronomical Atlas (3)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/astronomical_atlas_3.png\" alt=\"Astronomical Atlas (3)\" style=\"\"></span></li></ul></div></div></div><p class=\"scenario-trauma\" data-physical=\"0\" data-mental=\"0\" data-trauma-label=\"Trauma (Hemlock House):\" data-entry-uid-link=\"fhv-hemlock-house-0\">Trauma (Hemlock House): Physical <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"physical\">0</button>, Mental <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"mental\">0</button>.</p><div class=\"upgrade-entry\" data-entry-uid=\"fhv-twisted-hollow-0\"><p class=\"upgrade-entry-head\">After The Twisted Hollow (+6 XP)</p><div class=\"upgrade-columns\" style=\"\"><div class=\"upgrade-col\"><h4>Removed</h4><ul class=\"card-list\" data-list=\"removed\" role=\"list\"><li><span class=\"card-ref\">Grim Memoir<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/grim_memoir.png\" alt=\"Grim Memoir\" style=\"\"></span></li><li><span class=\"card-ref\">Written in the Stars<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/written_in_the_stars.png\" alt=\"Written in the Stars\" style=\"\"></span></li></ul></div><div class=\"upgrade-col\"><h4>Added</h4><ul class=\"card-list\" data-list=\"added\" role=\"list\"><li><span class=\"card-ref\">Astral Mirror (2)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/astral_mirror_2.png\" alt=\"Astral Mirror (2)\" style=\"\"></span></li><li><span class=\"card-ref\">Divination (4)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/divination_4.png\" alt=\"Divination (4)\" style=\"\"></span></li></ul></div></div></div><p class=\"scenario-trauma\" data-physical=\"0\" data-mental=\"0\" data-trauma-label=\"Trauma (The Twisted Hollow):\" data-entry-uid-link=\"fhv-twisted-hollow-0\">Trauma (The Twisted Hollow): Physical <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"physical\">0</button>, Mental <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"mental\">0</button>.</p>"
+          "currentTraumaStatus": "Current Trauma Status: Physical 0, Mental 1.",
+          "upgradeHtml": "<p class=\"campaign-start-note\">Campaign Start (12/20/2026): Base deck recorded for the Feast of Hemlock Vale run.</p><div class=\"upgrade-entry\" data-entry-uid=\"fhv-hemlock-house-0\"><p class=\"upgrade-entry-head\">After Hemlock House (+7 XP)</p><div class=\"upgrade-columns\" style=\"\"><div class=\"upgrade-col\"><h4>Removed</h4><ul class=\"card-list\" data-list=\"removed\" role=\"list\"><li><span class=\"card-ref\">Grim Memoir<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/grim_memoir.png\" alt=\"Grim Memoir\"></span></li><li><span class=\"card-ref\">Occult Lexicon<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/occult_lexicon.png\" alt=\"Occult Lexicon\"></span></li></ul></div><div class=\"upgrade-col\"><h4>Added</h4><ul class=\"card-list\" data-list=\"added\" role=\"list\"><li><span class=\"card-ref\">Divination (4)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/divination_4.png\" alt=\"Divination (4)\" style=\"\"></span></li><li><span class=\"card-ref\">Astronomical Atlas (3)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/astronomical_atlas_3.png\" alt=\"Astronomical Atlas (3)\" style=\"\"></span></li></ul></div></div></div><p class=\"scenario-trauma\" data-physical=\"0\" data-mental=\"0\" data-trauma-label=\"Trauma (Hemlock House):\" data-entry-uid-link=\"fhv-hemlock-house-0\">Trauma (Hemlock House): Physical <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"physical\">0</button>, Mental <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"mental\">0</button>.</p><div class=\"upgrade-entry\" data-entry-uid=\"fhv-twisted-hollow-0\"><p class=\"upgrade-entry-head\">After The Twisted Hollow (+6 XP)</p><div class=\"upgrade-columns\" style=\"\"><div class=\"upgrade-col\"><h4>Removed</h4><ul class=\"card-list\" data-list=\"removed\" role=\"list\"><li><span class=\"card-ref\">Grim Memoir<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/grim_memoir.png\" alt=\"Grim Memoir\" style=\"\"></span></li><li><span class=\"card-ref\">Written in the Stars<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/written_in_the_stars.png\" alt=\"Written in the Stars\" style=\"\"></span></li></ul></div><div class=\"upgrade-col\"><h4>Added</h4><ul class=\"card-list\" data-list=\"added\" role=\"list\"><li><span class=\"card-ref\">Astral Mirror (2)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/astral_mirror_2.png\" alt=\"Astral Mirror (2)\" style=\"\"></span></li><li><span class=\"card-ref\">Divination (4)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/divination_4.png\" alt=\"Divination (4)\" style=\"\"></span></li></ul></div></div></div><p class=\"scenario-trauma\" data-physical=\"0\" data-mental=\"0\" data-trauma-label=\"Trauma (The Twisted Hollow):\" data-entry-uid-link=\"fhv-twisted-hollow-0\">Trauma (The Twisted Hollow): Physical <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"physical\">0</button>, Mental <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"mental\">0</button>.</p><div class=\"upgrade-entry\" data-entry-uid=\"fhv-silent-heath-0\"><p class=\"upgrade-entry-head\">After The Silent Heath (+11 XP)</p><div class=\"upgrade-columns\"><div class=\"upgrade-col\"><h4>Removed</h4><ul class=\"card-list\" data-list=\"removed\"></ul></div><div class=\"upgrade-col\"><h4>Added</h4><ul class=\"card-list\" data-list=\"added\"><li><span class=\"card-ref story-card-ref\">The Hemlock Curse: Endless Hunger (Story)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/the_hemlock_curse_endless_hunger.png\" alt=\"The Hemlock Curse: Endless Hunger\"></span></li></ul></div></div></div><p class=\"scenario-trauma\" data-physical=\"0\" data-mental=\"0\" data-trauma-label=\"Trauma (The Silent Heath):\" data-entry-uid-link=\"fhv-silent-heath-0\">Trauma (The Silent Heath): Physical <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"physical\">0</button>, Mental <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"mental\">0</button>.</p><div class=\"upgrade-entry\" data-entry-uid=\"fhv-longest-night-0\"><p class=\"upgrade-entry-head\">After The Longest Night (+5 XP)</p><div class=\"upgrade-columns\"><div class=\"upgrade-col\"><h4>Removed</h4><ul class=\"card-list\" data-list=\"removed\"></ul></div><div class=\"upgrade-col\"><h4>Added</h4><ul class=\"card-list\" data-list=\"added\"></ul></div></div></div><p class=\"scenario-trauma\" data-physical=\"0\" data-mental=\"1\" data-trauma-label=\"Trauma (The Longest Night):\" data-entry-uid-link=\"fhv-longest-night-0\">Trauma (The Longest Night): Physical <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"physical\">0</button>, Mental <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"mental\">1</button>.</p>"
         },
         {
           "name": "Sister Mary",
@@ -378,13 +582,13 @@
           "imageAlt": "Sister Mary",
           "deckSource": "/assets/data/arkham_sister_mary_20261220.json",
           "startingXp": 0,
-          "currentXp": "Current XP: 0",
+          "currentXp": "Current XP: 16",
           "startingTrauma": {
             "physical": 0,
             "mental": 0
           },
-          "currentTraumaStatus": "Current Trauma Status: Physical 0, Mental 0.",
-          "upgradeHtml": "<p class=\"campaign-start-note\">Campaign Start (12/20/2026): Base deck recorded for the Feast of Hemlock Vale run.</p><div class=\"upgrade-entry\" data-entry-uid=\"fhv-hemlock-house-1\"><p class=\"upgrade-entry-head\">After Hemlock House (+7 XP)</p><div class=\"upgrade-columns\" style=\"\"><div class=\"upgrade-col\"><h4>Removed</h4><ul class=\"card-list\" data-list=\"removed\" role=\"list\"><li><span class=\"card-ref\">Blessed Blade<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/blessed_blade.png\" alt=\"Blessed Blade\"></span></li><li><span class=\"card-ref\">Spectral Razor<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/spectral_razor.png\" alt=\"Spectral Razor\"></span></li><li><span class=\"card-ref\">Rite of Sanctification<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/rite_of_sanctification.png\" alt=\"Rite of Sanctification\" style=\"\"></span></li></ul></div><div class=\"upgrade-col\"><h4>Added</h4><ul class=\"card-list\" data-list=\"added\" role=\"list\"><li><span class=\"card-ref story-card-ref\">Little Sylvie: A Cracked Memento (Story)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/little_sylvie_a_cracked_memento.png\" alt=\"Little Sylvie: A Cracked Memento (Story)\"></span></li><li><span class=\"card-ref\">Blessed Blade (4)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/blessed_blade_4.png\" alt=\"Blessed Blade (4)\"></span></li><li><span class=\"card-ref\">Spectral Razor (2)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/spectral_razor_2.png\" alt=\"Spectral Razor (2)\" style=\"\"></span></li><li><span class=\"card-ref\">Radiant Smite (1)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/radiant_smite_1.png\" alt=\"Radiant Smite (1)\" style=\"\"></span></li></ul></div></div></div><p class=\"scenario-trauma\" data-physical=\"0\" data-mental=\"0\" data-trauma-label=\"Trauma (Hemlock House):\" data-entry-uid-link=\"fhv-hemlock-house-1\">Trauma (Hemlock House): Physical <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"physical\">0</button>, Mental <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"mental\">0</button>.</p><div class=\"upgrade-entry\" data-entry-uid=\"fhv-twisted-hollow-1\"><p class=\"upgrade-entry-head\">After The Twisted Hollow (+6 XP)</p><div class=\"upgrade-columns\" style=\"\"><div class=\"upgrade-col\"><h4>Removed</h4><ul class=\"card-list\" data-list=\"removed\" role=\"list\"><li><span class=\"card-ref\">Guard Dog<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/guard_dog.png\" alt=\"Guard Dog\" style=\"\"></span></li><li><span class=\"card-ref\">Wolf Mask: The Moon's Sire<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/wolf_mask_the_moons_sire.png\" alt=\"Wolf Mask: The Moon's Sire\" style=\"\"></span></li><li><span class=\"card-ref\">Enchanted Blade<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/enchanted_blade.png\" alt=\"Enchanted Blade\"></span></li></ul></div><div class=\"upgrade-col\"><h4>Added</h4><ul class=\"card-list\" data-list=\"added\" role=\"list\"><li><span class=\"card-ref\">Nephthys: Huntress of Bast (4)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/nephthys_huntress_of_bast_4.png\" alt=\"Nephthys: Huntress of Bast (4)\" style=\"\"></span></li><li><span class=\"card-ref\">Favor of the Sun (1) (x2)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/favor_of_the_sun_1.png\" alt=\"Favor of the Sun (1) (x2)\" style=\"\"></span></li></ul></div></div></div><p class=\"scenario-trauma\" data-physical=\"0\" data-mental=\"0\" data-trauma-label=\"Trauma (The Twisted Hollow):\" data-entry-uid-link=\"fhv-twisted-hollow-1\">Trauma (The Twisted Hollow): Physical <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"physical\">0</button>, Mental <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"mental\">0</button>.</p>"
+          "currentTraumaStatus": "Current Trauma Status: Physical 1, Mental 1.",
+          "upgradeHtml": "<p class=\"campaign-start-note\">Campaign Start (12/20/2026): Base deck recorded for the Feast of Hemlock Vale run.</p><div class=\"upgrade-entry\" data-entry-uid=\"fhv-hemlock-house-1\"><p class=\"upgrade-entry-head\">After Hemlock House (+7 XP)</p><div class=\"upgrade-columns\" style=\"\"><div class=\"upgrade-col\"><h4>Removed</h4><ul class=\"card-list\" data-list=\"removed\" role=\"list\"><li><span class=\"card-ref\">Blessed Blade<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/blessed_blade.png\" alt=\"Blessed Blade\"></span></li><li><span class=\"card-ref\">Spectral Razor<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/spectral_razor.png\" alt=\"Spectral Razor\"></span></li><li><span class=\"card-ref\">Rite of Sanctification<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/rite_of_sanctification.png\" alt=\"Rite of Sanctification\" style=\"\"></span></li></ul></div><div class=\"upgrade-col\"><h4>Added</h4><ul class=\"card-list\" data-list=\"added\" role=\"list\"><li><span class=\"card-ref story-card-ref\">Little Sylvie: A Cracked Memento (Story)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/little_sylvie_a_cracked_memento.png\" alt=\"Little Sylvie: A Cracked Memento (Story)\"></span></li><li><span class=\"card-ref\">Blessed Blade (4)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/blessed_blade_4.png\" alt=\"Blessed Blade (4)\"></span></li><li><span class=\"card-ref\">Spectral Razor (2)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/spectral_razor_2.png\" alt=\"Spectral Razor (2)\" style=\"\"></span></li><li><span class=\"card-ref\">Radiant Smite (1)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/radiant_smite_1.png\" alt=\"Radiant Smite (1)\" style=\"\"></span></li></ul></div></div></div><p class=\"scenario-trauma\" data-physical=\"0\" data-mental=\"0\" data-trauma-label=\"Trauma (Hemlock House):\" data-entry-uid-link=\"fhv-hemlock-house-1\">Trauma (Hemlock House): Physical <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"physical\">0</button>, Mental <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"mental\">0</button>.</p><div class=\"upgrade-entry\" data-entry-uid=\"fhv-twisted-hollow-1\"><p class=\"upgrade-entry-head\">After The Twisted Hollow (+6 XP)</p><div class=\"upgrade-columns\" style=\"\"><div class=\"upgrade-col\"><h4>Removed</h4><ul class=\"card-list\" data-list=\"removed\" role=\"list\"><li><span class=\"card-ref\">Guard Dog<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/guard_dog.png\" alt=\"Guard Dog\" style=\"\"></span></li><li><span class=\"card-ref\">Wolf Mask: The Moon's Sire<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/wolf_mask_the_moons_sire.png\" alt=\"Wolf Mask: The Moon's Sire\" style=\"\"></span></li><li><span class=\"card-ref\">Enchanted Blade<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/enchanted_blade.png\" alt=\"Enchanted Blade\"></span></li></ul></div><div class=\"upgrade-col\"><h4>Added</h4><ul class=\"card-list\" data-list=\"added\" role=\"list\"><li><span class=\"card-ref\">Nephthys: Huntress of Bast (4)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/nephthys_huntress_of_bast_4.png\" alt=\"Nephthys: Huntress of Bast (4)\" style=\"\"></span></li><li><span class=\"card-ref\">Favor of the Sun (1) (x2)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/favor_of_the_sun_1.png\" alt=\"Favor of the Sun (1) (x2)\" style=\"\"></span></li></ul></div></div></div><p class=\"scenario-trauma\" data-physical=\"0\" data-mental=\"0\" data-trauma-label=\"Trauma (The Twisted Hollow):\" data-entry-uid-link=\"fhv-twisted-hollow-1\">Trauma (The Twisted Hollow): Physical <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"physical\">0</button>, Mental <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"mental\">0</button>.</p><div class=\"upgrade-entry\" data-entry-uid=\"fhv-silent-heath-1\"><p class=\"upgrade-entry-head\">After The Silent Heath (+11 XP)</p><div class=\"upgrade-columns\"><div class=\"upgrade-col\"><h4>Removed</h4><ul class=\"card-list\" data-list=\"removed\"><li><span class=\"card-ref story-card-ref\">Little Sylvie: A Cracked Memento (Story)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/little_sylvie_a_cracked_memento.png\" alt=\"Little Sylvie: A Cracked Memento\"></span></li></ul></div><div class=\"upgrade-col\"><h4>Added</h4><ul class=\"card-list\" data-list=\"added\"></ul></div></div></div><p class=\"scenario-trauma\" data-physical=\"1\" data-mental=\"0\" data-trauma-label=\"Trauma (The Silent Heath):\" data-entry-uid-link=\"fhv-silent-heath-1\">Trauma (The Silent Heath): Physical <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"physical\">1</button>, Mental <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"mental\">0</button>.</p><div class=\"upgrade-entry\" data-entry-uid=\"fhv-longest-night-1\"><p class=\"upgrade-entry-head\">After The Longest Night (+5 XP)</p><div class=\"upgrade-columns\"><div class=\"upgrade-col\"><h4>Removed</h4><ul class=\"card-list\" data-list=\"removed\"></ul></div><div class=\"upgrade-col\"><h4>Added</h4><ul class=\"card-list\" data-list=\"added\"></ul></div></div></div><p class=\"scenario-trauma\" data-physical=\"0\" data-mental=\"1\" data-trauma-label=\"Trauma (The Longest Night):\" data-entry-uid-link=\"fhv-longest-night-1\">Trauma (The Longest Night): Physical <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"physical\">0</button>, Mental <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"mental\">1</button>.</p>"
         },
         {
           "name": "Alessandra Zorzi",
@@ -392,13 +596,13 @@
           "imageAlt": "Alessandra Zorzi",
           "deckSource": "/assets/data/arkham_alessandra_zorzi_20261220.json",
           "startingXp": 0,
-          "currentXp": "Current XP: 1",
+          "currentXp": "Current XP: 17",
           "startingTrauma": {
             "physical": 0,
             "mental": 0
           },
-          "currentTraumaStatus": "Current Trauma Status: Physical 0, Mental 0.",
-          "upgradeHtml": "<p class=\"campaign-start-note\">Campaign Start (12/20/2026): Base deck recorded for the Feast of Hemlock Vale run.</p><div class=\"upgrade-entry\" data-entry-uid=\"fhv-hemlock-house-2\"><p class=\"upgrade-entry-head\">After Hemlock House (+7 XP)</p><div class=\"upgrade-columns\" style=\"\"><div class=\"upgrade-col\"><h4>Removed</h4><ul class=\"card-list\" data-list=\"removed\" role=\"list\"><li><span class=\"card-ref\">British Bull Dog<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/british_bull_dog.png\" alt=\"British Bull Dog\"></span></li><li><span class=\"card-ref\">Streetwise (x2)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/streetwise.png\" alt=\"Streetwise (x2)\"></span></li></ul></div><div class=\"upgrade-col\"><h4>Added</h4><ul class=\"card-list\" data-list=\"added\" role=\"list\"><li><span class=\"card-ref\">British Bull Dog (2)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/british_bull_dog_2.png\" alt=\"British Bull Dog (2)\"></span></li><li><span class=\"card-ref\">Streetwise (3)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/streetwise_3.png\" alt=\"Streetwise (3)\"></span></li><li><span class=\"card-ref\">Leo De Luca: The Louisiana Lion (1)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/leo_de_luca_the_louisiana_lion_1_1.png\" alt=\"Leo De Luca: The Louisiana Lion (1)\"></span></li><li><span class=\"card-ref\">Lockpicks (1)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/lockpicks_1.png\" alt=\"Lockpicks (1)\"></span></li></ul></div></div></div><p class=\"scenario-trauma\" data-physical=\"0\" data-mental=\"0\" data-trauma-label=\"Trauma (Hemlock House):\" data-entry-uid-link=\"fhv-hemlock-house-2\">Trauma (Hemlock House): Physical <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"physical\">0</button>, Mental <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"mental\">0</button>.</p><div class=\"upgrade-entry\" data-entry-uid=\"fhv-twisted-hollow-2\"><p class=\"upgrade-entry-head\">After The Twisted Hollow (+6 XP)</p><div class=\"upgrade-columns\" style=\"\"><div class=\"upgrade-col\"><h4>Removed</h4><ul class=\"card-list\" data-list=\"removed\" role=\"list\"><li><span class=\"card-ref\">British Bull Dog<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/british_bull_dog.png\" alt=\"British Bull Dog\"></span></li><li><span class=\"card-ref\">Bianca \"Die Katz\": Singing Your Song<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/bianca_die_katz_singing_your_song.png\" alt=\"Bianca &quot;Die Katz&quot;: Singing Your Song\"></span></li></ul></div><div class=\"upgrade-col\"><h4>Added</h4><ul class=\"card-list\" data-list=\"added\" role=\"list\"><li><span class=\"card-ref\">British Bull Dog (2)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/british_bull_dog_2.png\" alt=\"British Bull Dog (2)\"></span></li><li><span class=\"card-ref\">Lola Santiago: No-Nonsense Archaeologist (3)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/lola_santiago_no_nonsense_archaeologist_3.png\" alt=\"Lola Santiago: No-Nonsense Archaeologist (3)\"></span></li></ul></div></div></div><p class=\"scenario-trauma\" data-physical=\"0\" data-mental=\"0\" data-trauma-label=\"Trauma (The Twisted Hollow):\" data-entry-uid-link=\"fhv-twisted-hollow-2\">Trauma (The Twisted Hollow): Physical <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"physical\">0</button>, Mental <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"mental\">0</button>.</p>"
+          "currentTraumaStatus": "Current Trauma Status: Physical 1, Mental 1.",
+          "upgradeHtml": "<p class=\"campaign-start-note\">Campaign Start (12/20/2026): Base deck recorded for the Feast of Hemlock Vale run.</p><div class=\"upgrade-entry\" data-entry-uid=\"fhv-hemlock-house-2\"><p class=\"upgrade-entry-head\">After Hemlock House (+7 XP)</p><div class=\"upgrade-columns\" style=\"\"><div class=\"upgrade-col\"><h4>Removed</h4><ul class=\"card-list\" data-list=\"removed\" role=\"list\"><li><span class=\"card-ref\">British Bull Dog<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/british_bull_dog.png\" alt=\"British Bull Dog\"></span></li><li><span class=\"card-ref\">Streetwise (x2)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/streetwise.png\" alt=\"Streetwise (x2)\"></span></li></ul></div><div class=\"upgrade-col\"><h4>Added</h4><ul class=\"card-list\" data-list=\"added\" role=\"list\"><li><span class=\"card-ref\">British Bull Dog (2)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/british_bull_dog_2.png\" alt=\"British Bull Dog (2)\"></span></li><li><span class=\"card-ref\">Streetwise (3)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/streetwise_3.png\" alt=\"Streetwise (3)\"></span></li><li><span class=\"card-ref\">Leo De Luca: The Louisiana Lion (1)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/leo_de_luca_the_louisiana_lion_1_1.png\" alt=\"Leo De Luca: The Louisiana Lion (1)\"></span></li><li><span class=\"card-ref\">Lockpicks (1)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/lockpicks_1.png\" alt=\"Lockpicks (1)\"></span></li></ul></div></div></div><p class=\"scenario-trauma\" data-physical=\"0\" data-mental=\"0\" data-trauma-label=\"Trauma (Hemlock House):\" data-entry-uid-link=\"fhv-hemlock-house-2\">Trauma (Hemlock House): Physical <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"physical\">0</button>, Mental <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"mental\">0</button>.</p><div class=\"upgrade-entry\" data-entry-uid=\"fhv-twisted-hollow-2\"><p class=\"upgrade-entry-head\">After The Twisted Hollow (+6 XP)</p><div class=\"upgrade-columns\" style=\"\"><div class=\"upgrade-col\"><h4>Removed</h4><ul class=\"card-list\" data-list=\"removed\" role=\"list\"><li><span class=\"card-ref\">British Bull Dog<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/british_bull_dog.png\" alt=\"British Bull Dog\"></span></li><li><span class=\"card-ref\">Bianca \"Die Katz\": Singing Your Song<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/bianca_die_katz_singing_your_song.png\" alt=\"Bianca &quot;Die Katz&quot;: Singing Your Song\"></span></li></ul></div><div class=\"upgrade-col\"><h4>Added</h4><ul class=\"card-list\" data-list=\"added\" role=\"list\"><li><span class=\"card-ref\">British Bull Dog (2)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/british_bull_dog_2.png\" alt=\"British Bull Dog (2)\"></span></li><li><span class=\"card-ref\">Lola Santiago: No-Nonsense Archaeologist (3)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/lola_santiago_no_nonsense_archaeologist_3.png\" alt=\"Lola Santiago: No-Nonsense Archaeologist (3)\"></span></li></ul></div></div></div><p class=\"scenario-trauma\" data-physical=\"0\" data-mental=\"0\" data-trauma-label=\"Trauma (The Twisted Hollow):\" data-entry-uid-link=\"fhv-twisted-hollow-2\">Trauma (The Twisted Hollow): Physical <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"physical\">0</button>, Mental <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"mental\">0</button>.</p><div class=\"upgrade-entry\" data-entry-uid=\"fhv-silent-heath-2\"><p class=\"upgrade-entry-head\">After The Silent Heath (+11 XP)</p><div class=\"upgrade-columns\"><div class=\"upgrade-col\"><h4>Removed</h4><ul class=\"card-list\" data-list=\"removed\"></ul></div><div class=\"upgrade-col\"><h4>Added</h4><ul class=\"card-list\" data-list=\"added\"><li><span class=\"card-ref story-card-ref\">The Pearl Diary: A Grim Account (Story)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/the_pearl_diary_a_grim_account.png\" alt=\"The Pearl Diary: A Grim Account\"></span></li></ul></div></div></div><p class=\"scenario-trauma\" data-physical=\"1\" data-mental=\"0\" data-trauma-label=\"Trauma (The Silent Heath):\" data-entry-uid-link=\"fhv-silent-heath-2\">Trauma (The Silent Heath): Physical <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"physical\">1</button>, Mental <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"mental\">0</button>.</p><div class=\"upgrade-entry\" data-entry-uid=\"fhv-longest-night-2\"><p class=\"upgrade-entry-head\">After The Longest Night (+5 XP)</p><div class=\"upgrade-columns\"><div class=\"upgrade-col\"><h4>Removed</h4><ul class=\"card-list\" data-list=\"removed\"></ul></div><div class=\"upgrade-col\"><h4>Added</h4><ul class=\"card-list\" data-list=\"added\"><li><span class=\"card-ref story-card-ref\">Ajax: Faithful Steed (Story)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/ajax_faithful_steed.png\" alt=\"Ajax: Faithful Steed\"></span></li><li><span class=\"card-ref story-card-ref\">Dr. Rosa Marquez: Best in Her Field (Story)<img class=\"card-preview\" src=\"/assets/boardgames/ahlcg_cards/dr_rosa_marquez_best_in_her_field.png\" alt=\"Dr. Rosa Marquez: Best in Her Field\"></span></li></ul></div></div></div><p class=\"scenario-trauma\" data-physical=\"0\" data-mental=\"1\" data-trauma-label=\"Trauma (The Longest Night):\" data-entry-uid-link=\"fhv-longest-night-2\">Trauma (The Longest Night): Physical <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"physical\">0</button>, Mental <button type=\"button\" class=\"trauma-value\" data-trauma-field=\"mental\">1</button>.</p>"
         }
       ]
     }

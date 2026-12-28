@@ -21,7 +21,7 @@
     "parallel-campaign": {
       rootId: "arkham-parallel-campaign-root",
       scripts: [
-        "/scripts/ahlcg-standard-library.js?v=20261220sylvie",
+        "/scripts/ahlcg-standard-library.js?v=20261228fhvstory",
         "/scripts/ahlcg-customizable-library.js?v=20260628b",
         "/scripts/ahlcg-customizable-state.js?v=20261123ruletext",
         "/scripts/shared-github-sync.js?v=20260401a",

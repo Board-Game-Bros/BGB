@@ -1,6 +1,10 @@
 (function () {
   window.AHLCG_STANDARD_NAME_LIBRARY = {
     cardImageFiles: [
+      "ajax_faithful_steed.png",
+      "the_hemlock_curse_endless_hunger.png",
+      "dr_rosa_marquez_best_in_her_field.png",
+      "the_pearl_diary_a_grim_account.png",
       "little_sylvie_a_cracked_memento.png",
       "inspector_flint_with_pride_and_care.png",
       "paradimensional_understanding.png",
@@ -1879,6 +1883,10 @@
       "zoeys_cross_symbol_of_righteousness_1.png"
     ],
     standardCardNames: [
+      "Ajax: Faithful Steed",
+      "The Hemlock Curse: Endless Hunger",
+      "Dr. Rosa Marquez: Best in Her Field",
+      "The Pearl Diary: A Grim Account",
       "Little Sylvie: A Cracked Memento",
       "Inspector Flint: With Pride and Care",
       "Paradimensional Understanding",
