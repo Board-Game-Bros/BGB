@@ -297,10 +297,17 @@
           ]
         },
         {
-          "title": "The Boarding House and Leah’s Errand",
+          "title": "Codex 9: Boarding House",
           "items": [
-            "Ms. Olmstead invited the investigators to the evening dance and pointed them toward Leah, Simeon, and Gideon. At the Crossroads, Leah handed over farming tools to deliver to Tad’s General Store.",
-            "The tools were delivered to Tad. Leah Atwood’s Relationship Level increased from 1 to 2; each investigator earned 1 bonus XP."
+            "Ms. Olmstead served breakfast and invited the investigators to the evening dance. She directed them toward Leah at the Crossroads, Simeon hiding near the Old Mill, and Gideon at the Commons.",
+            "The codex offered one option, plus an additional option for each action spent by investigators at the Boarding House as a group: an investigator there could immediately move to the Crossroads, put Simeon into play at the Old Mill, or put Gideon into play at the Commons, asset side faceup. It could be triggered again; the app does not record which optional effects were used."
+          ]
+        },
+        {
+          "title": "Codex 10: The Crossroads",
+          "items": [
+            "As workers sheltered the mirror-covered effigy from the rain, Leah handed over a box of worn farming tools for Tad’s General Store.",
+            "Draw 1 card and remember that you are “running an errand.”"
           ]
         },
         {
@@ -311,25 +318,80 @@
           ]
         },
         {
-          "title": "Theo, Gideon, and the Old Mill",
+          "title": "Codex 15: Vale Schoolhouse",
           "items": [
-            "At Vale Schoolhouse, Theo clutched his borrowed copy of 20,000 Leagues Under the Sea and dreamed of the ocean floor.",
-            "Gideon described a moving heap of weeds and shellfish on the northern beach before digressing into barnacles and abalone stew. His Relationship Level increased from 2 to 3; each investigator earned 1 bonus XP.",
-            "The Old Mill stood unnaturally quiet. A misshapen black-winged grasshopper appeared in the rain."
+            "An angry teacher reminded Theo that the school was a library, not a bookshop. He emerged smiling and was immediately mobbed by schoolchildren.",
+            "Put Theo Peters into play at Vale Schoolhouse, asset side faceup."
           ]
         },
         {
-          "title": "Simeon’s Plan and Little Sylvie",
+          "title": "Codex 8: Theo Peters",
           "items": [
-            "Simeon outlined his fireworks scheme and asked the investigators to hide fireworks around the village the following morning. Record that The plan is underway.",
-            "At the Commons, the investigators chose Little Sylvie as a gift for Simeon. Permanently remove Little Sylvie: A Cracked Memento from Sister Mary’s deck. Simeon Atwood’s Relationship Level increased from 2 to 3; each investigator earned 1 bonus XP."
+            "Theo had not distracted the bear. Holding his borrowed copy of 20,000 Leagues Under the Sea, he explained that Sister Miriam would not sell it and that he dreamed of visiting the ocean floor.",
+            "The conversation allowed an immediate move to any location. The app does not record whether this optional move was taken."
           ]
         },
         {
-          "title": "Mother Rachel and the Hemlock Legacy",
+          "title": "Codex 6: Gideon Mizrah",
           "items": [
-            "At Hemlock Chapel, the investigators overheard Mother Rachel demanding obedience. She later promised that the Feast would bring understanding, while Rebecca watched from the procession. Mother Rachel’s Relationship Level increased from 1 to 2; each investigator earned 1 bonus XP.",
-            "At the Atwood House, the investigators chose “William has a point” in his dispute with River. Record that William took heart. William’s Relationship Level increased from 2 to 3, River’s decreased from 1 to 0, and each investigator earned 1 bonus XP."
+            "Gideon reported a heap of weeds and shellfish moving by itself on the northern beach. He had not told the story of Captain Hemlock, so the conversation instead wandered into barnacle removal and abalone stew.",
+            "Draw 3 cards. Gideon’s Relationship Level increased from 2 to 3; each investigator earned 1 bonus XP."
+          ]
+        },
+        {
+          "title": "Codex 11: Hemlock Chapel",
+          "items": [
+            "With the chapel entrance crowded, the investigators approached the rear and overheard Mother Rachel rebuking someone who questioned her instructions: obedience was required.",
+            "Put Mother Rachel into play at Hemlock Chapel, asset side faceup."
+          ]
+        },
+        {
+          "title": "Codex 12: The Old Mill",
+          "items": [
+            "The mill was eerily quiet. A long-legged grasshopper with misshapen black wings darted through the overgrowth as thunder rolled overhead.",
+            "Draw 3 cards."
+          ]
+        },
+        {
+          "title": "Codex 3: Simeon Atwood",
+          "items": [
+            "Because Simeon had hatched a plan, he revealed his fireworks scheme. The following morning, he wanted fireworks hidden at the Crossroads, chapel, store, and school; the group would meet behind the schoolhouse on the night of the Feast. He planned to fetch more gunpowder from his underground hideout.",
+            "Record The plan is underway. The codex’s hint called for 1 firework per investigator to be hidden around the Vale the next morning; this was a future task, not a completed action."
+          ]
+        },
+        {
+          "title": "Codex 13: The Atwood House",
+          "items": [
+            "William defended the family’s legacy while River proposed selling the island to buyers in Harlem. With William’s Relationship Level at least 2, the investigators chose “William has a point.”",
+            "Put William Hemlock into play at The Atwood House, asset side faceup."
+          ]
+        },
+        {
+          "title": "Codex 16: The Commons",
+          "items": [
+            "Martha Jean offered to send a gift to a resident, although mainland deliveries had to wait because the postman was stranded. The investigators selected Little Sylvie as a gift for Simeon.",
+            "Permanently remove Little Sylvie: A Cracked Memento from Sister Mary’s deck. Simeon’s Relationship Level increased from 2 to 3; each investigator earned 1 bonus XP."
+          ]
+        },
+        {
+          "title": "Codex 14: Tad’s General Store",
+          "items": [
+            "Having taken Leah’s errand, the investigators delivered the farming tools to Tad, who thanked them on Leah’s behalf and asked about the approaching Feast.",
+            "Leah’s Relationship Level increased from 1 to 2; each investigator earned 1 bonus XP."
+          ]
+        },
+        {
+          "title": "Codex 1: Mother Rachel",
+          "items": [
+            "Mother Rachel broke away from the procession to promise that the investigators would understand when the Feast began. She had not intervened previously. A young girl in a rabbit mask watched from the crowd with flowering garlands around her wrists and ankles.",
+            "Mother Rachel’s Relationship Level increased from 1 to 2; each investigator earned 1 bonus XP. Draw 1 card. The codex also allowed a Charm or Spell asset to be played from hand without paying its cost; the app does not identify a card played this way."
+          ]
+        },
+        {
+          "title": "Codex 4: William Hemlock",
+          "items": [
+            "River left angrily after the investigators supported William. He thanked them and resolved to reflect on the exchange. Record William took heart.",
+            "William’s Relationship Level increased from 2 to 3, River’s decreased from 1 to 0, and each investigator earned 1 bonus XP. Search the top 9 cards of your deck for a Tome or Talent, add it to your hand, then shuffle your deck."
           ]
         },
         {
@@ -354,15 +416,49 @@
         {
           "title": "The Ruined Pearl Estate",
           "items": [
-            "Theo drove the party to the rain-soaked heath, where ash blanketed the ground and a glimmering orchard stood above the slope. Marquez joined the survey at Crystal Grove. A chasm and shattered rooftop marked the old Pearl Estate.",
-            "Marquez found that the orchard had not simply petrified: the wood itself had transformed, combining the rings and histories of different trees into crystallized cross-sections."
+            "Theo drove the party to the rain-soaked heath, where ash blanketed the ground and a glimmering orchard stood above the slope. Marquez joined the survey at Crystal Grove. A chasm and shattered rooftop marked the old Pearl Estate."
           ]
         },
         {
-          "title": "Into the Insect Colony",
+          "title": "Codex Θ: Dr. Rosa Marquez — Act 1",
           "items": [
-            "A later conversation with Marquez revealed insect anatomy combining termite, wasp, and other features. The investigators explored Crystal Nursery, Larval Tunnel, and Salt Chamber, discovering the brood’s cavern, its young, and a chamber of salt-preserved remains.",
-            "The Brood Queen emerged from a dark tunnel and summoned her glowing brood."
+            "Marquez examined a glass-like cross-section: the orchard’s wood had transformed into a fusion of different trees, preserving multiple sets of rings and histories.",
+            "Draw 3 cards. This codex could be triggered again during a different act."
+          ]
+        },
+        {
+          "title": "Codex Θ: Dr. Rosa Marquez — Later Conversation",
+          "items": [
+            "Marquez held an enormous dried mandible and described creatures combining termite, wasp, and other insect features. Her tunnel research offered practical help.",
+            "Choose a location in play and reveal every card beneath it. Discard each revealed treachery, then return the remaining cards in any order. The app does not record the chosen location or cards."
+          ]
+        },
+        {
+          "title": "Codex Φ: Crystal Nursery",
+          "items": [
+            "An amphitheater-sized cavern glittered with milky crystals and swarmed with resting insects. Pale light entered through the chasm by the Pearl Estate, while a deep hum gave the chamber a strangely sacred atmosphere.",
+            "Shuffle 1 set-aside Crystal Remains card with the top 2 encounter-deck cards and place the stack facedown beneath Crystal Nursery."
+          ]
+        },
+        {
+          "title": "Codex Ψ: Larval Tunnel",
+          "items": [
+            "Blind, pale larvae filled the foul-smelling passage. Bloodied and dried remains showed that the older brood fed them local animals and unfortunate cave explorers.",
+            "Shuffle 1 set-aside Crystal Remains card with the top 2 encounter-deck cards and place the stack facedown beneath Larval Tunnel."
+          ]
+        },
+        {
+          "title": "Codex Ω: Salt Chamber",
+          "items": [
+            "A narrow opening led into a cavern of delicate salt formations. Animal and human bodies lay preserved beneath the salt, apparently stored as food for the colony.",
+            "Shuffle 1 set-aside Crystal Remains card with the top 2 encounter-deck cards and place the stack facedown beneath Salt Chamber."
+          ]
+        },
+        {
+          "title": "Codex Σ: Brood Queen",
+          "items": [
+            "The immense queen emerged, her vibrating antennae calling forth a brood that glowed faintly blue.",
+            "Spawn the Brood Queen at the location nearest to the most investigators, at a Cave if possible. Remove every Insect enemy from the victory display and spawn it at her location."
           ]
         },
         {
@@ -397,10 +493,20 @@
           ]
         },
         {
-          "title": "The Dance",
+          "title": "Codex 6: Gideon Mizrah — Sister Mary",
           "items": [
-            "Sister Mary chose Gideon Mizrah. With his Relationship Level at 3, he agreed to dance and reminisced about his niece Gavriella. Record Gideon shared a dance.",
-            "Alessandra Zorzi approached Dr. Marquez, who asked to meet outside and advised everyone to gather supplies. Each investigator began the next scenario with 2 additional resources.",
+            "Sister Mary chose Gideon Mizrah. With his Relationship Level at 3, he agreed to dance and reminisced about his niece Gavriella. Record Gideon shared a dance."
+          ]
+        },
+        {
+          "title": "Codex Θ: Dr. Rosa Marquez — Alessandra Zorzi",
+          "items": [
+            "Alessandra Zorzi approached Dr. Marquez, who asked to meet outside and advised everyone to gather supplies. Each investigator began the next scenario with 2 additional resources."
+          ]
+        },
+        {
+          "title": "Codex 1: Mother Rachel — Norman Withers",
+          "items": [
             "Norman Withers invited Mother Rachel, but she declined tearfully and spoke of the cost of sacrifice. Record Mother Rachel shared her doubts."
           ]
         },
@@ -438,9 +544,17 @@
           ]
         },
         {
-          "title": "Ajax and Dr. Rosa Marquez",
+          "title": "Codex Ω: Ajax",
           "items": [
-            "The investigators found Ajax, a palomino horse, in the barn and took control of him. Marquez hauled crates into a barricade and recalled Cantigny, her first and last battle in the Great War, and the death of her partner."
+            "A worrying noise from the barn proved to be a palomino horse confined in a dirty stall. The sign beside him named him Ajax.",
+            "Take control of the Ajax story asset. He occupies no ally slot for the remainder of this scenario. The app does not identify who took control at this moment; the later permanent deck award went to Alessandra."
+          ]
+        },
+        {
+          "title": "Codex Θ: Dr. Rosa Marquez",
+          "items": [
+            "Marquez dragged heavy crates into a barricade and recalled Cantigny, her first and last battle of the Great War, and the death of her partner. She urged the group to hold out until dawn.",
+            "Place 2 barriers at your location."
           ]
         },
         {
